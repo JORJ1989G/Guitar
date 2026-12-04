@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://jackrosejr.github.io/guitar/sitemap.xml
