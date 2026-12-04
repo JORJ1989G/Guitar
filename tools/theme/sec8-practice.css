@@ -1,0 +1,64 @@
+/* Section 8: Practice. Each rule is one numbered improvement. */
+/* 70. Readout area has even spacing */
+html body #sec_practice #mrgR{padding:8px 14px;text-align:center}
+/* 71. Tempo number is very large */
+html body #sec_practice #mrgR .mrg-bpm{font-size:56px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+/* 72. Tempo name is quiet and clear */
+html body #sec_practice #mrgR .mrg-name{font-size:16px;color:var(--mut);font-weight:700}
+/* 73. Beat lights are centred in a row */
+html body #sec_practice #mrgR .mrg-beats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+/* 74. Beat lights are big round targets */
+html body #sec_practice #mrgR .mrg-beats button{width:44px;height:44px;border-radius:50%;border:3px solid var(--acc);background:transparent;color:var(--txt);font:700 15px inherit;cursor:pointer}
+/* 75. Accented beats are filled */
+html body #sec_practice #mrgR .mrg-beats button.lv2{background:var(--panel2);border-width:5px}
+/* 76. Muted beats are dashed */
+html body #sec_practice #mrgR .mrg-beats button.lv0{border-style:dashed;opacity:.5}
+/* 77. The sounding beat lights up */
+html body #sec_practice #mrgR .mrg-beats button.hit{background:#c4342b;border-color:#c4342b;color:#fff}
+/* 78. Practice log line is readable */
+html body #sec_practice #mrgR .mrg-log{margin:4px 0 0;font-weight:600}
+/* 79. Control groups form a responsive grid */
+html body #sec_practice #mrgRc{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px;padding:0 14px 14px}
+/* 80. Each group is a card */
+html body #sec_practice #mrgRc fieldset{border:1px solid var(--line);background:var(--panel);padding:10px 12px 12px;margin:0;min-width:0}
+/* 81. Bold group titles */
+html body #sec_practice #mrgRc legend{font-weight:700;padding:0 6px}
+/* 82. Even gaps between controls */
+html body #sec_practice #mrgRc .body{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+/* 83. Labels sit above fields */
+html body #sec_practice #mrgRc label.f{display:flex;flex-direction:column;gap:4px;flex:1 1 130px;min-width:0;text-align:left}
+/* 84. Small muted field labels */
+html body #sec_practice #mrgRc label.f>span{font-size:13px;color:var(--mut);font-weight:600}
+/* 85. Comfortable fields */
+html body #sec_practice #mrgRc :is(select,input[type=number]){min-height:40px;width:100%;font:inherit;background:var(--panel);color:var(--txt);border:1px solid var(--line);padding:4px 8px}
+/* 86. Wide sliders in the accent colour */
+html body #sec_practice #mrgRc input[type=range]{width:100%;min-height:32px;accent-color:var(--acc)}
+html body #sec_practice #mrgRc label.f:has(input[type=range]){flex-basis:100%}
+/* 87. Tappable switch rows */
+html body #sec_practice #mrgRc label.k{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 6px;cursor:pointer}
+/* 88. Large accent checkboxes */
+html body #sec_practice #mrgRc input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+/* 89. Clear roomy buttons */
+html body #sec_practice #mrgRc button{min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);font:inherit;font-weight:600;cursor:pointer}
+/* 90. Hover highlights a button */
+html body #sec_practice #mrgRc button:hover{border-color:var(--acc)}
+/* 91. Selected buttons are solid */
+html body #sec_practice #mrgRc button.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+/* 92. Start button is the most prominent */
+html body #sec_practice #mrgRc [data-do=met]{flex:1 1 100%;min-height:52px;font-size:17px;background:#c4342b;border-color:#c4342b;color:#fff}
+/* 93. Explanations are small and quiet */
+html body #sec_practice #mrgRc .mrg-note{flex:1 1 100%;font-size:13px;color:var(--mut);margin:0}
+/* 94. Session countdown is large */
+html body #sec_practice #mrgRc .mrg-clock{flex:1 1 100%;font-size:32px;font-weight:800;font-variant-numeric:tabular-nums;text-align:center}
+/* 95. Strong keyboard focus ring */
+html body #sec_practice :focus-visible{outline:3px solid #e2574c;outline-offset:2px}
+/* 96. Hidden fields stay hidden */
+html body #sec_practice #mrgRc [hidden]{display:none!important}
+/* 97. Phone: one column */
+@media (max-width:640px){html body #sec_practice #mrgRc{grid-template-columns:1fr;gap:8px;padding:0 8px 8px}}
+/* 98. Touch screens get taller buttons */
+@media (pointer:coarse){html body #sec_practice #mrgRc button{min-height:46px}}
+/* 99. Printing leaves the controls out */
+@media print{html body #sec_practice #mrgRc{display:none}}
+/* 100. Pressing gives feedback */
+html body #sec_practice #mrgRc button:active{transform:translateY(1px)}

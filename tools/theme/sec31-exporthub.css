@@ -1,0 +1,81 @@
+/* Section 31: Export Hub. Each rule is one numbered improvement. */
+/* 62. The panel has comfortable spacing */
+html body #exporthub .mrg-xh{display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px}
+/* 63. Areas are framed */
+html body #exporthub .mrg-xh details{border:1px solid var(--line);padding:0 10px}
+/* 64. Area headings are bold and easy to tap */
+html body #exporthub .mrg-xh summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 65. The quick export area has its own frame */
+html body #exporthub .mrg-xh>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 66. Content wraps */
+html body #exporthub .mrg-xh .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 67. Buttons are easy to tap */
+html body #exporthub .mrg-xh button{min-height:40px;padding:6px 12px}
+/* 68. Format buttons are wide enough to read */
+html body #exporthub .mrg-xh [data-m^=f-]{min-width:120px;font-weight:600}
+/* 69. Video and zip buttons stand out */
+html body #exporthub .mrg-xh :is([data-m=f-video],[data-m=f-all]){min-height:48px;font-weight:700}
+/* 70. Chosen buttons are filled */
+html body #exporthub .mrg-xh button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 71. The chosen source is shown in large letters */
+html body #exporthub .mrg-xh .mrg-bigchord{flex:1 1 100%;font-size:clamp(22px,5vw,40px);font-weight:800;line-height:1.1;text-align:center;overflow-wrap:anywhere}
+/* 72. Info lines span the row */
+html body #exporthub .mrg-xh .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere;text-align:center}
+/* 73. Empty info lines take no space */
+html body #exporthub .mrg-xh .mrg-info:empty{display:none}
+/* 74. Hints are small and quiet */
+html body #exporthub .mrg-xh .mrg-hint{font-size:12px;color:var(--mut);margin:0;flex:1 1 100%}
+/* 75. Messages are bold and stay visible */
+html body #exporthub .mrg-xh .mrg-msg{margin:0;font-weight:700;min-height:1em;position:sticky;top:0;background:var(--bg);z-index:2}
+/* 76. Text boxes are easy to type in */
+html body #exporthub .mrg-xh input[type=text]{flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 77. Lists are easy to tap */
+html body #exporthub .mrg-xh select{min-height:40px;font-size:16px;max-width:100%}
+/* 78. Switch rows are easy to hit */
+html body #exporthub .mrg-xh .mrg-wide{display:flex;gap:8px;align-items:center;min-height:40px}
+/* 79. Checkboxes are large */
+html body #exporthub .mrg-xh input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+/* 80. Button groups wrap */
+html body #exporthub .mrg-xh .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 81. Help text keeps a readable width */
+html body #exporthub .mrg-xh :is(ul,p){max-width:70ch;flex:1 1 100%;margin:0 0 4px}
+/* 82. The request list is tidy */
+html body #exporthub .mrg-xh .mrg-hist{list-style:none;padding:0;margin:0;flex:1 1 100%;font-size:13px}
+/* 83. Request rows are separated */
+html body #exporthub .mrg-xh .mrg-hist li{padding:4px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+/* 84. Keyboard focus is clear */
+html body #exporthub .mrg-xh :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 85. Phones make format buttons share the row */
+@media (max-width:560px){html body #exporthub .mrg-xh [data-m^=f-]{flex:1 1 45%;min-width:0}}
+/* 86. Hidden file pickers take no room */
+html body #exporthub .mrg-xh .mrg-gone{display:none!important}
+/* 87. The header badge is small and quiet */
+html body #exporthub>summary .mrg-badge{margin-left:8px;font-size:12px;font-weight:400}
+/* 88. Large buttons for touch */
+html body #exporthub.mrg-big .mrg-xh button{min-height:52px;font-size:17px;padding:10px 16px}
+/* 89. Compact mode tightens spacing */
+html body #exporthub.mrg-compact .mrg-xh{gap:4px;padding:2px 6px 6px}
+/* 90. Compact mode shrinks buttons */
+html body #exporthub.mrg-compact .mrg-xh button{min-height:30px;padding:3px 8px;font-size:13px}
+/* 91. High contrast uses black and white */
+html body #exporthub.mrg-hc .mrg-xh{background:#000;color:#fff}
+/* 92. High contrast chosen buttons are yellow */
+html body #exporthub.mrg-hc .mrg-xh button[aria-pressed=true]{background:#ffd400;color:#000}
+/* 93. Stop buttons are red */
+html body #exporthub .mrg-xh :is([data-m=tstop],[data-m=bstop]){background:#c0392b;color:#fff;border-color:#c0392b}
+/* 94. The old buttons are easier to tap */
+html body #exporthub #xhBody .btn{min-height:40px}
+/* 95. The old source list is wider on phones */
+@media (max-width:560px){html body #exporthub #xhBody [data-xi=xhSrc]{max-width:100%;min-height:40px}}
+/* 96. The old option rows wrap */
+html body #exporthub #xhBody .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 97. The old groups have a clearer frame */
+html body #exporthub #xhBody fieldset.jbfs{border:1px solid var(--line);padding:6px 10px}
+/* 98. Format ticks sit in tidy columns */
+html body #exporthub .mrg-xh .mrg-wide:has(input[type=checkbox]){min-width:140px}
+/* 99. The jump box has room to type */
+html body #exporthub .mrg-xh input[list]{flex:1 1 240px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 100. Disabled buttons look disabled */
+html body #exporthub .mrg-xh button:disabled{opacity:.5;cursor:not-allowed}
+html body #exporthub[open]>.mrg-xh.mrg-xh{display:flex!important;height:auto!important;visibility:visible!important}
+html body #exporthub:not([open])>.mrg-xh.mrg-xh{display:none!important}

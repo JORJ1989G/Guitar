@@ -1,0 +1,71 @@
+/* Section 35: In-depth Testing. Each rule is one numbered improvement. */
+/* 66. The forced-open strip is visible when the card is open */
+html body #pg_testing[open] .mrg-es.mrg-es{display:flex!important;height:auto!important;visibility:visible!important}
+/* 67. The strip hides when the card is closed */
+html body #pg_testing:not([open]) .mrg-es{display:none!important}
+/* 68. The strip has comfortable spacing */
+html body #pg_testing .mrg-es{flex-direction:column;gap:8px;padding:6px 0 10px;margin:8px 0}
+/* 69. Areas are framed */
+html body #pg_testing .mrg-es details{border:1px solid var(--line);padding:0 10px}
+/* 70. Area headings are bold and easy to tap */
+html body #pg_testing .mrg-es summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 71. The quick controls have their own frame */
+html body #pg_testing .mrg-es>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 72. Content wraps */
+html body #pg_testing .mrg-es .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 73. Buttons are easy to tap */
+html body #pg_testing .mrg-es button{min-height:38px;padding:6px 12px}
+/* 74. Chosen buttons are filled */
+html body #pg_testing .mrg-es button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 75. Info lines span the row */
+html body #pg_testing .mrg-es .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere;text-align:center}
+/* 76. Empty info lines take no space */
+html body #pg_testing .mrg-es .mrg-info:empty{display:none}
+/* 77. Hints are small and quiet */
+html body #pg_testing .mrg-es .mrg-hint{font-size:12px;color:var(--mut);margin:0;flex:1 1 100%}
+/* 78. Messages are bold and stay visible */
+html body #pg_testing .mrg-es .mrg-msg{margin:0;font-weight:700;min-height:1em}
+/* 79. Text boxes are easy to type in */
+html body #pg_testing .mrg-es :is(input[type=text],input[type=search]){flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 80. Lists are easy to tap */
+html body #pg_testing .mrg-es select{min-height:40px;font-size:16px;max-width:100%;flex:1 1 220px}
+/* 81. Button groups wrap */
+html body #pg_testing .mrg-es .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 82. Hidden parts take no room */
+html body #pg_testing .mrg-es [hidden]{display:none!important}
+/* 83. Help text keeps a readable width */
+html body #pg_testing .mrg-es :is(ul,p){max-width:70ch;flex:1 1 100%;margin:0 0 4px}
+/* 84. Keyboard focus is clear */
+html body #pg_testing .mrg-es :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 85. Disabled buttons look disabled */
+html body #pg_testing .mrg-es button:disabled{opacity:.45;cursor:not-allowed}
+/* 86. The progress badge is quiet */
+html body #pg_testing .mrg-badge{font-weight:400;font-size:12px;opacity:.8}
+/* 87. Phones let button groups share the row */
+@media (max-width:560px){html body #pg_testing .mrg-es .mrg-cat button{flex:1 1 40%;min-width:0}}
+/* 88. Large buttons for touch */
+html body #pg_testing .mrg-es.mrg-big button{min-height:52px;font-size:17px;padding:10px 16px}
+/* 89. Compact mode tightens spacing */
+html body #pg_testing .mrg-es.mrg-compact{gap:4px;padding:2px 0 4px}
+/* 90. High contrast uses black and white */
+html body #pg_testing .mrg-es.mrg-hc{background:#000;color:#fff}
+/* 91. High contrast chosen buttons are yellow */
+html body #pg_testing .mrg-es.mrg-hc button[aria-pressed=true]{background:#ffd400;color:#000}
+/* 92. The page bar buttons are easier to tap */
+html body #pg_testing .pgbar button{min-height:38px}
+/* 93. The page bar wraps on phones */
+html body #pg_testing .pgbar{display:flex;flex-wrap:wrap;gap:6px}
+/* 94. The page frame has a clear edge */
+html body #pg_testing iframe.pgfr{border:1px solid var(--line);width:100%}
+/* 95. Hidden file pickers take no room */
+html body #pg_testing .mrg-es .mrg-gone{display:none!important}
+/* 96. Compact mode shrinks buttons */
+html body #pg_testing .mrg-es.mrg-compact button{min-height:30px;padding:3px 8px;font-size:13px}
+/* 97. Selects in the strip never overflow */
+html body #pg_testing .mrg-es select{text-overflow:ellipsis;min-width:0}
+/* 98. Progress buttons keep a readable width */
+html body #pg_testing .mrg-es .mrg-cat button{min-width:0;white-space:normal}
+/* 99. The strip stays inside the card */
+html body #pg_testing .mrg-es{max-width:100%;box-sizing:border-box}
+/* 100. The strip does not print */
+@media print{html body #pg_testing .mrg-es{display:none}}

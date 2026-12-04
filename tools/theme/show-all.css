@@ -1,0 +1,7 @@
+/* Show every section, including ones that only had content in a particular mode. */
+html body:not(.les10):not(.gm10) #appRoot>details#sec_controls{display:block!important}
+html body #appRoot>details#sec_alt,html body #appRoot>details#sec_voicings,html body #appRoot>details#sec_tuner,html body #appRoot>details#jamdaw,html body #appRoot>details#jamband5{display:block!important}
+#sec_voicings[open]:has(>#voicings[hidden])::after{content:"Choose Chords in the tabs at the top to see chord voicings.";display:block;padding:12px 16px;color:var(--mut)}
+#sec_alt[open]:has(>#alt[hidden])::after{content:"Choose Piano or Staff with the buttons here to show that view.";display:block;padding:12px 16px;color:var(--mut)}
+#sec_tuner>.tunerstart{margin:12px 16px;min-height:40px}
+#sec_tuner:has(>#tuner:not([hidden]))>.tunerstart{display:none}

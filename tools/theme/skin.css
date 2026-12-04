@@ -1,0 +1,138 @@
+/* ManicRulesGuitar 2.0 look: Lake Placid blue, surf green, fiesta red. Edit here, then run tools/apply-theme.py */
+:root{--x24f:"MRG Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --v2-blue:#163c7c;--v2-surf:#a4e2cf;--v2-red:#c4342b;--v2-ink:#14213d}
+html body,html body *,html body *::before,html body *::after{font-stretch:normal!important}
+
+/* Light and dark palettes. Other themes (sepia, forest, stage...) keep their own colours. */
+html:root[data-theme=light],html:root.t-light{--bg:#edf1f6;--panel:#fff;--panel2:#e4eaf3;--line:#c4cfdf;--txt:#14213d;--mut:#4a5873;--acc:#1f55ab;--on:#fff}
+html.fls:root:not([data-theme]),html:root[data-theme=dark],html:root.t-dark{--bg:#0d1424;--panel:#141e33;--panel2:#1d2943;--line:#32425f;--txt:#e9eef8;--mut:#a3b1ca;--acc:#8fc2ff;--on:#08142c}
+html[data-theme=light] #les10{--l10bg:#edf1f6;--l10card:#fff;--l10ink:#14213d;--l10mut:#4a5873;--l10line:#c4cfdf;--l10acc:#1f55ab}
+html[data-theme=light] #gm10{--gbg:#edf1f6;--gcard:#fff;--gink:#14213d;--gmut:#4a5873;--gline:#c4cfdf;--gacc:#1f55ab}
+html[data-theme=light] #les10 .l10btn,html[data-theme=light] #gm10 .gmbtn,html[data-theme=light] #gm10 .gmcat.on{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
+html[data-theme=light].fls,html[data-theme=light] .fls{--fl-bg:#edf1f6;--fl-ink:#14213d;--fl-acc:#1f55ab}
+
+/* Headers: one plain blue bar with a single thin edge. */
+html body header.top:not(#_):not(#_),html body>header:not(#_),html body header.top-header:not(#_){
+ background-color:var(--v2-blue)!important;color:#fff!important;border:0!important;box-shadow:0 2px 0 rgba(8,20,44,.25)!important;
+ background-image:none!important;border-bottom:1px solid rgba(255,255,255,.16)!important;padding-bottom:12px!important}
+/* Optional: six guitar strings along the header's lower edge (Menu › View › Guitar strings on the header). */
+html.mrg-strings body header.top:not(#_):not(#_),html.mrg-strings body>header:not(#_),html.mrg-strings body header.top-header:not(#_){
+ background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important;
+ background-repeat:no-repeat!important;
+ background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;
+ background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important;
+ border-bottom:0!important;padding-bottom:24px!important}
+html body header.top h1,html body>header h1,html body header.top h1 *{color:#fff}
+html body header.top h1 span,html body>header h1 span,html body header.top h1 b{color:var(--v2-surf)!important}
+html body>header a{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+html body header.top .fl-tabs{background:rgba(255,255,255,.1)!important}
+html body header.top .fl-tab{color:#fff!important}
+html body header.top .fl-tab.on{background:var(--v2-surf)!important;color:var(--v2-ink)!important}
+html body header.top .fl-b{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+html body header.top #flPlay,html body #les10 #l10stopX{background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+html body header.top-header button.active,html body header.top-header a.active{background:var(--v2-surf)!important;color:var(--v2-ink)!important}
+
+/* Lesson and game headers */
+html body #les10 header.l10top,html body #gm10 header.gmtop{border-bottom:4px solid var(--v2-blue)!important}
+
+/* Headings and focus */
+html body h1,html body h2,html body h3{letter-spacing:-.012em;text-wrap:balance}
+html body :focus-visible{outline:3px solid #e2574c!important;outline-offset:2px}
+
+/* Start page */
+html body main>.grid>.opt{border:1px solid var(--line)!important;border-top:6px solid var(--line)!important;box-shadow:none!important}
+html body main>.grid>.opt.beta{border-top-color:var(--acc)!important}
+html body main>.grid>.opt .tag{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;color:var(--mut)!important}
+html body main>.grid>.opt .go{background:var(--acc)!important;color:var(--on)!important}
+html body main>.grid>.opt:not(.beta) .go{background:transparent!important;color:var(--txt)!important;box-shadow:inset 0 0 0 2px var(--txt)}
+@media(min-width:641px){html body main>.grid>.opt[style*="grid-column"]{grid-column:auto!important}}
+
+/* Download and feature pages */
+html body .card .dl{background:var(--acc)!important;color:var(--on)!important}
+html body .card .dl.off{opacity:.55}
+html body a.b.main{background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+html body nav.fl-crumbs{background:#fff!important;color:var(--v2-ink)!important}
+html body nav.fl-crumbs a{color:#1f55ab!important}
+html body nav.fl-crumbs a.fl-app{background:#e4eaf3!important;border-color:#c4cfdf!important;color:var(--v2-ink)!important}
+
+/* Original site */
+html body{accent-color:#1f55ab}
+html body,html body :is(p,a,li,span,div,label,button,input,select,textarea,h1,h2,h3,h4,h5,h6,td,th,legend,summary,small,strong,b,em,option,dt,dd,figcaption,caption,blockquote,nav,header,footer,section,article,aside,main,fieldset):not(code):not(pre):not(kbd):not(samp):not([class*=mono]):not([class*=icon]):not([class*=fa-]):not(.material-icons):not(#_){font-family:var(--x24f)!important}
+
+/* Site pages without a theme setting (start, features, downloads, privacy, 404) */
+html:root:not(.fls):not([data-theme]):not(.t-dark){--bg:#edf1f6;--panel:#fff;--panel2:#e4eaf3;--line:#c4cfdf;--txt:#14213d;--ink:#14213d;--mut:#4a5873;--acc:#1f55ab;--on:#fff}
+html:not(.fls) body h1 span{color:#1f55ab}
+html:not(.fls) body input[type=search],html:not(.fls) body input#q{border-color:#1f55ab!important}
+html:not(.fls) body button.on,html:not(.fls) body button[aria-pressed=true]{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
+
+/* Main action buttons in the app */
+html[data-theme=light] body .btn.main:not(#_),html[data-theme=light] body #flBar9 button.main{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+html[data-theme=light] body #flBar9{border-top-color:var(--acc)!important;background:#fff!important}
+
+/* Opening animation */
+html body #flIntro:not(#_){background:radial-gradient(120% 90% at 50% 40%,#1f4c96,#0d1c3d 75%)!important}
+html body #flIntro .fi-title .r,html body #flIntro .fi-enter-page .r{color:var(--v2-surf)!important}
+html body #flIntro .fi-sub{color:#dbe6f7!important;text-transform:none!important;letter-spacing:0!important}
+html body #flIntro .fi-bar{background:var(--v2-surf)!important}
+html body #flIntro .fi-btns button.main:not(#_){background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+
+/* Text pages */
+html:root:not(.fls):not([data-theme]):not(.t-dark) body{background:var(--bg)!important;color:var(--txt)!important}
+html:not(.fls) body a:not([class]):not([id]){color:#1f55ab}
+html:not(.fls) body h1 span:not(#_),html:not(.fls) body h1 b:not(#_){color:#1f55ab!important}
+html:not(.fls) body>header h1 span:not(#_):not(#_),html:not(.fls) body header.top-header h1 span:not(#_):not(#_){color:var(--v2-surf)!important}
+html:not(.fls) body h2{border-bottom-color:#1f55ab!important}
+
+/* "Page not found" */
+html body.nf404:not(#_){background:#0d1424!important;color:#e9eef8!important}
+html body.nf404 a:not(#_):not([class]){color:var(--v2-surf)!important}
+
+/* Dark theme: the same accents */
+html.fls:not([data-theme]) body .btn.main:not(#_),html[data-theme=dark] body .btn.main:not(#_),html.fls:not([data-theme]) body #flBar9 button.main,html[data-theme=dark] body #flBar9 button.main{background:var(--acc)!important;border-color:var(--acc)!important;color:var(--on)!important}
+html[data-theme=dark] body #flBar9:not(#_),html.fls:not([data-theme]) body #flBar9:not(#_){background:#141e33!important;color:#e9eef8!important;border-top-color:var(--acc)!important}
+html[data-theme=dark] body details.card.sec:not(#_),html.fls:not([data-theme]) body details.card.sec:not(#_){border-left-color:var(--acc)!important}
+
+/* Features page title */
+html body .logo span:not(#_){color:#1f55ab!important}
+
+/* ---- Menus: iPhone Settings look (grouped lists, hairlines, large rows, chevrons, frosted sheet) with square corners. ---- */
+html body #flMenu:not(#_){--io-bg:#f2f2f7;--io-row:#fff;--io-line:rgba(60,60,67,.18);--io-sub:#6c6c70;--io-hi:rgba(60,60,67,.1);--io-acc:#0a64c8;
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+ background:rgba(242,242,247,.98)!important;-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);
+ border:.5px solid var(--io-line)!important;border-radius:0!important;box-shadow:0 12px 40px rgba(0,0,0,.28)!important;color:#000!important}
+html body #flMenu .fl-mh{background:transparent!important;border:0!important;padding:12px 14px 6px!important}
+html body #flMenu .fl-mh input{background:rgba(118,118,128,.12)!important;border:0!important;border-radius:0!important;font-size:17px!important;padding:9px 12px!important;color:#000!important}
+html body #flMenu .fl-x{border:0!important;background:transparent!important;color:var(--io-acc)!important;border-radius:0!important;font-size:17px!important}
+html body #flMenu .fl-mb{background:transparent!important;padding:6px 14px 18px!important;gap:22px 18px!important;align-content:start}
+html body #flMenu .fl-g{background:transparent!important;border:0!important;padding:0!important;margin:0!important}
+html body #flMenu .fl-g h3{font:400 13px/1.2 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:var(--io-sub)!important;margin:0 0 6px 2px!important;padding:0!important}
+html body #flMenu .fl-g>.fl-i{background:var(--io-row)!important;border:0!important;border-bottom:.5px solid var(--io-line)!important;border-radius:0!important;margin:0!important;min-height:44px!important;padding:10px 38px 10px 12px!important;font:400 17px/1.2 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif!important;color:#000!important;position:relative;width:100%!important;display:flex!important;text-decoration:none}
+html body #flMenu .fl-g>.fl-i:last-child{border-bottom:0!important}
+html body #flMenu .fl-g>.fl-i::after{content:"";position:absolute;right:15px;top:50%;width:8px;height:8px;border-top:2px solid rgba(60,60,67,.3);border-right:2px solid rgba(60,60,67,.3);transform:translateY(-50%) rotate(45deg)}
+html body #flMenu .fl-g>.fl-i[data-strings]::after,html body #flMenu .fl-g>.fl-i[data-rst]::after{display:none}
+html body #flMenu .fl-g>.fl-i:hover,html body #flMenu .fl-g>.fl-i:active{background:#e5e5ea!important}
+html body #flMenu .fl-g>.fl-i i{width:26px!important;height:26px;line-height:26px;margin-right:10px;text-align:center;background:var(--io-acc);color:#fff;font-size:15px!important;flex:none}
+html body #flMenu .fl-g.fl-sg>.fl-i{min-height:40px!important;font-size:16px!important;padding-top:7px!important;padding-bottom:7px!important}
+html body #flMenu .fl-g.fl-sg>.fl-i i{background:transparent;color:inherit;width:22px;height:22px;line-height:22px}
+html body #flMenu .fl-g>.fl-i.fl-danger{color:#d70015!important}
+html body #flMenu .fl-g>.fl-i[data-rst]{color:#d70015!important;justify-content:center}
+html body #flMenu .fl-g>.fl-i[data-rst] i{background:transparent;color:inherit}
+html body #flMenu .fl-g>.fl-i.fl-danger[data-rst]{background:#d70015!important;color:#fff!important}
+html body #flMenu .fl-g.fl-secs{border:0!important;padding:0!important;margin:0!important}
+@media(max-width:720px){html body #flMenu:not(#_){border-radius:0!important;border-left:0!important;border-right:0!important}html body #flMenu .fl-mb{grid-template-columns:1fr!important}}
+html body #flMenu .fl-mh input:focus{outline:2px solid var(--io-acc)!important;outline-offset:0}
+html[data-theme=dark] body #flMenu:not(#_),html[data-theme=midnight] body #flMenu:not(#_),html[data-theme=contrast] body #flMenu:not(#_),html[data-theme=stage] body #flMenu:not(#_),html[data-theme=forest] body #flMenu:not(#_){--io-row:#1c1c1e;--io-line:rgba(84,84,88,.6);--io-sub:#98989f;--io-acc:#0a84ff;background:rgba(0,0,0,.98)!important;color:#fff!important}
+html[data-theme=dark] body #flMenu .fl-g>.fl-i,html[data-theme=midnight] body #flMenu .fl-g>.fl-i,html[data-theme=contrast] body #flMenu .fl-g>.fl-i,html[data-theme=stage] body #flMenu .fl-g>.fl-i,html[data-theme=forest] body #flMenu .fl-g>.fl-i{color:#fff!important}
+html[data-theme=dark] body #flMenu .fl-g>.fl-i:hover,html[data-theme=midnight] body #flMenu .fl-g>.fl-i:hover,html[data-theme=contrast] body #flMenu .fl-g>.fl-i:hover,html[data-theme=stage] body #flMenu .fl-g>.fl-i:hover,html[data-theme=forest] body #flMenu .fl-g>.fl-i:hover{background:#2c2c2e!important}
+html[data-theme=dark] body #flMenu .fl-mh input,html[data-theme=midnight] body #flMenu .fl-mh input,html[data-theme=contrast] body #flMenu .fl-mh input,html[data-theme=stage] body #flMenu .fl-mh input,html[data-theme=forest] body #flMenu .fl-mh input{color:#fff!important}
+/* The Original site's header drop-down menus and dialogs: same grouped-list look. */
+html body .st-dd-menu:not(#_){background:#fff!important;border:.5px solid rgba(60,60,67,.25)!important;border-radius:0!important;box-shadow:0 10px 32px rgba(0,0,0,.22)!important;padding:0!important;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif}
+html body .st-dd-menu a:not(#_){min-height:44px;display:flex;align-items:center;justify-content:flex-start!important;text-align:left!important;gap:10px;border:0!important;border-bottom:.5px solid rgba(60,60,67,.18)!important;border-radius:0!important;font-size:17px!important;font-weight:400;padding:10px 14px!important;color:#000!important;background:#fff!important}
+html body .st-dd-menu a:last-child{border-bottom:0!important}
+html body .st-dd-menu a:hover,html body .st-dd-menu a:focus-visible{background:#e5e5ea!important}
+html body .st-dd-menu h3{margin:0!important;padding:10px 14px 4px!important;font:400 13px/1.2 -apple-system,BlinkMacSystemFont,system-ui,sans-serif!important;letter-spacing:.02em;text-transform:uppercase;color:#6c6c70!important;background:#f2f2f7!important}
+html body .mrg-dlg:not(#_){border-radius:0!important;border:.5px solid rgba(60,60,67,.25)!important;border-top:.5px solid rgba(60,60,67,.25)!important;box-shadow:0 14px 44px rgba(0,0,0,.3)!important;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif}
+html body #modal>*:not(#_),html body .mrg-dlg *:not(#_){border-radius:0!important}
+html[data-theme=dark] body .st-dd-menu:not(#_),html[data-theme=midnight] body .st-dd-menu:not(#_){background:#1c1c1e!important}
+html[data-theme=dark] body .st-dd-menu a,html[data-theme=midnight] body .st-dd-menu a{background:#1c1c1e!important;color:#fff!important}
+html[data-theme=dark] body .st-dd-menu h3,html[data-theme=midnight] body .st-dd-menu h3{background:#000!important;color:#98989f!important}

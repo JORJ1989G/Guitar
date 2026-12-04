@@ -1,0 +1,87 @@
+/* Section 32: Library. Each rule is one numbered improvement. */
+/* 58. The strip has comfortable spacing */
+html body #mbox .mrg-lb{display:flex;flex-direction:column;gap:8px;padding:6px 0 10px;margin:8px 0}
+/* 59. Areas are framed */
+html body #mbox .mrg-lb details{border:1px solid var(--line);padding:0 10px}
+/* 60. Area headings are bold and easy to tap */
+html body #mbox .mrg-lb summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 61. The quick controls have their own frame */
+html body #mbox .mrg-lb>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 62. Content wraps */
+html body #mbox .mrg-lb .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 63. Buttons are easy to tap */
+html body #mbox .mrg-lb button{min-height:38px;padding:6px 12px}
+/* 64. Chosen buttons are filled */
+html body #mbox .mrg-lb button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 65. Info lines span the row */
+html body #mbox .mrg-lb .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere;text-align:center}
+/* 66. Empty info lines take no space */
+html body #mbox .mrg-lb .mrg-info:empty{display:none}
+/* 67. Hints are small and quiet */
+html body #mbox .mrg-lb .mrg-hint{font-size:12px;color:var(--mut);margin:0;flex:1 1 100%}
+/* 68. Messages are bold and stay visible */
+html body #mbox .mrg-lb .mrg-msg{margin:0;font-weight:700;min-height:1em}
+/* 69. Text boxes are easy to type in */
+html body #mbox .mrg-lb :is(input[type=text],input[type=search]){flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 70. Lists are easy to tap */
+html body #mbox .mrg-lb select{min-height:40px;font-size:16px;max-width:100%}
+/* 71. Switch rows are easy to hit */
+html body #mbox .mrg-lb .mrg-wide{display:flex;gap:8px;align-items:center;min-height:40px}
+/* 72. Button groups wrap */
+html body #mbox .mrg-lb .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 73. Hidden parts take no room */
+html body #mbox .mrg-lb [hidden]{display:none!important}
+/* 74. Help text keeps a readable width */
+html body #mbox .mrg-lb :is(ul,p){max-width:70ch;flex:1 1 100%;margin:0 0 4px}
+/* 75. Keyboard focus is clear */
+html body #mbox .mrg-lb :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 76. Phones let the tab buttons share the row */
+@media (max-width:560px){html body #mbox .mrg-lb .mrg-cat button{flex:1 1 40%;min-width:0}}
+/* 77. Hidden file pickers take no room */
+html body #mbox .mrg-lb .mrg-gone{display:none!important}
+/* 78. Large buttons for touch */
+html body #mbox.mrg-big .mrg-lb button{min-height:52px;font-size:17px;padding:10px 16px}
+/* 79. Large buttons also grow the saved-list buttons */
+html body #mbox.mrg-big .x101t .btn{min-height:44px}
+/* 80. Compact mode tightens spacing */
+html body #mbox.mrg-compact .mrg-lb{gap:4px;padding:2px 0 4px}
+/* 81. Compact mode shrinks buttons */
+html body #mbox.mrg-compact .mrg-lb button{min-height:30px;padding:3px 8px;font-size:13px}
+/* 82. High contrast uses black and white */
+html body #mbox.mrg-hc{background:#000;color:#fff}
+/* 83. High contrast chosen buttons are yellow */
+html body #mbox.mrg-hc .mrg-lb button[aria-pressed=true]{background:#ffd400;color:#000}
+/* 84. High contrast drum steps have a white edge */
+html body #mbox.mrg-hc .x101st{border:2px solid #fff}
+/* 85. Drum steps are larger on touch screens */
+@media (pointer:coarse){html body #mbox.x101lib .x101st{min-width:30px;min-height:30px}}
+/* 86. The drum table can scroll sideways on phones */
+@media (max-width:560px){html body #mbox.x101lib .x101tw{overflow-x:auto}}
+/* 87. Saved-item rows are separated */
+html body #mbox.x101lib .x101t tr{border-bottom:1px solid var(--line)}
+/* 88. Saved-item buttons are easier to tap */
+html body #mbox.x101lib .x101t .btn.sm{min-height:36px;padding:4px 10px}
+/* 89. Note buttons are easier to tap */
+html body #mbox.x101lib .x101tg .pill{min-height:36px;min-width:44px}
+/* 90. Tabs wrap on narrow screens */
+html body #mbox.x101lib .x101tabs{display:flex;flex-wrap:wrap;gap:6px}
+/* 91. The dialog can use the full height on phones */
+@media (max-width:560px){html body #mbox.x101lib{max-height:92vh;overflow:auto}}
+/* 92. Name boxes in the old form are wider */
+html body #mbox.x101lib input[maxlength="40"]{max-width:100%;min-height:40px}
+/* 93. The old Done button is easy to hit */
+html body #mbox.x101lib [data-act=closeModal]{min-height:44px}
+/* 94. Preset buttons are compact */
+html body #mbox .mrg-lb [data-tk]{padding:4px 10px;min-height:34px}
+/* 95. Tab hints use the full row */
+html body #mbox .mrg-lb .mrg-hint{flex:1 1 100%}
+/* 96. The note buttons wrap with a gap */
+html body #mbox.x101lib .x101tg{display:flex;flex-wrap:wrap;gap:6px}
+/* 97. Drum row names stay visible when scrolling */
+html body #mbox.x101lib .x101dr th{position:sticky;left:0;background:var(--panel,#fff);z-index:1}
+/* 98. Headings are smaller on phones */
+@media (max-width:560px){html body #mbox.x101lib h2{font-size:20px}}
+/* 99. Saved-item names wrap */
+html body #mbox.x101lib .x101t td b{overflow-wrap:anywhere}
+/* 100. The panel does not print */
+@media print{html body #mbox .mrg-lb{display:none}}

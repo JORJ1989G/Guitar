@@ -1,0 +1,93 @@
+/* Section 12: Favourites. Each rule is one numbered improvement. */
+/* 57. Tools sit in one tidy panel */
+html body #sec_favs .mrg-nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px;margin:0 8px 8px;background:var(--panel2,rgba(127,127,127,.08))}
+/* 58. Tool buttons are comfortable to tap */
+html body #sec_favs .mrg-nav :is(button,select,.mrg-file){min-height:36px;padding:6px 12px}
+/* 59. Save button is the clear main action */
+html body #sec_favs .mrg-nav button.main{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700;min-height:42px}
+/* 60. Pressed options are filled */
+html body #sec_favs .mrg-nav button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 61. Disabled buttons look inactive */
+html body #sec_favs .mrg-nav button:disabled{opacity:.45;cursor:default}
+/* 62. Hidden controls take no space */
+html body #sec_favs :is(button,div,.mrg-empty,.mrg-nomatch)[hidden]{display:none!important}
+/* 63. Restore looks like the other buttons */
+html body #sec_favs .mrg-nav .mrg-file{display:inline-flex;align-items:center;border:1px solid var(--line);cursor:pointer;font-size:13px}
+/* 64. Restore’s file box is hidden */
+html body #sec_favs .mrg-nav .mrg-file input{position:absolute;width:1px;height:1px;opacity:0}
+/* 65. Delete all is marked as destructive */
+html body #sec_favs .mrg-nav [data-do=wipe]{border-color:#c0392b;color:#c0392b}
+/* 66. Tour pace menu reads inline */
+html body #sec_favs .mrg-nav label:not(.mrg-file){display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--mut)}
+/* 67. Search and filters share one row */
+html body #sec_favs .mrg-filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 8px 8px}
+/* 68. Search box is roomy */
+html body #sec_favs .mrg-filters input{flex:1 1 220px;min-height:36px;padding:6px 10px}
+/* 69. Filter menus are easy to tap */
+html body #sec_favs .mrg-filters :is(select,button){min-height:36px}
+/* 70. Filter menu names are quiet */
+html body #sec_favs .mrg-filters label{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--mut)}
+/* 71. An empty list hides the tools that need favourites */
+html body #sec_favs.mrg-none-saved :is(.mrg-filters,[data-do=edit],[data-do=prev],[data-do=next],[data-do=rand],[data-do=tour],[data-do=copy],[data-do=save],[data-do=list],[data-do=large],label:not(.mrg-file)){display:none}
+/* 72. Count and messages share a line */
+html body #sec_favs .mrg-status{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 8px 6px;font-size:13px;color:var(--mut)}
+/* 73. Messages stand out from the count */
+html body #sec_favs .mrg-msg{color:var(--txt);font-weight:600}
+/* 74. Empty message is a welcoming box */
+html body #sec_favs .mrg-empty{margin:0 8px 8px;padding:20px;border:1px dashed var(--line);text-align:center}
+/* 75. Empty message heading is clear */
+html body #sec_favs .mrg-empty b{font-size:17px}
+/* 76. No-results note is easy to spot */
+html body #sec_favs .mrg-nomatch{margin:0 8px 8px;padding:12px;border:1px dashed var(--line)}
+/* 77. Cards sit in an even grid */
+html body #sec_favs #favs>.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+/* 78. Each card and its delete button stay together */
+html body #sec_favs #favs>.chips>span{display:flex!important;align-items:stretch;position:relative;min-width:0;border-left:5px solid #ffb300}
+/* 79. Filtered cards are fully hidden */
+html body #sec_favs #favs>.chips>span.mrg-off.mrg-off{display:none!important}
+/* 80. Scale cards have a blue stripe */
+html body #sec_favs #favs>.chips>span[data-mode=scales]{border-left-color:#2f6fd0}
+/* 81. Chord cards have a green stripe */
+html body #sec_favs #favs>.chips>span[data-mode=chords]{border-left-color:#2e9e5b}
+/* 82. Interval cards have a purple stripe */
+html body #sec_favs #favs>.chips>span[data-mode=intervals]{border-left-color:#8656c4}
+/* 83. Progression cards have an orange stripe */
+html body #sec_favs #favs>.chips>span[data-mode=progress]{border-left-color:#d9730d}
+/* 84. Card body fills the space */
+html body #sec_favs #favs>.chips>span>.chip{flex:1;min-width:0;min-height:52px;flex-direction:column!important;align-items:flex-start!important;justify-content:center;gap:2px!important;text-align:left;padding:6px 10px}
+/* 85. Long names wrap instead of overflowing */
+html body #sec_favs #favs>.chips>span>.chip b{font-size:15px!important;white-space:normal;overflow-wrap:anywhere}
+/* 86. The type is shown in plain words */
+html body #sec_favs #favs>.chips>span small[data-nice]{font-size:0}
+/* 87. Plain type words are legible */
+html body #sec_favs #favs>.chips>span small[data-nice]::after{content:attr(data-nice);font-size:12px;color:var(--mut)}
+/* 88. Card numbers sit in the corner */
+html body #sec_favs #favs>.chips>span::after{content:attr(data-n);position:absolute;top:2px;right:6px;font-size:11px;color:var(--mut);pointer-events:none}
+/* 89. Delete buttons are hidden outside editing */
+html body #sec_favs #favs>.chips>span>[data-act=favDel]{display:none}
+/* 90. Editing shows large delete buttons */
+html body #sec_favs.mrg-edit #favs>.chips>span>[data-act=favDel]{display:block;min-width:44px;color:#c0392b}
+/* 91. Numbers move aside while editing */
+html body #sec_favs.mrg-edit #favs>.chips>span::after{right:50px}
+/* 92. The opened favourite is framed */
+html body #sec_favs #favs>.chips>span.mrg-cur>.chip{box-shadow:inset 0 0 0 3px var(--acc)}
+/* 93. Keyboard focus is obvious */
+html body #sec_favs :is(button,select,input,.mrg-file):focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 94. List view shows one favourite per line */
+html body #sec_favs.mrg-list #favs>.chips{grid-template-columns:1fr}
+/* 95. Large view makes cards taller */
+html body #sec_favs.mrg-large #favs>.chips>span>.chip{min-height:80px}
+/* 96. Large view enlarges names */
+html body #sec_favs.mrg-large #favs>.chips>span>.chip b{font-size:20px!important}
+/* 97. Content has side margins */
+html body #sec_favs #favs{padding:0 8px 8px}
+/* 98. Phone: tool buttons share the width */
+@media (max-width:640px){html body #sec_favs .mrg-nav :is(button,.mrg-file){flex:1 1 30%;justify-content:center;min-height:42px}}
+/* 99. Phone: cards two across */
+@media (max-width:640px){html body #sec_favs #favs>.chips{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+/* 100. Phone: search takes a full line */
+@media (max-width:640px){html body #sec_favs .mrg-filters input{flex-basis:100%}}
+/* Shared fix: hide parts by class, never by the hidden attribute, which makes the app hide the whole card. */
+html body #sec_favs .mrg-gone.mrg-gone.mrg-gone{display:none!important}
+/* The empty box already explains how to save, so the older hint is not repeated. */
+html body #sec_favs.mrg-none-saved #favs>.row>.mut{display:none}

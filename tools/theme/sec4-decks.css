@@ -1,0 +1,101 @@
+/* Section 4: Theory Decks. Each rule is one numbered improvement. */
+/* 51. Intro keeps a readable line length */
+html body #tdecks #tdBody>p.mut{max-width:75ch}
+/* 52. View tabs and filters wrap with even gaps */
+html body #tdecks .l31bar{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:0 0 8px}
+/* 53. View tabs are bigger targets */
+html body #tdecks [data-x=tdView]{min-height:40px;padding:6px 16px}
+/* 54. Filter labels sit above their fields */
+html body #tdecks .l31bar label{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:600;color:var(--mut)}
+/* 55. Filter fields share one height */
+html body #tdecks .l31bar :is(select,input[type=text]){min-height:40px;font-size:15px;color:var(--txt)}
+/* 56. Search grows to fill spare space */
+html body #tdecks .l31bar label:has([data-k=q]){flex:1 1 180px}
+/* 57. Filter buttons match field height */
+html body #tdecks .l31bar button{min-height:40px}
+/* 58. Quick bar is a quiet strip */
+html body #tdecks .mrg-quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;background:var(--panel2);margin:0 14px 8px}
+/* 59. Quick buttons are comfortable */
+html body #tdecks .mrg-quick button{min-height:36px;padding:4px 10px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font:inherit;font-size:14px;cursor:pointer}
+/* 60. Active switches are solid */
+html body #tdecks .mrg-quick button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+/* 61. Disabled quick buttons look disabled */
+html body #tdecks .mrg-quick button:disabled{opacity:.45;cursor:default}
+/* 62. Status line is clear and on its own row */
+html body #tdecks .mrg-status{font-weight:700;margin:8px 14px 6px}
+/* 63. Card grid adapts to the width */
+html body #tdecks #tdOut .tdgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+/* 64. Cards stack their parts */
+html body #tdecks #tdOut .tdgrid .tdcard{display:flex;flex-direction:column;gap:6px;padding:12px;min-width:0}
+/* 65. Card buttons line up along the bottom */
+html body #tdecks #tdOut .tdgrid .tdcard>.row:last-child{margin-top:auto}
+/* 66. Card action buttons form two even columns */
+html body #tdecks #tdOut .tdgrid .tdcard>.row:last-child{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+/* 67. Card action buttons are easy to tap */
+html body #tdecks #tdOut .tdcard button{min-height:38px}
+/* 68. Card names are larger */
+html body #tdecks #tdOut .tdhd b{font-size:18px}
+/* 69. Card header wraps cleanly */
+html body #tdecks #tdOut .tdhd{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+/* 70. Notes are highlighted as the key fact */
+html body #tdecks #tdOut .tdkey{background:var(--panel2);padding:6px 10px;font-weight:700;font-size:16px}
+/* 71. Detail tables use the full card width */
+html body #tdecks #tdOut table.tdrows{width:100%;border-collapse:collapse;font-size:14px}
+/* 72. Detail rows have thin dividers */
+html body #tdecks #tdOut table.tdrows :is(th,td){border-bottom:1px solid var(--line);padding:3px 4px;text-align:left;background:transparent}
+/* 73. Descriptions have calm line spacing */
+html body #tdecks #tdOut .tdcard p{margin:4px 0;line-height:1.45}
+/* 74. Strong focus ring everywhere */
+html body #tdecks :focus-visible{outline:3px solid #e2574c;outline-offset:2px}
+/* 75. Page controls are centred */
+html body #tdecks #tdOut>.row:has([data-x=tdPg]){display:flex;flex-wrap:wrap;justify-content:center;gap:10px;align-items:center;margin:0 0 10px}
+/* 76. Bottom page controls */
+html body #tdecks #tdOut .mrg-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;align-items:center;margin:12px 0 0}
+/* 77. Added buttons match the app */
+html body #tdecks #tdOut :is(.mrg-foot,.mrg-empty,.mrg-dealrow) button{min-height:40px;padding:4px 14px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);font:inherit;cursor:pointer}
+/* 78. Empty states are clear and centred */
+html body #tdecks #tdOut .mrg-empty{text-align:center;padding:20px}
+/* 79. Flash card is centred and roomy */
+html body #tdecks #tdOut .tdfront{max-width:640px;margin:10px auto;min-height:200px;text-align:center;padding:24px}
+/* 80. Flash-card title is large */
+html body #tdecks #tdOut .tdfront .tdhd{justify-content:center;font-size:1.4em}
+/* 81. Progress bar spans the width */
+html body #tdecks #tdOut progress{width:100%;height:8px;accent-color:var(--acc)}
+/* 82. Shortcut hints are small and quiet */
+html body #tdecks #tdOut .mrg-hint{font-size:13px;color:var(--mut);text-align:center}
+/* 83. Quiz answers form a two-column grid */
+html body #tdecks #tdOut .row:has([data-x=tdAns]){display:grid;grid-template-columns:1fr 1fr;gap:8px}
+/* 84. Quiz answers are large */
+html body #tdecks #tdOut [data-x=tdAns]{min-height:52px;text-align:left;padding:8px 14px}
+/* 85. Quiz answer numbers shown */
+html body #tdecks #tdOut [data-x=tdAns][data-n]::before{content:attr(data-n) ". ";opacity:.65}
+/* 86. Deal decks form tidy columns */
+html body #tdecks #tdOut .mrg-decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+/* 87. Each deal deck is a tappable tile */
+html body #tdecks #tdOut .mrg-decks label{display:flex;gap:8px;align-items:center;min-height:40px;padding:4px 10px;border:1px solid var(--line);margin:0}
+/* 88. Chosen deal decks are highlighted */
+html body #tdecks #tdOut .mrg-decks label:has(:checked){border-color:var(--acc);background:var(--panel2)}
+/* 89. Compact: smaller cards fit more per row */
+html body #tdecks.mrg-compact #tdOut .tdgrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+/* 90. Hide descriptions when switched off */
+html body #tdecks.mrg-nodesc #tdOut .tdcard>p:not(.mut){display:none}
+/* 91. Hide detail tables when switched off */
+html body #tdecks.mrg-nodetail #tdOut table.tdrows{display:none}
+/* 92. Self-test blurs notes and details */
+html body #tdecks.mrg-blur #tdOut .tdcard:not(.mrg-shown) :is(.tdkey,table.tdrows){filter:blur(7px);user-select:none}
+/* 93. Phone: one card per row */
+@media (max-width:640px){html body #tdecks #tdOut .tdgrid{grid-template-columns:1fr}}
+/* 94. Phone: filters take half rows */
+@media (max-width:640px){html body #tdecks .l31bar label{flex:1 1 45%;min-width:0}}
+/* 95. Phone: filter fields fill their column */
+@media (max-width:640px){html body #tdecks .l31bar label :is(select,input){width:100%;min-width:0}}
+/* 96. Phone: quiz answers in one column */
+@media (max-width:640px){html body #tdecks #tdOut .row:has([data-x=tdAns]){grid-template-columns:1fr}}
+/* 97. Phone: quick bar scrolls sideways instead of stacking */
+@media (max-width:640px){html body #tdecks .mrg-quick{flex-wrap:nowrap;overflow-x:auto}}
+/* 98. Phone: quick buttons keep their width */
+@media (max-width:640px){html body #tdecks .mrg-quick>*{flex:0 0 auto}}
+/* 99. Touch screens get taller buttons */
+@media (pointer:coarse){html body #tdecks button{min-height:44px}}
+/* 100. Printing shows cards only */
+@media print{html body #tdecks :is(.l31bar,.mrg-quick,.mrg-status,.mrg-foot,#tdOut button){display:none!important}}
