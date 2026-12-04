@@ -1,0 +1,83 @@
+/* Section 27: Song Strip. Each rule is one numbered improvement. */
+/* 61. The strip has comfortable spacing */
+html body #songstrip .mrg-ssp{display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px}
+/* 62. Areas are framed */
+html body #songstrip .mrg-ssp details{border:1px solid var(--line);padding:0 10px}
+/* 63. Area headings are bold and easy to tap */
+html body #songstrip .mrg-ssp summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 64. The quick controls have their own frame */
+html body #songstrip .mrg-ssp>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 65. Content wraps */
+html body #songstrip .mrg-ssp .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 66. Buttons are easy to tap */
+html body #songstrip .mrg-ssp button{min-height:38px;padding:6px 12px}
+/* 67. Play is large and clear */
+html body #songstrip .mrg-ssp [data-m=play]{min-height:52px;min-width:130px;font-size:18px;font-weight:700}
+/* 68. While playing, Play turns red */
+html body #songstrip .mrg-ssp [data-m=play][aria-pressed=true]{background:#c0392b;color:#fff;border-color:#c0392b}
+/* 69. Chosen buttons are filled */
+html body #songstrip .mrg-ssp button[aria-pressed=true]:not([data-m=play]){background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 70. The playing chord is shown in huge letters */
+html body #songstrip .mrg-ssp .mrg-bigchord{flex:1 1 100%;font-size:clamp(48px,14vw,120px);font-weight:800;line-height:1;text-align:center;font-variant-numeric:tabular-nums}
+/* 71. Info lines span the row */
+html body #songstrip .mrg-ssp .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere;text-align:center}
+/* 72. Empty info lines take no space */
+html body #songstrip .mrg-ssp .mrg-info:empty{display:none}
+/* 73. Hints are small and quiet */
+html body #songstrip .mrg-ssp .mrg-hint{font-size:12px;color:var(--mut);margin:0;flex:1 1 100%}
+/* 74. Messages are bold and stay visible */
+html body #songstrip .mrg-ssp .mrg-msg{margin:0;font-weight:700;min-height:1em;position:sticky;top:0;background:var(--bg);z-index:2}
+/* 75. Tempo box is wide enough for three digits */
+html body #songstrip .mrg-ssp input[type=number]{width:84px;min-height:42px;font-size:18px;text-align:center}
+/* 76. Text boxes are easy to type in */
+html body #songstrip .mrg-ssp input[type=text]{flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 77. Lists are easy to tap */
+html body #songstrip .mrg-ssp select{min-height:40px;font-size:16px;max-width:100%}
+/* 78. Switch rows are easy to hit */
+html body #songstrip .mrg-ssp .mrg-wide{display:flex;gap:8px;align-items:center;min-height:40px}
+/* 79. Checkboxes are large */
+html body #songstrip .mrg-ssp input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+/* 80. Button groups wrap */
+html body #songstrip .mrg-ssp .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 81. Help text keeps a readable width */
+html body #songstrip .mrg-ssp :is(ul,p){max-width:70ch;flex:1 1 100%;margin:0 0 4px}
+/* 82. Keyboard focus is clear */
+html body #songstrip .mrg-ssp :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 83. Phones make Play fill the row */
+@media (max-width:560px){html body #songstrip .mrg-ssp [data-m=play]{flex:1 1 100%}}
+/* 84. Hidden file pickers take no room */
+html body #songstrip .mrg-ssp .mrg-gone{display:none!important}
+/* 85. Small size: compact chord boxes */
+html body #songstrip.mrg-zS .jsn{font-size:14px}
+/* 86. Medium size: the app’s own size */
+html body #songstrip.mrg-zM .jsn{font-size:18px}
+/* 87. Large size: bigger chord names */
+html body #songstrip.mrg-zL .jsn{font-size:26px}
+/* 88. Extra large size: readable from across the room */
+html body #songstrip.mrg-zXL .jsn{font-size:40px;line-height:1.1}
+/* 89. Strum marks grow with the size */
+html body #songstrip.mrg-zL .jss,html body #songstrip.mrg-zXL .jss{font-size:20px}
+/* 90. Fixed number of chords per row (2) */
+html body #songstrip.mrg-c2 .jsgrid{display:grid;grid-template-columns:repeat(2,1fr)}
+/* 91. Fixed number of chords per row (3) */
+html body #songstrip.mrg-c3 .jsgrid{display:grid;grid-template-columns:repeat(3,1fr)}
+/* 92. Fixed number of chords per row (4) */
+html body #songstrip.mrg-c4 .jsgrid{display:grid;grid-template-columns:repeat(4,1fr)}
+/* 93. Fixed number of chords per row (6) */
+html body #songstrip.mrg-c6 .jsgrid{display:grid;grid-template-columns:repeat(6,1fr)}
+/* 94. Chords only hides the strum marks */
+html body #songstrip.mrg-chordsonly .jsbs{display:none!important}
+/* 95. Beat numbers can be hidden */
+html body #songstrip.mrg-nonums .jsb em{display:none!important}
+/* 96. The big chord can stay pinned */
+html body #songstrip.mrg-pin .jsbig{position:sticky;top:0;z-index:3;background:var(--bg)}
+/* 97. High contrast uses black and white */
+html body #songstrip.mrg-hc #ssBody{background:#000;color:#fff}
+/* 98. High contrast lights the playing chord */
+html body #songstrip.mrg-hc .jsc.on{background:#ffd400;color:#000}
+/* 99. The playing chord is outlined clearly */
+html body #songstrip .jsc.on{outline:3px solid var(--acc);outline-offset:2px}
+/* 100. Full screen gives the card a clean background */
+html body #songstrip:fullscreen{background:var(--bg);overflow:auto;padding:12px}
+html body #songstrip[open]>.mrg-ssp.mrg-ssp{display:flex!important;height:auto!important;visibility:visible!important}
+html body #songstrip:not([open])>.mrg-ssp.mrg-ssp{display:none!important}

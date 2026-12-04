@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=beta/index.html">
+<title>ManicRulesGuitar – fretboard, scales, chords, lessons and games</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ManicRulesGuitar: a free offline fretboard for guitar, bass, banjo, mandolin, ukulele and more – scales, chords, intervals, lessons, games and a jam band.">
+<meta name="theme-color" content="#163c7c">
+<link rel="canonical" href="https://jackrosejr.github.io/guitar/beta/index.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>
+/* 2.42: the start page that asked "Original or Beta?" is gone. This address opens the app; everything that
+   page linked to (Original site, guide, downloads, features, privacy) is in the app's Menu under "Site".
+   Old links such as index.html?choose and index.html#lessons keep working. */
+(function () {
+  var q = '';
+  try { var p = new URLSearchParams(location.search); p.delete('choose'); q = p.toString(); } catch (e) {}
+  location.replace('beta/index.html' + (q ? '?' + q : '') + location.hash);
+})();
+</script>
+<style>html{background:#edf1f6}body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14213d;margin:12vh auto;max-width:32em;padding:0 16px}a{color:#1f55ab}</style>
+</head>
+<body>
+<h1 style="font-size:22px">ManicRulesGuitar</h1>
+<p><a href="beta/index.html">Open ManicRulesGuitar</a> · <a href="original/index.html">Open the Original site</a></p>
+</body>
+</html>

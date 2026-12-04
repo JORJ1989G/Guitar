@@ -1,0 +1,97 @@
+/* Section 10: Chord voicings. Each rule is one numbered improvement. */
+/* 55. Tools sit in one tidy panel */
+html body #sec_voicings .mrg-nav{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end;padding:10px;margin:0 8px 8px;background:var(--panel2,rgba(127,127,127,.08))}
+/* 56. Hidden tool panel takes no space */
+html body #sec_voicings :is(.mrg-nav,.mrg-empty,.mrg-status,.mrg-none)[hidden]{display:none!important}
+/* 57. Tool buttons are comfortable to tap */
+html body #sec_voicings .mrg-nav button{min-height:36px;padding:6px 12px}
+/* 58. Menus are comfortable to tap */
+html body #sec_voicings .mrg-nav select{min-height:36px;max-width:100%}
+/* 59. Menu names sit above each menu */
+html body #sec_voicings .mrg-nav label{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--mut)}
+/* 60. Pressed tools are clearly filled */
+html body #sec_voicings .mrg-nav button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 61. Disabled tools look inactive */
+html body #sec_voicings .mrg-nav button:disabled{opacity:.45;cursor:default}
+/* 62. Keyboard focus is obvious on tools */
+html body #sec_voicings :is(button,select):focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 63. Status line has its own space */
+html body #sec_voicings .mrg-status{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 8px 8px;font-size:13px;color:var(--mut)}
+/* 64. Selected-shape description stands out */
+html body #sec_voicings .mrg-picked{color:var(--txt);font-weight:600}
+/* 65. Empty-filter help is easy to spot */
+html body #sec_voicings .mrg-none{margin:0 8px 8px;padding:12px;border:1px dashed var(--line)}
+/* 66. Empty card message is centred */
+html body #sec_voicings .mrg-empty{text-align:center;padding:22px 12px}
+/* 67. Empty card button is prominent */
+html body #sec_voicings .mrg-empty button{min-height:44px;padding:8px 20px;background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600}
+/* 68. Empty card text is readable */
+html body #sec_voicings .mrg-empty p{margin:0 0 12px;font-size:15px}
+/* 69. Existing top buttons line up with the tools */
+html body #sec_voicings .l50row{display:flex;flex-wrap:wrap;gap:6px;height:auto;margin:0 8px 8px}
+/* 70. Existing top buttons are easier to tap */
+html body #sec_voicings .l50row button{min-height:36px}
+/* 71. Shapes sit in an even grid */
+html body #sec_voicings #voicings>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(116px,1fr));gap:10px;align-items:stretch}
+/* 72. Shape cards fill their cell */
+html body #sec_voicings #voicings .vo{display:flex;flex-direction:column;align-items:center;width:100%;margin:0;min-width:0}
+/* 73. Diagrams scale inside the card */
+html body #sec_voicings #voicings .vo svg{max-width:100%;height:auto}
+/* 74. Fingering numbers are larger and spaced */
+html body #sec_voicings #voicings .vo small{font-size:14px;letter-spacing:1px;color:var(--txt);margin-top:4px}
+/* 75. CAGED captions stay compact */
+html body #sec_voicings #voicings .vo[data-act=caged] small{font-size:12px;letter-spacing:0}
+/* 76. Hover highlights a shape */
+html body #sec_voicings #voicings .vo:hover{border-color:var(--acc)}
+/* 77. Selected shape has a strong frame */
+html body #sec_voicings #voicings .vo.on{box-shadow:inset 0 0 0 3px var(--acc);border-color:var(--acc)}
+/* 78. Focused shape has an outline */
+html body #sec_voicings #voicings .vo:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 79. Filtered shapes are fully hidden */
+html body #sec_voicings #voicings .mrg-off.mrg-off.mrg-off{display:none!important}
+/* 80. Position label is small and quiet */
+html body #sec_voicings #voicings .mrg-pos{font-size:11px;color:var(--mut)}
+/* 81. Difficulty label is shown under the position */
+html body #sec_voicings #voicings .mrg-level{font-size:11px;font-weight:600;margin-top:2px;padding:0 6px;border:1px solid var(--line)}
+/* 82. Easy shapes have a green edge */
+html body #sec_voicings #voicings .mrg-level[data-v=Easy]{border-color:#2e9e5b}
+/* 83. Medium shapes have an amber edge */
+html body #sec_voicings #voicings .mrg-level[data-v=Medium]{border-color:#c98a00}
+/* 84. Hard shapes have a red edge */
+html body #sec_voicings #voicings .mrg-level[data-v=Hard]{border-color:#d04545}
+/* 85. Barre label is subtle */
+html body #sec_voicings #voicings .mrg-barre{font-size:11px;color:var(--mut);margin-top:2px}
+/* 86. Empty labels take no space */
+html body #sec_voicings #voicings .vo span:empty{display:none}
+/* 87. Favourite star sits in the corner */
+html body #sec_voicings #voicings .mrg-star{position:absolute;top:3px;right:6px;font-size:15px;color:var(--acc)}
+/* 88. Headings are separated by a line */
+html body #sec_voicings #voicings>h3+.grid+h3{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+/* 89. Headings wrap neatly with their buttons */
+html body #sec_voicings #voicings>h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0 10px}
+/* 90. Content has side margins */
+html body #sec_voicings #voicings{padding:0 8px 8px}
+/* 91. Hide-numbers mode blanks the fingerings */
+html body #sec_voicings.mrg-quiz #voicings .vo small{visibility:hidden}
+/* 92. Hide-numbers mode reveals on the selected shape */
+html body #sec_voicings.mrg-quiz #voicings .vo.on small{visibility:visible}
+/* 93. Bigger mode widens the grid */
+html body #sec_voicings.mrg-big #voicings>.grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+/* 94. Bigger mode enlarges the diagrams */
+html body #sec_voicings.mrg-big #voicings .vo svg{width:160px}
+/* 95. Phone: fingering numbers stay on one line */
+@media (max-width:640px){html body #sec_voicings #voicings>.grid .vo small{font-size:11px;letter-spacing:0;white-space:nowrap;word-spacing:-1px}}
+/* 96. Phone: three shapes fit across */
+@media (max-width:640px){html body #sec_voicings #voicings>.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}}
+/* 97. Phone: bigger mode shows two across */
+@media (max-width:640px){html body #sec_voicings.mrg-big #voicings>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 98. Phone: menus share the width two per row */
+@media (max-width:640px){html body #sec_voicings .mrg-nav label{flex:1 1 42%}}
+/* 99. Phone: tool buttons share the width */
+@media (max-width:640px){html body #sec_voicings .mrg-nav>button{flex:1 1 30%;min-height:40px}}
+/* 100. Printing leaves out the tools */
+@media print{html body #sec_voicings :is(.mrg-nav,.mrg-status,.l50row){display:none!important}}
+/* Shared fix: hide parts by class, never by the hidden attribute, which makes the app hide the whole card. */
+html body #sec_voicings .mrg-gone.mrg-gone.mrg-gone{display:none!important}
+/* The card has its own message and button, so the built-in one is not repeated. */
+html body #sec_voicings#sec_voicings[open]::after{content:none!important}

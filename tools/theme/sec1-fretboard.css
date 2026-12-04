@@ -1,0 +1,143 @@
+/* Section 1: Fretboard. Each rule is one numbered improvement. */
+/* 1. More breathing room around the section title */
+html body #sec_boardCard>summary{padding:14px 16px!important}
+/* 2. Title, details and buttons line up on one centre line */
+html body #sec_boardCard>summary{display:flex!important;align-items:center;flex-wrap:wrap;gap:10px}
+/* 3. Larger, clearer section title */
+html body #sec_boardCard>summary .stt{font-size:20px!important;font-weight:700!important}
+/* 4. Tuning and fret count shown as a quiet badge */
+html body #sec_boardCard>summary .sth{background:var(--panel2);padding:3px 10px;font-size:13px!important;color:var(--mut)}
+/* 5. Export and info buttons pushed to the right edge */
+html body #sec_boardCard>summary .xhsum{margin-left:auto!important}
+/* 6. Export button is a 40px touch target */
+html body #sec_boardCard>summary .xhsum{min-width:40px;min-height:40px}
+/* 7. Info button matches the export button size */
+html body #sec_boardCard>summary .x106info{min-width:40px;min-height:40px}
+/* 8. Header highlights on hover to show it collapses */
+html body #sec_boardCard>summary:hover{background:var(--panel2)}
+/* 9. Title text cannot be accidentally selected when toggling */
+html body #sec_boardCard>summary{user-select:none}
+/* 10. Even spacing between toolbar buttons */
+html body #sec_boardCard #x20bar{gap:8px!important}
+/* 11. Toolbar buttons align to a common height */
+html body #sec_boardCard #x20bar{align-items:stretch}
+/* 12. Taller toolbar buttons, easier to hit */
+html body #sec_boardCard #x20bar .x20b{min-height:40px!important}
+/* 13. Roomier padding inside toolbar buttons */
+html body #sec_boardCard #x20bar .x20b{padding:6px 14px!important}
+/* 14. Setting names are muted so values stand out */
+html body #sec_boardCard #x20bar .x20b{color:var(--mut)}
+/* 15. Current values are bold and dark */
+html body #sec_boardCard #x20bar .x20v{color:var(--txt);font-weight:700}
+/* 16. Hovering a toolbar button gives it an accent border */
+html body #sec_boardCard #x20bar .x20b:hover{border-color:var(--acc)!important}
+/* 17. Pressing a button gives a small physical response */
+html body #sec_boardCard #x20bar .x20b:active{transform:translateY(1px)}
+/* 18. The open menu button is solid accent */
+html body #sec_boardCard #x20bar .x20b.on{background:var(--acc)!important;border-color:var(--acc)!important;color:var(--on)!important}
+/* 19. Long values are shortened with an ellipsis */
+html body #sec_boardCard #x20bar .x20v{display:inline-block;max-width:16ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+/* 20. Settings that change the notes get a stronger outline */
+html body #sec_boardCard #x20bar .x20b:has(#x20v_root),html body #sec_boardCard #x20bar .x20b:has(#x20v_scale){box-shadow:inset 0 -3px 0 var(--acc)}
+/* 21. All options button is visually secondary */
+html body #sec_boardCard #x20bar .x20m{background:transparent!important;border-style:dashed!important}
+/* 22. Master Settings looks like a secondary action */
+html body #sec_boardCard #ms102btn{background:transparent!important}
+/* 23. Panel has a tinted background to separate it from the neck */
+html body #sec_boardCard #x20pops .x20p.open{background:var(--panel2)!important}
+/* 24. Accent stripe marks the open panel */
+html body #sec_boardCard #x20pops .x20p.open{border-top:3px solid var(--acc)!important}
+/* 25. Comfortable padding inside panels */
+html body #sec_boardCard #x20pops .x20p.open{padding:14px 56px 14px 14px!important}
+/* 26. Close button sits in the top-right corner */
+html body #sec_boardCard #x20pops .x20p.open{position:relative}
+/* 27. Close button positioned where people expect it */
+html body #sec_boardCard #x20pops .x14close{position:absolute!important;top:10px;right:10px;float:none!important;margin:0!important}
+/* 28. Close button is a 36px target */
+html body #sec_boardCard #x20pops .x14close{width:36px;height:36px}
+/* 29. Close button turns red on hover */
+html body #sec_boardCard #x20pops .x14close:hover{background:#c4342b!important;color:#fff!important}
+/* 30. Panel buttons share a 38px height */
+html body #sec_boardCard #x20pops button.btn{min-height:38px}
+/* 31. Consistent gaps between panel buttons */
+html body #sec_boardCard #x20pops .row{gap:8px!important;flex-wrap:wrap}
+/* 32. Tall panels scroll instead of pushing the neck away */
+html body #sec_boardCard #x20pops .x20p.open{max-height:min(60vh,560px);overflow:auto}
+/* 33. Scrolling a panel does not scroll the page behind */
+html body #sec_boardCard #x20pops .x20p.open{overscroll-behavior:contain}
+/* 34. Play stands out as the main panel action */
+html body #sec_boardCard #x20pops [data-x=boardPlay]{padding-inline:22px!important;font-weight:700}
+/* 35. More options summary looks clickable */
+html body #sec_boardCard .x13d>summary{display:inline-flex;gap:6px;min-height:36px;align-items:center;cursor:pointer;color:var(--acc);font-weight:600}
+/* 36. Option groups flow into tidy columns */
+html body #sec_boardCard .x13grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px!important}
+/* 37. Each option group is a clean card */
+html body #sec_boardCard .x13g{background:var(--panel);border:1px solid var(--line)!important;padding:10px 12px!important;margin:0!important;min-width:0}
+/* 38. Group titles are bold and easy to scan */
+html body #sec_boardCard .x13g legend{font-weight:700;padding:0 6px;color:var(--txt)}
+/* 39. Each option row has room to breathe */
+html body #sec_boardCard .x13c{min-height:36px;align-items:center;gap:8px}
+/* 40. Dropdowns fill the available width */
+html body #sec_boardCard .x13c select{min-height:34px;max-width:100%;flex:1}
+/* 41. Larger checkboxes */
+html body #sec_boardCard .x13c input[type=checkbox]{width:20px;height:20px}
+/* 42. Sliders are wider and use the accent colour */
+html body #sec_boardCard .x13c input[type=range]{flex:1;min-width:110px;accent-color:var(--acc)}
+/* 43. Slider read-outs use equal-width digits */
+html body #sec_boardCard .x13c output{font-variant-numeric:tabular-nums;font-weight:700}
+/* 44. Neck sits in a calm framed tray */
+html body #sec_boardCard .boardwrap{border:1px solid var(--line)!important;padding:6px!important;box-shadow:none!important}
+/* 45. Space between the panel and the neck */
+html body #sec_boardCard .boardwrap{margin-top:12px!important}
+/* 46. Swiping the neck does not trigger browser back */
+html body #sec_boardCard .boardwrap{overscroll-behavior-x:contain}
+/* 47. Visible scrollbar when the neck is wider than the screen */
+html body #sec_boardCard .boardwrap{scrollbar-width:thin;scrollbar-color:var(--acc) transparent}
+/* 48. Clear focus ring on the neck for keyboard users */
+html body #sec_boardCard #fb:focus-visible{outline:3px solid #e2574c!important;outline-offset:3px}
+/* 49. Fret numbers are easier to read */
+html body #sec_boardCard #fb .fnum{font-size:13px}
+/* 50. Landmark fret numbers use the accent colour */
+html body #sec_boardCard #fb .fnum.k{fill:var(--acc);font-weight:700}
+/* 51. String labels are bolder */
+html body #sec_boardCard #fb .slab{font-weight:700}
+/* 52. String-hide areas show a pointer */
+html body #sec_boardCard #fb .slabhit{cursor:pointer}
+/* 53. String-hide areas light up on hover */
+html body #sec_boardCard #fb .slabhit:hover{fill:var(--acc);fill-opacity:.18}
+/* 54. No accidental text selection while tapping frets */
+html body #sec_boardCard #fb{user-select:none;-webkit-user-select:none}
+/* 55. Taps on the neck skip the grey flash and zoom delay */
+html body #sec_boardCard #fb{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+/* 56. Legend items wrap with even spacing */
+html body #sec_boardCard #legend{display:flex;flex-wrap:wrap;gap:8px!important;margin-top:12px!important}
+/* 57. Legend entries are bordered chips that look tappable */
+html body #sec_boardCard #legend .lg{border:1px solid var(--line)!important;background:var(--panel)!important;padding:5px 12px!important}
+/* 58. Legend chips are 36px tall */
+html body #sec_boardCard #legend .lg{min-height:36px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:0 0 auto}
+/* 59. Round colour dots match the round notes on the neck */
+html body #sec_boardCard #legend .lg i{width:14px;height:14px;border-radius:50%!important;margin:0!important;display:inline-block}
+/* 60. Hovering a legend chip highlights it */
+html body #sec_boardCard #legend .lg:hover{border-color:var(--acc)!important}
+/* 61. Hidden notes are struck through, not just faded */
+html body #sec_boardCard #legend .lg[aria-pressed=false]{text-decoration:line-through;opacity:.6;border-style:dashed!important}
+/* 62. Note details sit in their own readable box */
+html body #sec_boardCard .x7bar{background:var(--panel2);border-left:3px solid var(--acc);padding:10px 12px!important;margin-top:10px!important;line-height:1.5}
+/* 63. Phone: toolbar becomes one swipeable row */
+@media (max-width:640px){html body #sec_boardCard #x20bar{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}}
+/* 64. Phone: toolbar buttons snap into place when swiped */
+@media (max-width:640px){html body #sec_boardCard #x20bar>*{scroll-snap-align:start;flex:0 0 auto}}
+/* 65. Phone: option groups stack in one column */
+@media (max-width:640px){html body #sec_boardCard .x13grid{grid-template-columns:1fr}}
+/* 66. Phone: legend scrolls sideways to save height */
+@media (max-width:640px){html body #sec_boardCard #legend{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}}
+/* 67. Phone: tighter side padding gives the neck more width */
+@media (max-width:640px){html body #sec_boardCard #boardCard{padding-inline:6px!important}}
+/* 68. Touch screens get 44px toolbar buttons */
+@media (pointer:coarse){html body #sec_boardCard #x20bar .x20b{min-height:44px!important}}
+/* 69. Smooth hover transitions */
+@media (prefers-reduced-motion:no-preference){html body #sec_boardCard button{transition:background-color .15s,border-color .15s}}
+/* 70. Printing hides the controls and keeps the neck */
+@media print{html body #sec_boardCard #x20bar,html body #sec_boardCard #x20pops,html body #sec_boardCard .x7bar,html body #sec_boardCard summary button{display:none!important}}
+/* 71. Printing keeps the note colours */
+@media print{html body #sec_boardCard #fb,html body #sec_boardCard #legend{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

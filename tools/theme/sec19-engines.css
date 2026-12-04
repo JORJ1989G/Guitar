@@ -1,0 +1,75 @@
+/* Section 19: Sound engines. Each rule is one numbered improvement. */
+/* 66. Panels have comfortable margins */
+html body #engines .mrg-eng{display:flex;flex-direction:column;gap:8px;padding:6px 12px 14px}
+/* 67. Panels are framed */
+html body #engines .mrg-eng details{border:1px solid var(--line);padding:0 10px}
+/* 68. Panel headings are bold and easy to tap */
+html body #engines .mrg-eng summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 69. Contents wrap into a grid */
+html body #engines .mrg-eng .mrg-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;padding-bottom:10px;align-items:start}
+/* 70. Each part is a tile */
+html body #engines .mrg-eng .mrg-role{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);padding:10px}
+/* 71. Part names are bold */
+html body #engines .mrg-eng .mrg-role b{font-size:15px}
+/* 72. Explanations are small and quiet */
+html body #engines .mrg-eng .mrg-hint{font-size:12px;color:var(--mut);margin:0}
+/* 73. Lists fill the tile */
+html body #engines .mrg-eng .mrg-role select{width:100%;min-height:40px}
+/* 74. Buttons are easy to tap */
+html body #engines .mrg-eng button{min-height:38px;padding:6px 12px}
+/* 75. Chosen engines and effects are filled */
+html body #engines .mrg-eng button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 76. Quick choice buttons show their description */
+html body #engines .mrg-eng .mrg-pre{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;width:100%}
+/* 77. Descriptions inside buttons are lighter */
+html body #engines .mrg-eng .mrg-pre small{font-weight:400;font-size:12px}
+/* 78. Notes and status span the panel */
+html body #engines .mrg-eng .mrg-body>:is(.mrg-info,p,ul,.mrg-wide){grid-column:1/-1}
+/* 79. Empty info lines take no space */
+html body #engines .mrg-eng .mrg-info:empty{display:none}
+/* 80. Strength slider is wide */
+html body #engines .mrg-eng input[type=range]{width:100%}
+/* 81. Text boxes are easy to type in */
+html body #engines .mrg-eng input[type=text],html body #engines .mrg-eng input:not([type]){min-height:38px;font-size:16px;padding:4px 8px}
+/* 82. Messages are bold */
+html body #engines .mrg-eng .mrg-msg{margin:0;font-weight:700;min-height:1em}
+/* 83. Checkboxes are large */
+html body #engines .mrg-eng input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+/* 84. Help lists keep a readable width */
+html body #engines .mrg-eng :is(ul,p){max-width:70ch}
+/* 85. Keyboard focus is clear */
+html body #engines .mrg-eng :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 86. Phones use one column */
+@media (max-width:560px){html body #engines .mrg-eng .mrg-body{grid-template-columns:1fr}}
+/* 87. Tiles highlight when you are inside them */
+html body #engines .mrg-eng .mrg-role:focus-within{border-color:var(--acc)}
+/* 88. Quick choice grid keeps equal heights */
+html body #engines .mrg-eng .mrg-pre{min-height:64px}
+/* 89. Try buttons are compact */
+html body #engines .mrg-eng [data-m^=on-]{min-height:34px;font-size:13px}
+/* 90. Status lines wrap */
+html body #engines .mrg-eng .mrg-info{overflow-wrap:anywhere}
+/* 91. Hear buttons stand out */
+html body #engines .mrg-eng [data-m^=hear-]{font-weight:700}
+/* 92. Effect buttons keep their text left-aligned */
+html body #engines .mrg-eng [data-m^=fx-]{text-align:left}
+/* 93. The strength output has steady digits */
+html body #engines .mrg-eng output{font-variant-numeric:tabular-nums;font-size:13px}
+/* 94. Saved-set-up list fills its row */
+html body #engines .mrg-eng select[aria-label="Saved set-ups"]{min-width:160px}
+/* 95. Name box fills its row */
+html body #engines .mrg-eng input[placeholder^=Name]{flex:1 1 180px}
+/* 96. Summary markers are visible */
+html body #engines .mrg-eng summary{list-style-position:inside}
+/* 97. Disabled-looking tests keep full contrast */
+html body #engines .mrg-eng button:disabled{opacity:.6}
+/* 98. Panel headings keep a clear gap from content */
+html body #engines .mrg-eng details[open]>summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+/* 99. Messages stay visible while scrolling long panels */
+html body #engines .mrg-eng .mrg-msg{position:sticky;top:0;background:var(--bg);z-index:2}
+/* 100. The limiter switch row is easy to hit */
+html body #engines .mrg-eng .mrg-wide{display:flex;gap:8px;align-items:center;min-height:40px}
+html body #engines[open]>.mrg-eng.mrg-eng{display:flex!important;height:auto!important;visibility:visible!important}
+html body #engines:not([open])>.mrg-eng.mrg-eng{display:none!important}
+html body #engines:not(.mrg-classic)>:not(summary,.mrg-eng){display:none!important}
+html body #engines .mrg-gone{display:none!important}

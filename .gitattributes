@@ -1,0 +1,13 @@
+# Large generated or binary files: keep them out of text diffs.
+beta/index.html      -diff linguist-generated
+beta/*.js            -diff linguist-generated
+original/v2.css      linguist-generated
+original/vendor/**   -diff linguist-vendored
+engines/*.js         -diff linguist-vendored
+*.pdf  binary
+*.xlsx binary
+*.ttf  binary
+*.woff binary
+*.png  binary
+*.gif  binary
+*.zip  binary

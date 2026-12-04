@@ -1,0 +1,93 @@
+/* ManicRulesGuitar 2.0 look: Lake Placid blue, surf green, fiesta red. Edit here, then run tools/apply-theme.py */
+:root{--x24f:"MRG Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --v2-blue:#163c7c;--v2-surf:#a4e2cf;--v2-red:#c4342b;--v2-ink:#14213d}
+html body,html body *,html body *::before,html body *::after{font-stretch:normal!important}
+
+/* Light and dark palettes. Other themes (sepia, forest, stage...) keep their own colours. */
+html:root[data-theme=light],html:root.t-light{--bg:#edf1f6;--panel:#fff;--panel2:#e4eaf3;--line:#c4cfdf;--txt:#14213d;--mut:#4a5873;--acc:#1f55ab;--on:#fff}
+html.fls:root:not([data-theme]),html:root[data-theme=dark],html:root.t-dark{--bg:#0d1424;--panel:#141e33;--panel2:#1d2943;--line:#32425f;--txt:#e9eef8;--mut:#a3b1ca;--acc:#8fc2ff;--on:#08142c}
+html[data-theme=light] #les10{--l10bg:#edf1f6;--l10card:#fff;--l10ink:#14213d;--l10mut:#4a5873;--l10line:#c4cfdf;--l10acc:#1f55ab}
+html[data-theme=light] #gm10{--gbg:#edf1f6;--gcard:#fff;--gink:#14213d;--gmut:#4a5873;--gline:#c4cfdf;--gacc:#1f55ab}
+html[data-theme=light] #les10 .l10btn,html[data-theme=light] #gm10 .gmbtn,html[data-theme=light] #gm10 .gmcat.on{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
+html[data-theme=light].fls,html[data-theme=light] .fls{--fl-bg:#edf1f6;--fl-ink:#14213d;--fl-acc:#1f55ab}
+
+/* Headers: one blue bar with six strings, thick to thin, along its lower edge. */
+html body header.top:not(#_):not(#_),html body>header:not(#_),html body header.top-header:not(#_){
+ background-color:var(--v2-blue)!important;color:#fff!important;border:0!important;box-shadow:0 2px 0 rgba(8,20,44,.25)!important;
+ background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important;
+ background-repeat:no-repeat!important;
+ background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;
+ background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important;
+ padding-bottom:24px!important}
+html body header.top h1,html body>header h1,html body header.top h1 *{color:#fff}
+html body header.top h1 span,html body>header h1 span,html body header.top h1 b{color:var(--v2-surf)!important}
+html body>header a{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+html body header.top .fl-tabs{background:rgba(255,255,255,.1)!important}
+html body header.top .fl-tab{color:#fff!important}
+html body header.top .fl-tab.on{background:var(--v2-surf)!important;color:var(--v2-ink)!important}
+html body header.top .fl-b{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+html body header.top #flPlay,html body #les10 #l10stopX{background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+html body header.top-header button.active,html body header.top-header a.active{background:var(--v2-surf)!important;color:var(--v2-ink)!important}
+
+/* Lesson and game headers */
+html body #les10 header.l10top,html body #gm10 header.gmtop{border-bottom:4px solid var(--v2-blue)!important}
+
+/* Headings and focus */
+html body h1,html body h2,html body h3{letter-spacing:-.012em;text-wrap:balance}
+html body :focus-visible{outline:3px solid #e2574c!important;outline-offset:2px}
+
+/* Start page */
+html body main>.grid>.opt{border:1px solid var(--line)!important;border-top:6px solid var(--line)!important;box-shadow:none!important}
+html body main>.grid>.opt.beta{border-top-color:var(--acc)!important}
+html body main>.grid>.opt .tag{text-transform:none!important;letter-spacing:0!important;font-size:13px!important;color:var(--mut)!important}
+html body main>.grid>.opt .go{background:var(--acc)!important;color:var(--on)!important}
+html body main>.grid>.opt:not(.beta) .go{background:transparent!important;color:var(--txt)!important;box-shadow:inset 0 0 0 2px var(--txt)}
+@media(min-width:641px){html body main>.grid>.opt[style*="grid-column"]{grid-column:auto!important}}
+
+/* Download and feature pages */
+html body .card .dl{background:var(--acc)!important;color:var(--on)!important}
+html body .card .dl.off{opacity:.55}
+html body a.b.main{background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+html body nav.fl-crumbs{background:#fff!important;color:var(--v2-ink)!important}
+html body nav.fl-crumbs a{color:#1f55ab!important}
+html body nav.fl-crumbs a.fl-app{background:#e4eaf3!important;border-color:#c4cfdf!important;color:var(--v2-ink)!important}
+
+/* Original site */
+html body{accent-color:#1f55ab}
+html body,html body :is(p,a,li,span,div,label,button,input,select,textarea,h1,h2,h3,h4,h5,h6,td,th,legend,summary,small,strong,b,em,option,dt,dd,figcaption,caption,blockquote,nav,header,footer,section,article,aside,main,fieldset):not(code):not(pre):not(kbd):not(samp):not([class*=mono]):not([class*=icon]):not([class*=fa-]):not(.material-icons):not(#_){font-family:var(--x24f)!important}
+
+/* Site pages without a theme setting (start, features, downloads, privacy, 404) */
+html:root:not(.fls):not([data-theme]):not(.t-dark){--bg:#edf1f6;--panel:#fff;--panel2:#e4eaf3;--line:#c4cfdf;--txt:#14213d;--ink:#14213d;--mut:#4a5873;--acc:#1f55ab;--on:#fff}
+html:not(.fls) body h1 span{color:#1f55ab}
+html:not(.fls) body input[type=search],html:not(.fls) body input#q{border-color:#1f55ab!important}
+html:not(.fls) body button.on,html:not(.fls) body button[aria-pressed=true]{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
+
+/* Main action buttons in the app */
+html[data-theme=light] body .btn.main:not(#_),html[data-theme=light] body #flBar9 button.main{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+html[data-theme=light] body #flBar9{border-top-color:var(--acc)!important;background:#fff!important}
+
+/* Opening animation */
+html body #flIntro:not(#_){background:radial-gradient(120% 90% at 50% 40%,#1f4c96,#0d1c3d 75%)!important}
+html body #flIntro .fi-title .r,html body #flIntro .fi-enter-page .r{color:var(--v2-surf)!important}
+html body #flIntro .fi-sub{color:#dbe6f7!important;text-transform:none!important;letter-spacing:0!important}
+html body #flIntro .fi-bar{background:var(--v2-surf)!important}
+html body #flIntro .fi-btns button.main:not(#_){background:var(--v2-red)!important;border-color:var(--v2-red)!important;color:#fff!important}
+
+/* Text pages */
+html:root:not(.fls):not([data-theme]):not(.t-dark) body{background:var(--bg)!important;color:var(--txt)!important}
+html:not(.fls) body a:not([class]):not([id]){color:#1f55ab}
+html:not(.fls) body h1 span:not(#_),html:not(.fls) body h1 b:not(#_){color:#1f55ab!important}
+html:not(.fls) body>header h1 span:not(#_):not(#_),html:not(.fls) body header.top-header h1 span:not(#_):not(#_){color:var(--v2-surf)!important}
+html:not(.fls) body h2{border-bottom-color:#1f55ab!important}
+
+/* "Page not found" */
+html body.nf404:not(#_){background:#0d1424!important;color:#e9eef8!important}
+html body.nf404 a:not(#_):not([class]){color:var(--v2-surf)!important}
+
+/* Dark theme: the same accents */
+html.fls:not([data-theme]) body .btn.main:not(#_),html[data-theme=dark] body .btn.main:not(#_),html.fls:not([data-theme]) body #flBar9 button.main,html[data-theme=dark] body #flBar9 button.main{background:var(--acc)!important;border-color:var(--acc)!important;color:var(--on)!important}
+html[data-theme=dark] body #flBar9:not(#_),html.fls:not([data-theme]) body #flBar9:not(#_){background:#141e33!important;color:#e9eef8!important;border-top-color:var(--acc)!important}
+html[data-theme=dark] body details.card.sec:not(#_),html.fls:not([data-theme]) body details.card.sec:not(#_){border-left-color:var(--acc)!important}
+
+/* Features page title */
+html body .logo span:not(#_){color:#1f55ab!important}

@@ -1,0 +1,71 @@
+/* Section 29: Jam DAW. Each rule is one numbered improvement. */
+/* 67. The panel has comfortable spacing */
+html body #jamdaw .mrg-dw{display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px}
+/* 68. Areas are framed */
+html body #jamdaw .mrg-dw details{border:1px solid var(--line);padding:0 10px}
+/* 69. Area headings are bold and easy to tap */
+html body #jamdaw .mrg-dw summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 70. The quick controls have their own frame */
+html body #jamdaw .mrg-dw>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 71. Content wraps */
+html body #jamdaw .mrg-dw .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 72. Buttons are easy to tap */
+html body #jamdaw .mrg-dw button{min-height:38px;padding:6px 12px}
+/* 73. Play is large and clear */
+html body #jamdaw .mrg-dw [data-m=play]{min-height:52px;min-width:150px;font-size:18px;font-weight:700}
+/* 74. While playing, Play turns red */
+html body #jamdaw .mrg-dw [data-m=play][aria-pressed=true]{background:#c0392b;color:#fff;border-color:#c0392b}
+/* 75. Chosen buttons are filled */
+html body #jamdaw .mrg-dw button[aria-pressed=true]:not([data-m=play]){background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 76. The chosen chord is shown in huge letters */
+html body #jamdaw .mrg-dw .mrg-bigchord{flex:1 1 100%;font-size:clamp(40px,12vw,96px);font-weight:800;line-height:1;text-align:center}
+/* 77. Info lines span the row */
+html body #jamdaw .mrg-dw .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere;text-align:center}
+/* 78. Empty info lines take no space */
+html body #jamdaw .mrg-dw .mrg-info:empty{display:none}
+/* 79. Messages are bold and stay visible */
+html body #jamdaw .mrg-dw .mrg-msg{margin:0;font-weight:700;min-height:1em;position:sticky;top:0;background:var(--bg);z-index:2}
+/* 80. Text boxes are easy to type in */
+html body #jamdaw .mrg-dw input[type=text]{flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 81. Lists are easy to tap */
+html body #jamdaw .mrg-dw select{min-height:40px;font-size:16px;max-width:100%}
+/* 82. Sliders are wide and easy to grab */
+html body #jamdaw .mrg-dw input[type=range]{flex:1 1 200px;min-height:32px}
+/* 83. Switch rows are easy to hit */
+html body #jamdaw .mrg-dw .mrg-wide{display:flex;gap:8px;align-items:center;min-height:40px}
+/* 84. Checkboxes are large */
+html body #jamdaw .mrg-dw input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+/* 85. Button groups wrap */
+html body #jamdaw .mrg-dw .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 86. Keyboard focus is clear */
+html body #jamdaw .mrg-dw :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 87. Phones make Play fill the row */
+@media (max-width:560px){html body #jamdaw .mrg-dw [data-m=play]{flex:1 1 100%}}
+/* 88. Hidden file pickers take no room */
+html body #jamdaw .mrg-dw .mrg-gone{display:none!important}
+/* 89. The header badge is small and quiet */
+html body #jamdaw>summary .mrg-badge{margin-left:8px;font-size:12px;font-weight:400}
+/* 90. Small chord boxes */
+html body #jamdaw.mrg-zS .dawc{font-size:12px}
+/* 91. Large chord boxes are taller */
+html body #jamdaw.mrg-zL .dawc{font-size:20px;height:70px}
+/* 92. Large chord boxes need a taller timeline */
+html body #jamdaw.mrg-zL .dawtl{height:112px}
+/* 93. Extra large chord boxes are taller still */
+html body #jamdaw.mrg-zXL .dawc{font-size:28px;height:90px}
+/* 94. Extra large boxes need an even taller timeline */
+html body #jamdaw.mrg-zXL .dawtl{height:132px}
+/* 95. The playing chord has a strong red bar */
+html body #jamdaw .dawc.play{box-shadow:inset 0 -8px 0 #d32f2f}
+/* 96. Large buttons for touch */
+html body #jamdaw.mrg-big .mrg-dw button{min-height:52px;font-size:17px;padding:10px 16px}
+/* 97. Compact mode tightens spacing */
+html body #jamdaw.mrg-compact .mrg-dw{gap:4px;padding:2px 6px 6px}
+/* 98. Compact mode shrinks buttons */
+html body #jamdaw.mrg-compact .mrg-dw button{min-height:30px;padding:3px 8px;font-size:13px}
+/* 99. High contrast uses black and white */
+html body #jamdaw.mrg-hc .mrg-dw{background:#000;color:#fff}
+/* 100. High contrast chosen buttons are yellow */
+html body #jamdaw.mrg-hc .mrg-dw button[aria-pressed=true]{background:#ffd400;color:#000}
+html body #jamdaw[open]>.mrg-dw.mrg-dw{display:flex!important;height:auto!important;visibility:visible!important}
+html body #jamdaw:not([open])>.mrg-dw.mrg-dw{display:none!important}

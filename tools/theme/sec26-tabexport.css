@@ -1,0 +1,75 @@
+/* Section 26: Tab export. Each rule is one numbered improvement. */
+/* 65. The strip has comfortable spacing */
+html body #tabx8 .mrg-tp{display:flex;flex-direction:column;gap:8px;padding:6px 12px 12px}
+/* 66. Areas are framed */
+html body #tabx8 .mrg-tp details{border:1px solid var(--line);padding:0 10px}
+/* 67. Area headings are bold and easy to tap */
+html body #tabx8 .mrg-tp summary{font-weight:700;padding:10px 0;cursor:pointer}
+/* 68. The first strip has its own frame */
+html body #tabx8 .mrg-tp>.mrg-body{border:1px solid var(--line);padding:10px}
+/* 69. Content wraps */
+html body #tabx8 .mrg-tp .mrg-body{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 70. Buttons are easy to tap */
+html body #tabx8 .mrg-tp button{min-height:38px;padding:6px 12px}
+/* 71. Chosen buttons are filled */
+html body #tabx8 .mrg-tp button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 72. Info lines span the row */
+html body #tabx8 .mrg-tp .mrg-info{flex:1 1 100%;margin:0;font-size:13px;overflow-wrap:anywhere}
+/* 73. Empty info lines take no space */
+html body #tabx8 .mrg-tp .mrg-info:empty{display:none}
+/* 74. Hints are small and quiet */
+html body #tabx8 .mrg-tp .mrg-hint{font-size:12px;color:var(--mut);margin:0;flex:1 1 100%}
+/* 75. Messages are bold and stay visible */
+html body #tabx8 .mrg-tp .mrg-msg{margin:0;font-weight:700;min-height:1em;position:sticky;top:0;background:var(--bg);z-index:2}
+/* 76. Search boxes are wide and easy to type in */
+html body #tabx8 .mrg-tp input[type=search]{flex:1 1 200px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 77. Text boxes are easy to type in */
+html body #tabx8 .mrg-tp input[type=text]{flex:1 1 220px;min-height:42px;font-size:16px;padding:4px 10px}
+/* 78. Number boxes are wide enough for three digits */
+html body #tabx8 .mrg-tp input[type=number]{width:84px;min-height:42px;font-size:18px;text-align:center}
+/* 79. Lists are easy to tap */
+html body #tabx8 .mrg-tp select{min-height:40px;font-size:16px;max-width:100%;flex:1 1 220px}
+/* 80. Button groups wrap */
+html body #tabx8 .mrg-tp .mrg-cat{display:flex;flex-wrap:wrap;gap:6px;width:100%}
+/* 81. Pick rows keep search, list and Add together */
+html body #tabx8 .mrg-tp .mrg-pickrow{display:flex;flex-wrap:wrap;gap:6px;width:100%;align-items:center}
+/* 82. Pick rows are labelled */
+html body #tabx8 .mrg-tp .mrg-pickrow b{min-width:64px}
+/* 83. Help text keeps a readable width */
+html body #tabx8 .mrg-tp :is(ul,p){max-width:70ch;flex:1 1 100%;margin:0 0 4px}
+/* 84. Keyboard focus is clear */
+html body #tabx8 .mrg-tp :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 85. Hidden file pickers take no room */
+html body #tabx8 .mrg-tp .mrg-gone{display:none!important}
+/* 86. Disabled buttons look disabled */
+html body #tabx8 .mrg-tp button:disabled{opacity:.5;cursor:not-allowed}
+/* 87. Phones put each pick row on its own lines */
+@media (max-width:560px){html body #tabx8 .mrg-tp .mrg-pickrow>*{flex:1 1 100%}}
+/* 88. The list rows are easy to tap */
+html body #tabx8 .x8list li{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+/* 89. The list buttons are bigger */
+html body #tabx8 .x8list .btn{min-width:40px;min-height:40px}
+/* 90. The list scrolls on its own when long */
+html body #tabx8 .x8list{max-height:50vh;overflow:auto;padding-left:24px}
+/* 91. The preview uses a fixed-width font and scrolls sideways */
+html body #tabx8 .x8pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;overflow:auto;max-height:60vh;white-space:pre}
+/* 92. The preview has a visible frame */
+html body #tabx8 .x8pre{border:1px solid var(--line);padding:8px}
+/* 93. The title and note boxes are easy to type in */
+html body #tabx8 #tabx8Body input[type=text]{min-height:40px;font-size:16px}
+/* 94. Details markers are visible */
+html body #tabx8 .mrg-tp summary{list-style-position:inside}
+/* 95. Open areas have a divider under the heading */
+html body #tabx8 .mrg-tp details[open]>summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+/* 96. Large screens use a wider max width */
+html body #tabx8 .mrg-tp{max-width:1100px}
+/* 97. Chip rows keep their size */
+html body #tabx8 .mrg-tp .mrg-body button{flex:0 0 auto}
+/* 98. A wrapped preview breaks long lines */
+html body #tabx8 .x8pre.mrg-wrap{white-space:pre-wrap;overflow-wrap:anywhere}
+/* 99. A larger preview is easier to read */
+html body #tabx8 .x8pre.mrg-bigpre{font-size:17px}
+/* 100. Export buttons stand out */
+html body #tabx8 .mrg-tp [data-m^=ex-]{font-weight:700}
+html body #tabx8[open]>.mrg-tp.mrg-tp{display:flex!important;height:auto!important;visibility:visible!important}
+html body #tabx8:not([open])>.mrg-tp.mrg-tp{display:none!important}

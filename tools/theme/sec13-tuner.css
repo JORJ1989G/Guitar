@@ -1,0 +1,79 @@
+/* Section 13: Tuner. Each rule is one numbered improvement. */
+/* 63. Panel has comfortable margins */
+html body #sec_tuner .mrg-tuner{display:flex;flex-direction:column;gap:10px;padding:10px 12px 14px}
+/* 64. Start button is the clear main action */
+html body #sec_tuner .mrg-tuner button.main{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700;min-height:48px;font-size:16px}
+/* 65. Buttons are comfortable to tap */
+html body #sec_tuner .mrg-tuner :is(button,select,input[type=number]){min-height:38px;padding:6px 12px}
+/* 66. Chosen options are filled */
+html body #sec_tuner .mrg-tuner button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+/* 67. Rows of buttons wrap tidily */
+html body #sec_tuner .mrg-tuner :is(.mrg-top,.mrg-tools,.mrg-settings,.mrg-opts){display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* 68. Status has an indicator dot */
+html body #sec_tuner .mrg-tuner .mrg-state::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--mut)}
+/* 69. The dot turns green while listening */
+html body #sec_tuner .mrg-tuner .mrg-state[data-on=true]::before{background:var(--ok,#2e9e5b)}
+/* 70. Privacy line is quiet */
+html body #sec_tuner .mrg-tuner .mrg-priv{margin:0;font-size:12px;color:var(--mut)}
+/* 71. Readout sits in its own frame */
+html body #sec_tuner .mrg-tuner .mrg-big{border:2px solid var(--line);padding:14px;text-align:center;display:flex;flex-direction:column;gap:6px}
+/* 72. Note name is very large */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-note{font-size:72px;line-height:1;font-weight:700}
+/* 73. Advice is bold */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-dir{font-size:17px;font-weight:700}
+/* 74. Cents and frequency sit side by side with steady digits */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-nums{display:flex;justify-content:center;gap:18px;min-height:20px;font-variant-numeric:tabular-nums}
+/* 75. In tune turns the frame green */
+html body #sec_tuner .mrg-tuner .mrg-big[data-state=ok]{border-color:var(--ok,#2e9e5b);background:rgba(46,158,91,.14)}
+/* 76. Out of tune tints the frame */
+html body #sec_tuner .mrg-tuner .mrg-big:is([data-state=low],[data-state=high]){border-color:var(--acc)}
+/* 77. A held reading looks faded */
+html body #sec_tuner .mrg-tuner .mrg-big.mrg-fading .mrg-note{opacity:.45}
+/* 78. Gauge track */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-gauge{position:relative;height:30px;background:var(--panel2,rgba(127,127,127,.15));border:1px solid var(--line)}
+/* 79. In-tune zone is centred and green */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-zone{position:absolute;top:0;bottom:0;left:50%;translate:-50% 0;background:rgba(46,158,91,.35)}
+/* 80. Pointer is easy to see */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-pin{position:absolute;top:-4px;bottom:-4px;width:6px;margin-left:-3px;background:currentColor;transition:left .12s linear}
+/* 81. Scale labels spread under the gauge */
+html body #sec_tuner .mrg-tuner .mrg-big .mrg-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+/* 82. String buttons form an even row */
+html body #sec_tuner .mrg-tuner .mrg-strings{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:8px}
+/* 83. String buttons stack their details */
+html body #sec_tuner .mrg-tuner .mrg-strings button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:70px}
+/* 84. String note is prominent */
+html body #sec_tuner .mrg-tuner .mrg-strings b{font-size:22px}
+/* 85. String details are small */
+html body #sec_tuner .mrg-tuner .mrg-strings :is(small,em){font-size:11px;font-style:normal;opacity:.8}
+/* 86. The detected string has a thick outline */
+html body #sec_tuner .mrg-tuner .mrg-strings button.mrg-near{outline:3px solid var(--acc);outline-offset:1px}
+/* 87. Tuned strings are green with a tick */
+html body #sec_tuner .mrg-tuner .mrg-strings button.mrg-done{box-shadow:inset 0 -5px 0 var(--ok,#2e9e5b)}
+/* 88. Progress line and bar share a row */
+html body #sec_tuner .mrg-tuner .mrg-progress{display:flex;gap:10px;align-items:center;font-size:13px}
+/* 89. Progress bar stretches */
+html body #sec_tuner .mrg-tuner .mrg-progress progress{flex:1;min-width:80px;height:8px}
+/* 90. Fields keep label and control together */
+html body #sec_tuner .mrg-tuner .mrg-field{display:flex;gap:6px;align-items:center;font-size:13px}
+/* 91. Tuning menu does not overflow */
+html body #sec_tuner .mrg-tuner .mrg-field select{max-width:min(260px,60vw)}
+/* 92. Option switches have room */
+html body #sec_tuner .mrg-tuner .mrg-opts label{display:flex;gap:6px;align-items:center;min-height:32px;font-size:13px}
+/* 93. Help box stands out */
+html body #sec_tuner .mrg-tuner .mrg-help{border-left:4px solid var(--acc);padding:8px 12px}
+/* 94. Keyboard focus is clearly visible */
+html body #sec_tuner .mrg-tuner :is(button,select,input,summary):focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+/* 95. A live microphone is marked on the card edge */
+html body #sec_tuner[data-mic=on]{box-shadow:inset 4px 0 0 var(--ok,#2e9e5b)}
+/* 96. Classic controls tuck away */
+html body #sec_tuner:not(.mrg-classic)>#tuner{display:none!important}
+/* 97. Large display enlarges the note */
+html body #sec_tuner.mrg-large .mrg-note{font-size:140px}
+/* 98. Phone: string buttons three across */
+@media (max-width:560px){html body #sec_tuner .mrg-tuner .mrg-strings{grid-template-columns:repeat(3,1fr)}}
+/* 99. Phone: main buttons fill the width */
+@media (max-width:560px){html body #sec_tuner .mrg-tuner .mrg-top button{flex:1 1 100%}}
+/* 100. Motion is reduced for those who ask */
+@media (prefers-reduced-motion:reduce){html body #sec_tuner .mrg-tuner .mrg-big .mrg-pin{transition:none}}
+html body #sec_tuner .mrg-tuner .mrg-gone,html body #sec_tuner .mrg-tuner.mrg-gone,html body #sec_tuner .mrg-tuner .mrg-gone{display:none!important}
+html body #sec_tuner .mrg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

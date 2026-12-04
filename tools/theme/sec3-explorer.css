@@ -1,0 +1,91 @@
+/* Section 3: Neck Diagram Explorer. Each rule is one numbered improvement. */
+/* 56. Quick groups in a responsive grid */
+html body #nde #mrgN{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;padding:0 14px 14px}
+/* 57. Summary spans the width with an accent stripe */
+html body #nde #mrgN .now{grid-column:1/-1;border-left:4px solid var(--acc);background:var(--panel2);padding:10px 14px;font-weight:700}
+/* 58. Each group is a tidy card */
+html body #nde #mrgN fieldset{border:1px solid var(--line);background:var(--panel);padding:10px 12px 12px;margin:0;min-width:0}
+/* 59. Bold group titles */
+html body #nde #mrgN legend{font-weight:700;padding:0 6px}
+/* 60. Even gaps between controls */
+html body #nde #mrgN .body{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+/* 61. Labels sit above their fields */
+html body #nde #mrgN label.f{display:flex;flex-direction:column;gap:4px;flex:1 1 130px;min-width:0;text-align:left}
+/* 62. Small muted field labels */
+html body #nde #mrgN label.f>span{font-size:13px;color:var(--mut);font-weight:600}
+/* 63. Comfortable full-width fields */
+html body #nde #mrgN :is(select,input[type=number]){min-height:40px;width:100%;font:inherit;background:var(--panel);color:var(--txt);border:1px solid var(--line);padding:4px 8px}
+/* 64. Switches have a tappable row */
+html body #nde #mrgN label.k{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 6px;cursor:pointer}
+/* 65. Large accent checkboxes */
+html body #nde #mrgN input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+/* 66. Clear, roomy buttons */
+html body #nde #mrgN button{min-height:40px;padding:6px 12px;border:1px solid var(--line);background:var(--panel2);color:var(--txt);font:inherit;font-weight:600;cursor:pointer}
+/* 67. Hover highlights a button */
+html body #nde #mrgN button:hover{border-color:var(--acc)}
+/* 68. Toggled button is solid */
+html body #nde #mrgN button.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+/* 69. Play is the most prominent button */
+html body #nde #mrgN [data-do=play]{background:#c4342b;border-color:#c4342b;color:#fff}
+/* 70. Strong keyboard focus ring */
+html body #nde :focus-visible{outline:3px solid #e2574c;outline-offset:2px}
+/* 71. Unavailable settings are hidden */
+html body #nde #mrgN [hidden]{display:none!important}
+/* 72. String names and fret numbers are now readable on the white neck */
+html body #nde #ndeDia svg:has(>rect[fill="#ffffff"]) text[fill="#e8e0d0"]{fill:#14213d}
+/* 73. The nut is now visible on the white neck */
+html body #nde #ndeDia svg:has(>rect[fill="#ffffff"]) line[stroke="#e8e0d0"]{stroke:#14213d}
+/* 74. Diagrams fill the available width */
+html body #nde.mrg-fit #ndeDia svg{width:100%;min-width:560px;height:auto;max-width:1200px}
+/* 75. Diagrams are centred */
+html body #nde #ndeDia svg{display:block;margin:0 auto}
+/* 76. Wide diagrams scroll inside their own box */
+html body #nde #ndeDia .x10scroll{overflow-x:auto;max-width:100%}
+/* 77. Each diagram is a bordered card */
+html body #nde #ndeDia .jtblk{border:1px solid var(--line);padding:10px;margin:0 0 10px;background:var(--panel)}
+/* 78. The diagram being edited has an accent frame */
+html body #nde #ndeDia .jtblk.ndecur{border:2px solid var(--acc)}
+/* 79. Diagram heading lines up neatly */
+html body #nde #ndeDia .jthd{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+/* 80. Diagram name is larger */
+html body #nde #ndeDia .jthd .mut{font-size:15px;font-weight:700;color:var(--txt)}
+/* 81. Pattern facts form a grid */
+html body #nde .ndeinfo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:8px 0 12px}
+/* 82. Each fact is its own tile */
+html body #nde .ndeinfo>div{background:var(--panel2);padding:8px 12px;border-left:3px solid var(--acc)}
+/* 83. Fact names stand apart from values */
+html body #nde .ndeinfo b{display:block;font-size:13px;color:var(--mut)}
+/* 84. Menu buttons are easier to tap */
+html body #nde #x23bar_nde .x20b{min-height:40px}
+/* 85. Intro text keeps a readable line length */
+html body #nde #ndeBody>p.mut{max-width:75ch}
+/* 86. Menu settings groups wrap with even gaps */
+html body #nde fieldset.jbfs .row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+/* 87. Menu fields have comfortable height */
+html body #nde fieldset.jbfs :is(select,input[type=number],input[type=text]){min-height:38px;max-width:100%}
+/* 88. String table uses the full width */
+html body #nde table.ndet{width:100%;border-collapse:collapse}
+/* 89. String table cells are spaced */
+html body #nde table.ndet :is(td,th){padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+/* 90. Alternate string rows are shaded */
+html body #nde table.ndet tbody tr:nth-child(even){background:var(--panel2)}
+/* 91. String table number boxes stay compact */
+html body #nde table.ndet input[type=number]{width:5em}
+/* 92. Phone: one column */
+@media (max-width:640px){html body #nde #mrgN{grid-template-columns:1fr;gap:8px}}
+/* 93. Phone: Play takes a full row */
+@media (max-width:640px){html body #nde #mrgN [data-do=play]{flex:1 1 100%}}
+/* 94. Phone: string table scrolls sideways */
+@media (max-width:640px){html body #nde table.ndet{display:block;overflow-x:auto}}
+/* 95. Touch screens get taller buttons */
+@media (pointer:coarse){html body #nde #mrgN button{min-height:46px}}
+/* 96. Printing leaves the quick panel out */
+@media print{html body #nde #mrgN{display:none}}
+/* 97. Gentle colour changes on buttons */
+@media (prefers-reduced-motion:no-preference){html body #nde #mrgN button{transition:background-color .15s,border-color .15s}}
+/* 98. Disabled controls look disabled */
+html body #nde #mrgN :disabled{opacity:.5;cursor:default}
+/* 99. Jumping to the diagram clears the sticky header */
+html body #nde #ndeDia{scroll-margin-top:90px}
+/* 100. Pressing a button gives feedback */
+html body #nde #mrgN button:active{transform:translateY(1px)}
