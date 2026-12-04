@@ -1,39 +1,145 @@
-> Development happens here as of version 2.20 (copied from [JORJ2026/fretlab](https://github.com/JORJ2026/fretlab) commit 3576f40). Theme tools are in `tools/`. The Android and desktop wrappers, download builder and download packages remain in the old repository.
+# ManicRulesGuitar 2.42
 
-# ManicRulesGuitar 2.42 – Original + Beta
+An offline fretboard, theory, practice and jam app for guitar, bass and more than fifty other string instruments. It runs in any modern browser with no account and no internet connection once it has loaded, and can be installed as an app on Windows, Android and other systems.
 
-An offline fretboard app for guitar, bass, banjo, mandolin, ukulele, violin, viola and cello. Opening the site goes straight to the
-Beta (since 2.42 there is no “which version?” start page; the Beta’s ☰ Menu has a **Site** group and the Original
-site’s **More** menu links to the other version, the guide, downloads and privacy). The two versions:
+**Live site:** <https://jackrosejr.github.io/guitar/> (opens the Beta directly). Turn on GitHub Pages for this repository once: *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
 
-* **Original** – the full original site (`original/`), with its Navigate menu, Controls, Export Studio, lessons, courses and quizzes.
-* **New Beta – ManicRulesGuitar 2.42** (`beta/index.html`, one self-contained file):
-  * **Lessons mode**: 2,223 interactive guitar lessons in 41 units, from absolute basics to advanced, in a separate uncluttered view (`beta/index.html#lessons`, or `#lesson-12` for one lesson);
-  * **Video mode**: animates the current scale, chord, interval, progression, marked notes, quiz question or song with a title, and exports GIF, MP4 or FLV (16:9, square or vertical);
-  * **Game mode**: 100 games for notes, intervals, chords, scales, modes, keys and ear training (`beta/index.html#games`);
-  * **My library**: make your own scales, chords, progressions, strumming patterns and drum grooves; they appear in the menus;
-  * **Strings & ranges**: 1 to 32 strings, and a first/last fret for each string;
-  * **End on root chord** after a scale;
-  * videos with sound (MP4 and FLV);
-  * the fretboard is the only section shown at first; every other section starts collapsed, with a Menu button at the top right, a search box for sections and controls (`/`), and a Tools panel with a button for every section;
-  * an Export dropdown on the fretboard with every export, and an Open position button (frets 0–5);
-  * a searchable demo picker in the Jam Band, a "Nylon guitar only" option, and all 1,346 demo songs reviewed and re-arranged (proper bass, varied lead sounds, full song forms);
-  * Export all demos & patterns also exports scales, chords, intervals and progressions, can add drums to every demo and edits tempo, time signature, length, key, tracks and instruments for the batch;
-  * a mobile view with a one-tap Mobile / Desktop switch;
-  * Roboto typeface built in;
-  * a ■ Stop button that appears whenever anything is playing;
-  * 59 drum grooves (50 new: rock, funk, hip-hop, Latin, Afro-Caribbean, jazz, 6/8, metal…) and 1,745 progressions;
-  * opens MIDI, Guitar Pro (3, 4, 5, 6 and 7/8) and Power Tab 1.7 files, plays them on the neck and converts between formats;
-  * progressions in 18 categories (Andalusian, flamenco, blues, jazz chains, modal and more) that export to MIDI, Guitar Pro and Power Tab;
-  * 100 strumming patterns with a metronome and count-in;
-  * a tab under the diagram that follows the position you choose;
-  * a calm, simple view with a one-octave tab under the diagram;
-  * 13 instruments, including a fretless view for violin, viola and cello;
-  * PDF study packages with the related intervals, chords and scales;
-  * tab export to ASCII, MIDI, Guitar Pro 5 and Power Tab;
-  * a Chopin MIDI library that plays on the neck in treble and bass parts.
+Two versions live in this one repository:
 
-The site works without an internet connection. The large song and MIDI libraries are saved for offline use the first time you open them.
+* **Beta** (`beta/index.html`, one self-contained file) – the main app: one page of 71 collapsible sections around a fretboard.
+* **Original** (`original/`) – the 55-page multi-page version with its own menus, lessons, courses, quizzes, exams and eBooks.
+
+## Complete reference (every feature, section, button and option)
+
+This README is the overview. The full lists – every button, list, tick box, slider and text box, with what it does, its choices and which section or window it is in – are in four documents (they are long, so each control list is folded):
+
+| Document | Contents |
+|---|---|
+| [docs/BETA-SECTIONS.md](docs/BETA-SECTIONS.md) | All 71 Beta sections in order: purpose, what / how / when text, and every control in each |
+| [docs/BETA-WINDOWS-AND-LABS.md](docs/BETA-WINDOWS-AND-LABS.md) | Header bar, tools panel, every ☰ Menu item, full-screen areas (Lessons, Games, Drills, Video, Features, Demo, Tools lab) and all settings “labs” and dialogs |
+| [docs/EXPORT-JAM-DAW-INSTRUMENTS.md](docs/EXPORT-JAM-DAW-INSTRUMENTS.md) | **Export options** (Export Studio, Export Hub, audio/video, all demos, tab, packages), **Jam Band options**, **Jam Studio (DAW) options**, **instrument options** and sound engines |
+| [docs/ORIGINAL-SITE.md](docs/ORIGINAL-SITE.md) | The Original site page by page: capabilities, every control, and the 157-feature master list with where to find each |
+| [FEATURES.md](FEATURES.md) | The 200 built-in features, each with What / How / When (also shown by the Beta’s ▶ Demo and in `feature-reference.html`) |
+
+The lists were produced by opening every section, window and page of version 2.42 in a real browser and recording each control, so they describe what the app actually shows. Counts: **71 Beta sections, 5878 controls** in them, plus the controls of 53 settings windows, 55 Original pages and the Jam Studio.
+
+## What the app does
+
+* **Fretboard** – show any scale (182 in the Beta, 1,361 in the Original’s Scales page), chord (315 types), interval, progression or your own marked notes on a fretboard, piano or staff; 55 instrument presets, 1–32 strings, a fret range for every string, any tuning, left-handed, labels as notes / intervals / numerals / solfège, themes, colours and neck designs.
+* **Hear it** – scales, chords and patterns played on the audio clock; many sound engines (Tone.js, Wad, ZzFX and others), 469 instrument sounds, an output chain with EQ, reverb, delay and a recorder.
+* **Learn** – 2,223 lessons in 41 units, 100 games, finger drills, flash cards, quizzes, tests, exams, courses and 400 eBooks.
+* **Jam and compose** – Jam Band backing tracks (101 band setups, 5,846 demos, drum grooves, 1,745 progressions, 100 strumming patterns), a Jam Studio (DAW), Jam Strip and Song Strip, a MIDI / Guitar Pro / Power Tab player with a Chopin library.
+* **Export** – MIDI, Guitar Pro, Power Tab, ASCII tab, images, PDF, Word, ZIP, GIF, MP4, FLV, WAV and MP3, study packages, and backups.
+* **Work offline and keep your data** – everything is saved on your device; nothing is sent anywhere.
+
+## Where things are in the Beta
+
+**Header bar:** Menu, Diagrams, About, Lab, Features, Demo, the six mode tabs (Scales, Chords, Intervals, Progressions, Explore, Quiz) each with a quick key / selection button, Mobile / Desktop switch, Jam Band page, Playback, Header, UX, Export all, Export audio/video, and the area buttons (Studio, MIDI Player, Jam Band, Jam Strip, Jam 5, Song Strip, Lessons, Games, Drills, Video, Library).
+
+**☰ Menu groups and items**
+
+- **Play & jam**: 🎸Jam Band, 🎛Studio (Jam DAW), ▤Jam Strip, ⭐Jam Band 5, ▤Song Strip, 🎵MIDI player
+- **Learn**: 📘Lessons, 🎮Games, 🎯Drills, 🎬Video
+- **Library & export**: 📚Library, 🗂My library, 📦Export Hub, ⬇Export all demos, 🎞Export audio / video, 🖨Export Studio
+- **View**: ↔All frets, ◧Diagrams only, ☰Show all sections, 🎚Controls, 📱Mobile view
+- **Settings & help**: 🔊Playback lab, ▭Header options, ✦UX options, 🧰All tools, ⚙Tools lab, ❔Guide, ⓘAbout, 🏠Features, ▶Demo
+- **Optional content**: ⚙Turn on Buckethead / Carcassi…
+- **Site**: 🏛Original site, 📖Guide (PDF), ⬇Downloads and install, 🗂Every feature (page), 📑Feature reference, 🔒Privacy, ©Notices
+- **Fretboard & tab**: 🎸Fretboard, 🎛Controls, 🧭Neck Diagram Explorer, 🎹Piano and staff view, 🎨Neck Designer, 🎼Guitar tab, 🎵Standard notation
+- **Learn & explore**: 🃏Theory Decks, 🎶Melodic patterns, ℹ️Information, ✋Chord voicings, ⭕Circle of fifths, ⭐Favourites, 🧰Theory toolkit, 🏋️Drills, flashcards & learning path
+- **Practice & play**: ⏱Practice, 🎚Tuner, 🛠Practice tools, 🥁Jam Band, 🎧Song player, 📊Jam Strip, 📚Progression library, 📊Song Strip, 🎚Jam DAW, ⭐Jam Band 5, 🎵Basic MIDI Player
+- **Export & share**: 📤Share, export & backup, 📝Tab export, 📦Study packages, 📤Export Hub
+- **Settings & sound**: ⚙️Settings, 🔊Sound engines
+- **Danger zone**: ↺Reset all
+
+**Keyboard** – a few of the shortcuts: Ctrl+K quick switch, `/` search sections and controls, `?` help, `H` header menu, `G` navigate, `1`–`6` mode tabs, `E` Export Studio, `F` focus mode, `T` theme, `O` expand/collapse sections, Space play/stop, Ctrl+Z / Ctrl+Y undo / redo, Shift+D demo, Shift+H features, Shift+I about, Shift+L lab, Shift+M mute, Shift+P presentation mode. The full list is in the app’s Help (`?`).
+
+### All 71 Beta sections
+
+| # | Section | Id | Controls |
+|---|---|---|---|
+| 1 | [Fretboard](docs/BETA-SECTIONS.md#section-1) | `sec_boardCard` | 317 |
+| 2 | [Controls](docs/BETA-SECTIONS.md#section-2) | `sec_controls` | 49 |
+| 3 | [Neck Diagram Explorer – all patterns, sets, slideshow, exportC Major (Ionian)](docs/BETA-SECTIONS.md#section-3) | `nde` | 208 |
+| 4 | [Theory Decks – flash cards, quiz, deal gamesChord · Triad · browse](docs/BETA-SECTIONS.md#section-4) | `tdecks` | 76 |
+| 5 | [Piano and staff view](docs/BETA-SECTIONS.md#section-5) | `sec_alt` | 55 |
+| 6 | [Neck Designer – markers, labels, colours, strings, frets, board, hardware](docs/BETA-SECTIONS.md#section-6) | `designer` | 231 |
+| 7 | [Melodic patterns](docs/BETA-SECTIONS.md#section-7) | `melody` | 107 |
+| 8 | [Practice – metronome, drone, backing band](docs/BETA-SECTIONS.md#section-8) | `sec_practice` | 92 |
+| 9 | [Information](docs/BETA-SECTIONS.md#section-9) | `sec_info` | 84 |
+| 10 | [Chord voicings](docs/BETA-SECTIONS.md#section-10) | `sec_voicings` | 24 |
+| 11 | [Circle of fifths](docs/BETA-SECTIONS.md#section-11) | `fifths` | 54 |
+| 12 | [Favourites](docs/BETA-SECTIONS.md#section-12) | `sec_favs` | 21 |
+| 13 | [Tuner](docs/BETA-SECTIONS.md#section-13) | `sec_tuner` | 31 |
+| 14 | [Settings](docs/BETA-SECTIONS.md#section-14) | `settings` | 228 |
+| 15 | [Guitar tab – animated, follows your instrument](docs/BETA-SECTIONS.md#section-15) | `tabsec` | 53 |
+| 16 | [Share, export & backup](docs/BETA-SECTIONS.md#section-16) | `tools` | 76 |
+| 17 | [Standard notation – scale, interval, chord and melody, animated](docs/BETA-SECTIONS.md#section-17) | `notation` | 58 |
+| 18 | [Theory toolkit – calculators, finders & references](docs/BETA-SECTIONS.md#section-18) | `toolkit` | 135 |
+| 19 | [Sound engines – Tone.js, Wad, ZzFX and more](docs/BETA-SECTIONS.md#section-19) | `engines` | 85 |
+| 20 | [Drills, flashcards & learning path](docs/BETA-SECTIONS.md#section-20) | `drills` | 84 |
+| 21 | [Practice tools – timers, routines, journal, strum editor, tone generator](docs/BETA-SECTIONS.md#section-21) | `ptools` | 107 |
+| 22 | [Jam Band – backing tracks to play along with](docs/BETA-SECTIONS.md#section-22) | `jamband` | 530 |
+| 23 | [Song player – open MIDI, Guitar Pro and Power Tab files, or the Chopin library](docs/BETA-SECTIONS.md#section-23) | `songs8` | 220 |
+| 24 | [Jam Strip – chord and beat dashes](docs/BETA-SECTIONS.md#section-24) | `jamstrip` | 109 |
+| 25 | [Progression library – 1,745 progressions plus your own, export to MIDI, Guitar Pro and Power Tab](docs/BETA-SECTIONS.md#section-25) | `prog9` | 896 |
+| 26 | [Tab export – ASCII, MIDI, Guitar Pro, Power Tab](docs/BETA-SECTIONS.md#section-26) | `tabx8` | 116 |
+| 27 | [Song Strip – chord and beat dashes for your songs](docs/BETA-SECTIONS.md#section-27) | `songstrip` | 66 |
+| 28 | [Study packages – clean PDF with related intervals, chords and scales](docs/BETA-SECTIONS.md#section-28) | `pkg8` | 48 |
+| 29 | [Jam DAW – edit demo jams and demo songs](docs/BETA-SECTIONS.md#section-29) | `jamdaw` | 316 |
+| 30 | [Jam Band 5 – 100 improvements](docs/BETA-SECTIONS.md#section-30) | `jamband5` | 565 |
+| 31 | [Export Hub – every instrument, every format](docs/BETA-SECTIONS.md#section-31) | `exporthub` | 111 |
+| 32 | [Library – every ported page](docs/BETA-SECTIONS.md#section-32) | `pg_hub` | 38 |
+| 33 | [Neck Diagram Explorer – Export Studio](docs/BETA-SECTIONS.md#section-33) | `pg_nde2` | 123 |
+| 34 | [Site Map](docs/BETA-SECTIONS.md#section-34) | `pg_sitemap` | 69 |
+| 35 | [In-depth Testing](docs/BETA-SECTIONS.md#section-35) | `pg_testing` | 73 |
+| 36 | [About](docs/BETA-SECTIONS.md#section-36) | `pg_about` | 77 |
+| 37 | [Release Notes](docs/BETA-SECTIONS.md#section-37) | `pg_relnotes` | 79 |
+| 38 | [Home](docs/BETA-SECTIONS.md#section-38) | `pg_home` | 4 |
+| 39 | [Admin](docs/BETA-SECTIONS.md#section-39) | `pg_admin` | 4 |
+| 40 | [Theory Decks Release Notes](docs/BETA-SECTIONS.md#section-40) | `pg_tdrel` | 4 |
+| 41 | [Theory Decks Settings](docs/BETA-SECTIONS.md#section-41) | `pg_tdset` | 4 |
+| 42 | [Theory Decks Author](docs/BETA-SECTIONS.md#section-42) | `pg_tdauth` | 4 |
+| 43 | [Theory Decks About](docs/BETA-SECTIONS.md#section-43) | `pg_tdabout` | 4 |
+| 44 | [Neck Diagram Explorer (original)](docs/BETA-SECTIONS.md#section-44) | `pg_fretboard` | 4 |
+| 45 | [Pattern Studio](docs/BETA-SECTIONS.md#section-45) | `pg_daw` | 4 |
+| 46 | [Theory Decks Home](docs/BETA-SECTIONS.md#section-46) | `pg_tdhome` | 4 |
+| 47 | [Andalusian Cadence](docs/BETA-SECTIONS.md#section-47) | `pg_andalusian` | 4 |
+| 48 | [Cadence Map](docs/BETA-SECTIONS.md#section-48) | `pg_cadmap` | 4 |
+| 49 | [Practice Decks](docs/BETA-SECTIONS.md#section-49) | `pg_tdplay` | 4 |
+| 50 | [Theory Decks DAW](docs/BETA-SECTIONS.md#section-50) | `pg_tddaw` | 4 |
+| 51 | [Theory Reference](docs/BETA-SECTIONS.md#section-51) | `pg_tdref` | 4 |
+| 52 | [Theory Decks Fretboard](docs/BETA-SECTIONS.md#section-52) | `pg_tdfret` | 4 |
+| 53 | [Chord Progressions](docs/BETA-SECTIONS.md#section-53) | `pg_prog` | 4 |
+| 54 | [Scales](docs/BETA-SECTIONS.md#section-54) | `pg_scales` | 4 |
+| 55 | [Chords](docs/BETA-SECTIONS.md#section-55) | `pg_chords` | 4 |
+| 56 | [Intervals](docs/BETA-SECTIONS.md#section-56) | `pg_intervals` | 4 |
+| 57 | [Theory Cards](docs/BETA-SECTIONS.md#section-57) | `pg_tcards` | 4 |
+| 58 | [Application Data](docs/BETA-SECTIONS.md#section-58) | `pg_appdata` | 4 |
+| 59 | [Lessons](docs/BETA-SECTIONS.md#section-59) | `pg_lessons` | 4 |
+| 60 | [Courses](docs/BETA-SECTIONS.md#section-60) | `pg_courses` | 4 |
+| 61 | [Quizzes](docs/BETA-SECTIONS.md#section-61) | `pg_quizzes` | 4 |
+| 62 | [Tests](docs/BETA-SECTIONS.md#section-62) | `pg_tests` | 4 |
+| 63 | [Exams](docs/BETA-SECTIONS.md#section-63) | `pg_exams` | 4 |
+| 64 | [Practice](docs/BETA-SECTIONS.md#section-64) | `pg_practice` | 4 |
+| 65 | [Primer](docs/BETA-SECTIONS.md#section-65) | `pg_primer` | 4 |
+| 66 | [eBooks (PDF)](docs/BETA-SECTIONS.md#section-66) | `pg_ebooks` | 4 |
+| 67 | [Ideas & Notes](docs/BETA-SECTIONS.md#section-67) | `pg_ideas` | 4 |
+| 68 | [Favorites](docs/BETA-SECTIONS.md#section-68) | `pg_favs` | 4 |
+| 69 | [Progress](docs/BETA-SECTIONS.md#section-69) | `pg_progress` | 4 |
+| 70 | [Settings](docs/BETA-SECTIONS.md#section-70) | `pg_settings` | 4 |
+| 71 | [Basic MIDI Player – MIDI, Guitar Pro and Power Tab files and playlists](docs/BETA-SECTIONS.md#section-71) | `midiplayer` | 21 |
+
+Sections 32–70 are Original-site pages shown inside the Beta; they work like the pages in [docs/ORIGINAL-SITE.md](docs/ORIGINAL-SITE.md).
+
+## Jam Band, DAW, export and instruments in short
+
+* **Jam Band** (section `jamband`, ☰ Menu › Play & jam): choose or type chords, pick a band setup (101) or demo (5,846), set tempo, time signature, key and length, then switch each of 13 parts (Guitar 1–3, Keyboard 1–3, Bass 1–2, Drums, Melody 1–3, Solo) on or off with its own sound, pattern, level and effects; save your settings, export audio / video / MIDI. Details: [docs/EXPORT-JAM-DAW-INSTRUMENTS.md](docs/EXPORT-JAM-DAW-INSTRUMENTS.md#jam-band-options).
+* **Jam Studio (DAW)** (☰ Menu › Studio): toolbar (play, BPM, beats, key, count-in, loop, undo / redo, zoom, export), browser tabs (Demos, Patterns, Songs, Chords, Bands), an arrangement with mute / solo per track, a chord inspector (root, quality of 82 types, bass, pattern), and a mixer / piano roll / lab. Details: [docs/EXPORT-JAM-DAW-INSTRUMENTS.md](docs/EXPORT-JAM-DAW-INSTRUMENTS.md#jam-studio-jam-daw-options).
+* **Export:** Export Studio (E), Export Hub, Export all demos, Export audio / video (WAV, MP3, MP4, FLV), Tab export, Study packages, Jam Strip video / GIF. Details: [docs/EXPORT-JAM-DAW-INSTRUMENTS.md](docs/EXPORT-JAM-DAW-INSTRUMENTS.md#export-options).
+* **Instruments:** 55 fretboard presets with tunings; 1–32 strings; per-string fret ranges; 469 playback sounds. Details: [docs/EXPORT-JAM-DAW-INSTRUMENTS.md](docs/EXPORT-JAM-DAW-INSTRUMENTS.md#instrument-options).
+
+
 
 ## Publish on GitHub Pages
 
@@ -77,7 +183,6 @@ iPhone and iPad: open the site in Safari, then choose *Share → Add to Home Scr
   * the right and left hands become separate treble and bass parts;
   * notes beyond the number of strings are left out.
 
-
 ## Help
 
 `ManicRulesGuitar-Guide.pdf` (in this folder, and linked from the start page and the Beta's ❔ Guide button) explains every feature, with screenshots and installation steps for each platform (Part 1 shows the current screens; Part 2 is the earlier full manual, whose screenshots and the old ManicRulesGuitar name predate this update).
@@ -86,34 +191,9 @@ iPhone and iPad: open the site in Safari, then choose *Share → Add to Home Scr
 
 Roboto is included under the SIL Open Font License (`Roboto-OFL.txt`).
 
-## Launch notes (10.4)
-* In the Beta press **Shift+I** for About: privacy, licences, diagnostics, self-test, backup and reset.
-* `beta/index.html?safe=1` starts with factory settings and does not read or write saved data.
-* See `PUBLISHING.md`, `LAUNCH-CHECKLIST.md`, `CHANGELOG.md`, `privacy.html` and `THIRD-PARTY-NOTICES.txt`.
-* **10.5:** the 🧪 Lab (header button or **Shift+L**) has 44 extra theory, sound and practice tools; `beta/index.html?lab=ivec` opens a tool directly.
-* **10.6:** a guided demo (▶ Demo in the header, **Shift+D**, or `beta/index.html?demo=1`) walks through every section, mode, tool and Lab tool with what / how / when text; `?kiosk=1` loops it for a display; `FEATURES.md` and `feature-reference.html` hold the same text (now 200 features, including the search box, Export dropdown, demo picker and Export all).
-* **10.7:** 100 polishes (touch targets, safe areas, accessibility, data safety, small behaviours – listed in the Beta's About › Polish & preferences) and a features landing page: `features.html` on the site and `beta/index.html?home=1` (or **Shift+H**) in the app, with one button per feature; `?feature=<id>` opens one feature directly.
-* **10.8:** the default volume is 30% lower (56%, was 80%; anyone still on the old default is lowered once). Export Studio › Page now has **Diagrams per page**, **Diagram size** and an **Auto** orientation, alongside paper size and portrait/landscape.
-* **10.9:** scale/interval/lesson playback is scheduled on the audio clock (even timing); 2,123 more lessons (214 in 41 units, including one on every interval, chord type, scale and chord progression); a **Finger drill** (🖐 Drill, `beta/index.html#drill`) with random 8-measure patterns of fingers 1–4.
-
 ## Licence
 
 ManicRulesGuitar is free software, released under the **GNU General Public License v3.0 or later** (see `LICENSE`).
 Copyright (C) 2026 the ManicRulesGuitar authors. You may use, study, share and change it, as long as copies and changes stay
 under the same licence. It comes with no warranty. Bundled third-party libraries and the Roboto font keep their own
 licences – see `THIRD-PARTY-NOTICES.txt`.
-
-## Working on the site (2.39)
-
-Live address: <https://jackrosejr.github.io/guitar/> (this folder of the `start` repository, published by GitHub Pages).
-
-| Do this | With |
-|---|---|
-| Change the shared look of the Original pages and the Beta | edit `tools/theme/skin.css`, then `python3 tools/apply-theme.py` |
-| Change a Beta section layer | edit `tools/theme/secNN-*.css/.js`, then `python3 tools/apply-theme.py` |
-| Change the Original site's shell (skip link, breadcrumbs, footer, search, shortcuts, list tools, settings additions) | edit `original/finish.css` and `original/finish.js`; `apply-theme.py` keeps the tags on every page |
-| Add, remove or rename any file | `python3 tools/make-sw.py` (rebuilds the offline file list and cache name in `sw.js`) |
-| Release a new version | `python3 tools/bump-version.py 2.42` (changes only version strings), add a CHANGELOG entry, then `apply-theme.py` and `make-sw.py` |
-| Check before publishing | `python3 tools/check-site.py` (links, offline list, stale addresses), then `node tools/test-site.mjs` (every page in a headless browser, plus the offline test) |
-
-Two service workers: `sw.js` (this folder) saves every file up front; `original/sw.js` is network-first for the Original pages and falls back to the saved copies when offline. `IMPROVEMENTS.md` lists what the 2.39 finishing pass changed and where.
