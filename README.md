@@ -197,3 +197,28 @@ ManicRulesGuitar is free software, released under the **GNU General Public Licen
 Copyright (C) 2026 the ManicRulesGuitar authors. You may use, study, share and change it, as long as copies and changes stay
 under the same licence. It comes with no warranty. Bundled third-party libraries and the Roboto font keep their own
 licences – see `THIRD-PARTY-NOTICES.txt`.
+
+## Launch notes (10.4)
+* In the Beta press **Shift+I** for About: privacy, licences, diagnostics, self-test, backup and reset.
+* `beta/index.html?safe=1` starts with factory settings and does not read or write saved data.
+* See `PUBLISHING.md`, `LAUNCH-CHECKLIST.md`, `CHANGELOG.md`, `privacy.html` and `THIRD-PARTY-NOTICES.txt`.
+* **10.5:** the 🧪 Lab (header button or **Shift+L**) has 44 extra theory, sound and practice tools; `beta/index.html?lab=ivec` opens a tool directly.
+* **10.6:** a guided demo (▶ Demo in the header, **Shift+D**, or `beta/index.html?demo=1`) walks through every section, mode, tool and Lab tool with what / how / when text; `?kiosk=1` loops it for a display; `FEATURES.md` and `feature-reference.html` hold the same text (now 200 features, including the search box, Export dropdown, demo picker and Export all).
+* **10.7:** 100 polishes (touch targets, safe areas, accessibility, data safety, small behaviours – listed in the Beta's About › Polish & preferences) and a features landing page: `features.html` on the site and `beta/index.html?home=1` (or **Shift+H**) in the app, with one button per feature; `?feature=<id>` opens one feature directly.
+* **10.8:** the default volume is 30% lower (56%, was 80%; anyone still on the old default is lowered once). Export Studio › Page now has **Diagrams per page**, **Diagram size** and an **Auto** orientation, alongside paper size and portrait/landscape.
+* **10.9:** scale/interval/lesson playback is scheduled on the audio clock (even timing); 2,123 more lessons (214 in 41 units, including one on every interval, chord type, scale and chord progression); a **Finger drill** (🖐 Drill, `beta/index.html#drill`) with random 8-measure patterns of fingers 1–4.
+
+## Working on the site (2.39)
+
+Live address: <https://jackrosejr.github.io/guitar/> (this repository, published by GitHub Pages).
+
+| Do this | With |
+|---|---|
+| Change the shared look of the Original pages and the Beta | edit `tools/theme/skin.css`, then `python3 tools/apply-theme.py` |
+| Change a Beta section layer | edit `tools/theme/secNN-*.css/.js`, then `python3 tools/apply-theme.py` |
+| Change the Original site's shell (skip link, breadcrumbs, footer, search, shortcuts, list tools, settings additions) | edit `original/finish.css` and `original/finish.js`; `apply-theme.py` keeps the tags on every page |
+| Add, remove or rename any file | `python3 tools/make-sw.py` (rebuilds the offline file list and cache name in `sw.js`) |
+| Release a new version | `python3 tools/bump-version.py 2.42` (changes only version strings), add a CHANGELOG entry, then `apply-theme.py` and `make-sw.py` |
+| Check before publishing | `python3 tools/check-site.py` (links, offline list, stale addresses), then `node tools/test-site.mjs` (every page in a headless browser, plus the offline test) |
+
+Two service workers: `sw.js` (this folder) saves every file up front; `original/sw.js` is network-first for the Original pages and falls back to the saved copies when offline. `IMPROVEMENTS.md` lists what the 2.39 finishing pass changed and where.
