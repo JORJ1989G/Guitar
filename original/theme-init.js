@@ -12,6 +12,7 @@
     } catch (e) { /* storage unavailable: nothing to protect */ }
 })();
 // theme-init.js
+try { if (localStorage.getItem('mrg.strings') === '1') document.documentElement.classList.add('mrg-strings'); } catch (e) { /* storage unavailable */ }
 (function() {
     const THEME_KEY = 'pageTheme';
     const FONT_SIZE_KEY = 'pageFontSize';

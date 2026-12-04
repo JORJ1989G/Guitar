@@ -29,11 +29,9 @@ html:root{scrollbar-color:var(--mrg-line) var(--mrg-bg)}
 html body ::selection{background:var(--mrg-acc);color:var(--mrg-on)}
 
 /* ---------- Header and menus ---------- */
+html.mrg-strings body>div.top-header:not(#_){padding-bottom:24px!important;border-bottom:0!important;background-repeat:no-repeat!important;background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important;background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important}
 /* One header for every page: pages that used a plain <div class="top-header"> get the same blue bar. */
-html body>div.top-header:not(#_){background-color:var(--mrg-blue)!important;color:#fff!important;border:0!important;padding-bottom:24px!important;
- background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important;
- background-repeat:no-repeat!important;background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;
- background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important}
+html body>div.top-header:not(#_){background-color:var(--mrg-blue)!important;color:#fff!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.16)!important;padding-bottom:12px!important;background-image:none!important}
 html body>div.top-header a,html body>div.top-header button{color:#fff!important}
 html body .top-header .site-brand{color:#fff!important;font-weight:700;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
 html body .top-header .site-brand:hover{text-decoration:underline}

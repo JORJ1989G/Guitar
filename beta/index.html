@@ -1088,14 +1088,17 @@ html[data-theme=light] #gm10{--gbg:#edf1f6;--gcard:#fff;--gink:#14213d;--gmut:#4
 html[data-theme=light] #les10 .l10btn,html[data-theme=light] #gm10 .gmbtn,html[data-theme=light] #gm10 .gmcat.on{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
 html[data-theme=light].fls,html[data-theme=light] .fls{--fl-bg:#edf1f6;--fl-ink:#14213d;--fl-acc:#1f55ab}
 
-/* Headers: one blue bar with six strings, thick to thin, along its lower edge. */
+/* Headers: one plain blue bar with a single thin edge. */
 html body header.top:not(#_):not(#_),html body>header:not(#_),html body header.top-header:not(#_){
  background-color:var(--v2-blue)!important;color:#fff!important;border:0!important;box-shadow:0 2px 0 rgba(8,20,44,.25)!important;
+ background-image:none!important;border-bottom:1px solid rgba(255,255,255,.16)!important;padding-bottom:12px!important}
+/* Optional: six guitar strings along the header's lower edge (Menu › View › Guitar strings on the header). */
+html.mrg-strings body header.top:not(#_):not(#_),html.mrg-strings body>header:not(#_),html.mrg-strings body header.top-header:not(#_){
  background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important;
  background-repeat:no-repeat!important;
  background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;
  background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important;
- padding-bottom:24px!important}
+ border-bottom:0!important;padding-bottom:24px!important}
 html body header.top h1,html body>header h1,html body header.top h1 *{color:#fff}
 html body header.top h1 span,html body>header h1 span,html body header.top h1 b{color:var(--v2-surf)!important}
 html body>header a{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
@@ -40525,6 +40528,7 @@ body.fl-menu-open #flBar9{display:none!important}
 html.fls #flPlay,html.fls #flStop{}@media(max-width:720px){#flPlay,#flStop{border-radius:50%!important}}
 </style>
 <script id="flShell">(function(){
+try{if(localStorage.getItem('mrg.strings')==='1')document.documentElement.classList.add('mrg-strings')}catch(e){}
 if(!document.documentElement.classList.contains('fls'))return;
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var GROUPS=[
@@ -40579,9 +40583,10 @@ function render(){
  var h='<div class="fl-mh"><input id="flMq" type="search" placeholder="Search menu and sections…" aria-label="Search menu" autocomplete="off"><button type="button" class="fl-x" id="flMx" aria-label="Close menu">✕</button></div><div class="fl-mb">';
  GROUPS.forEach(function(g){
   var it=g[1].filter(function(i){return btnFor(i[0])});
+  var strBtn=g[0]==='View'?'<button type="button" class="fl-i" data-strings="1" role="switch" aria-checked="'+document.documentElement.classList.contains('mrg-strings')+'" title="Show or hide the six guitar strings along the bottom of the header"><i>🎸</i>'+(document.documentElement.classList.contains('mrg-strings')?'✓ ':'')+'Guitar strings on the header</button>':'';
   if(g[0]==='Optional content'){h+='<section class="fl-g" data-g="opt"><h3>'+g[0]+'</h3>'+it.map(function(i){return '<button type="button" class="fl-i" data-id="'+i[0]+'"><i>'+i[1]+'</i>'+i[2]+'</button>'}).join('')+'<button type="button" class="fl-i fl-dim" data-opt="1"><i>⚙</i>'+(it.length?'Turn on/off…':'Turn on Buckethead / Carcassi…')+'</button></section>';return}
   if(!it.length)return;
-  h+='<section class="fl-g"><h3>'+g[0]+'</h3>'+it.map(function(i){return '<button type="button" class="fl-i" data-id="'+i[0]+'"><i>'+i[1]+'</i>'+i[2]+'</button>'}).join('')+'</section>'});
+  h+='<section class="fl-g"><h3>'+g[0]+'</h3>'+it.map(function(i){return '<button type="button" class="fl-i" data-id="'+i[0]+'"><i>'+i[1]+'</i>'+i[2]+'</button>'}).join('')+strBtn+'</section>'});
  /* 2.42: the links of the removed start page. Inside the site they are local; in the single-file and Android copies they open the website. */
  var inSite=/\/beta\/(index\.html)?$/.test(location.pathname),sb=inSite?'../':'https://jackrosejr.github.io/guitar/',st=inSite?'':' target="_blank" rel="noopener"';
  h+='<section class="fl-g" data-g="site"><h3>Site</h3>'+[['original/index.html','🏛','Original site'],['ManicRulesGuitar-Guide.pdf','📖','Guide (PDF)'],['downloads.html','⬇','Downloads and install'],['features.html','🗂','Every feature (page)'],['feature-reference.html','📑','Feature reference'],['privacy.html','🔒','Privacy'],['THIRD-PARTY-NOTICES.txt','©','Notices']].map(function(l){return '<a class="fl-i fl-link" href="'+sb+l[0]+'"'+(/\.(pdf|txt)$/.test(l[0])?' target="_blank" rel="noopener"':st)+'><i>'+l[1]+'</i>'+l[2]+(inSite?'':' (website)')+'</a>'}).join('')+'</section>';
@@ -40599,6 +40604,7 @@ document.addEventListener('click',function(e){
  if(e.target.closest('#flMx')){close();return}
  var r=e.target.closest('[data-rst]');if(r){e.preventDefault();e.stopPropagation();rstClick(r);return}
  var i=e.target.closest('[data-id]'),s=e.target.closest('[data-sec]'),o=e.target.closest('[data-opt]');
+ var sw=e.target.closest('[data-strings]');if(sw){var on=document.documentElement.classList.toggle('mrg-strings');try{localStorage.setItem('mrg.strings',on?'1':'0')}catch(x){}sw.setAttribute('aria-checked',on);sw.innerHTML='<i>🎸</i>'+(on?'✓ ':'')+'Guitar strings on the header';return}
  if(o){close();optDialog();return}
  if(i){var b=btnFor(i.dataset.id);close();if(b)setTimeout(function(){b.click()},30);return}
  if(s){close();var g=document.createElement('button');g.dataset.x='x26go';g.dataset.id=s.dataset.sec;g.hidden=true;document.body.appendChild(g);setTimeout(function(){g.click();g.remove();setTimeout(function(){var d=document.getElementById(s.dataset.sec);if(d&&d.getBoundingClientRect().height>0){var y=d.getBoundingClientRect().top+scrollY-(($('header.top')||{}).offsetHeight||60)-8;scrollTo({top:Math.max(0,y),behavior:'smooth'})}},250)},30)}

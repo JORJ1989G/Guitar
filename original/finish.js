@@ -44,7 +44,7 @@
     };
     function raw(k, fb) { try { var v = localStorage.getItem(k); return v == null ? fb : JSON.parse(v); } catch (e) { return fb; } }
     // Keys the Original site owns (used by the storage panel and the one-file backup). Other apps on the same address are left alone.
-    var KEYS = /^(st_|mrg\.o\.|fl\.coll\.|fb-new-ui-|td-|favoriteScales$|favoriteChords$|pageTheme$|pageFontSize$|customPatterns$|manic_rules_custom_data$|defaultKey$|defaultInstrument$|defaultDisplayMode$|lessons$)/;
+    var KEYS = /^(st_|mrg\.o\.|mrg\.strings$|fl\.coll\.|fb-new-ui-|td-|favoriteScales$|favoriteChords$|pageTheme$|pageFontSize$|customPatterns$|manic_rules_custom_data$|defaultKey$|defaultInstrument$|defaultDisplayMode$|lessons$)/;
     function ownKeys() { var out = []; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (KEYS.test(k)) out.push(k); } } catch (e) {} return out.sort(); }
 
     // Messages. Uses the site's own stack when it is there; adds an optional action button.
@@ -321,6 +321,10 @@
         var c4 = col('Display');
         c4.appendChild(seg('Theme', THEMES, 'data-mrg-theme', theme(), function (t) { setTheme(t); toast('Theme: ' + THEMES.filter(function (x) { return x[0] === t; })[0][1]); }));
         c4.appendChild(el('br'));
+        var sb = el('button', 'mrg-link'); sb.type = 'button'; sb.title = 'Show or hide the six guitar strings along the bottom of the header';
+        function strState() { var on = d.documentElement.classList.contains('mrg-strings'); sb.textContent = (on ? '✓ ' : '') + 'Guitar strings on the header'; sb.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+        on(sb, 'click', function () { var on2 = d.documentElement.classList.toggle('mrg-strings'); try { localStorage.setItem('mrg.strings', on2 ? '1' : '0'); } catch (e) { /* ignore */ } strState(); });
+        strState(); c4.appendChild(el('br')); c4.appendChild(sb); c4.appendChild(el('br'));
         c4.appendChild(seg('Text size', [['small', 'A−', 'Small text'], ['medium', 'A', 'Normal text'], ['large', 'A+', 'Large text'], ['extra-large', 'A++', 'Largest text']], 'data-mrg-size', size(), function (s) { setSize(s); }));
         d.body.appendChild(f);
         updateOffline();

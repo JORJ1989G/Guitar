@@ -15,14 +15,17 @@ html[data-theme=light] #gm10{--gbg:#edf1f6;--gcard:#fff;--gink:#14213d;--gmut:#4
 html[data-theme=light] #les10 .l10btn,html[data-theme=light] #gm10 .gmbtn,html[data-theme=light] #gm10 .gmcat.on{background:#1f55ab!important;border-color:#1f55ab!important;color:#fff!important}
 html[data-theme=light].fls,html[data-theme=light] .fls{--fl-bg:#edf1f6;--fl-ink:#14213d;--fl-acc:#1f55ab}
 
-/* Headers: one blue bar with six strings, thick to thin, along its lower edge. */
+/* Headers: one plain blue bar with a single thin edge. */
 html body header.top:not(#_):not(#_),html body>header:not(#_),html body header.top-header:not(#_){
  background-color:var(--v2-blue)!important;color:#fff!important;border:0!important;box-shadow:0 2px 0 rgba(8,20,44,.25)!important;
+ background-image:none!important;border-bottom:1px solid rgba(255,255,255,.16)!important;padding-bottom:12px!important}
+/* Optional: six guitar strings along the header's lower edge (Menu › View › Guitar strings on the header). */
+html.mrg-strings body header.top:not(#_):not(#_),html.mrg-strings body>header:not(#_),html.mrg-strings body header.top-header:not(#_){
  background-image:linear-gradient(#e8edf5,#e8edf5),linear-gradient(#e8edf5,#e8edf5),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#cfd8e8,#cfd8e8),linear-gradient(#b6c3da,#b6c3da),linear-gradient(#b6c3da,#b6c3da)!important;
  background-repeat:no-repeat!important;
  background-size:100% 3px,100% 2.5px,100% 2px,100% 1.5px,100% 1px,100% 1px!important;
  background-position:0 calc(100% - 1px),0 calc(100% - 5px),0 calc(100% - 9px),0 calc(100% - 12.5px),0 calc(100% - 15.5px),0 calc(100% - 18px)!important;
- padding-bottom:24px!important}
+ border-bottom:0!important;padding-bottom:24px!important}
 html body header.top h1,html body>header h1,html body header.top h1 *{color:#fff}
 html body header.top h1 span,html body>header h1 span,html body header.top h1 b{color:var(--v2-surf)!important}
 html body>header a{color:#fff!important;border-color:rgba(255,255,255,.35)!important}
