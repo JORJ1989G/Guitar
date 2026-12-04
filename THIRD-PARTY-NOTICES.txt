@@ -63,3 +63,5 @@ Sound engines (engines/ folder, loaded on demand; all MIT-compatible with GPL-3.
 
 DM Sans font (original/cadence-map/fonts/, also built into beta/index.html)
   SIL Open Font License 1.1 – full text in original/cadence-map/fonts/dmsans-OFL.txt.
+
+three.js r170 (theta/vendor/three) – MIT licence, Copyright 2010-2024 Three.js Authors. The licence text is in licenses/MIT.txt.

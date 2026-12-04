@@ -264,7 +264,7 @@
         var menu = dd && dd.querySelector('.st-dd-menu');
         if (!menu || menu.querySelector('[data-mrg-site]')) return;
         var hr = el('hr'); hr.setAttribute('data-mrg-site', ''); hr.style.cssText = 'margin:6px 0;border:0;border-top:1px solid var(--mrg-line)'; menu.appendChild(hr);
-        [['../beta/index.html', 'Beta version', 'Open the Beta version of ManicRulesGuitar'], ['../downloads.html', 'Downloads and install', 'Use ManicRulesGuitar offline on any device'],
+        [['../beta/index.html', 'Beta version', 'Open the Beta version of ManicRulesGuitar'], ['../theta/index.html', 'Theta – 3D fretboard', 'Open Theta, the 3D fretboard with 70 instruments'], ['../downloads.html', 'Downloads and install', 'Use ManicRulesGuitar offline on any device'],
          ['../ManicRulesGuitar-Guide.pdf', 'Guide (PDF)', 'The how-to guide'], ['../features.html', 'Every Beta feature', 'One button for each feature of the Beta'], ['../privacy.html', 'Privacy', 'What is stored, and where']].forEach(function (l) {
             var a = el('a', 'mrg-plain'); a.href = href(l[0]); a.title = l[1] + ' – ' + l[2]; a.setAttribute('data-mrg-site', '');
             a.appendChild(el('span', 'st-nav-label', l[1])); menu.appendChild(a);
@@ -316,7 +316,7 @@
         var c2 = col('This page');
         links(c2, [act('Search (Ctrl+K or /)', function () { palette(); }), act('Keyboard shortcuts (?)', help), act('Copy link to this page', function () { copy(location.href, 'Link'); }), act('Print this page', function () { w.print(); })]);
         var c3 = col('ManicRulesGuitar');
-        links(c3, [a('Open the Beta', '../beta/index.html', 'The Beta version of ManicRulesGuitar'), a('Downloads and install', '../downloads.html'), a('Guide (PDF)', '../ManicRulesGuitar-Guide.pdf'), a('Every Beta feature', '../features.html'), a('All tools (home list)', 'home.html'), a('Site map', 'site-map.html'), a('Settings', 'settings.html'),
+        links(c3, [a('Open the Beta', '../beta/index.html', 'The Beta version of ManicRulesGuitar'), a('Theta – 3D fretboard', '../theta/index.html', 'The 3D fretboard with 70 instruments'), a('Downloads and install', '../downloads.html'), a('Guide (PDF)', '../ManicRulesGuitar-Guide.pdf'), a('Every Beta feature', '../features.html'), a('All tools (home list)', 'home.html'), a('Site map', 'site-map.html'), a('Settings', 'settings.html'),
             act('What’s new in ' + NEWS_FOR, whatsNew), a('Release notes', 'release-notes.html'), a('Privacy', '../privacy.html'), a('Third-party notices', '../THIRD-PARTY-NOTICES.txt'), act('Storage and offline', storagePanel)]);
         var c4 = col('Display');
         c4.appendChild(seg('Theme', THEMES, 'data-mrg-theme', theme(), function (t) { setTheme(t); toast('Theme: ' + THEMES.filter(function (x) { return x[0] === t; })[0][1]); }));
@@ -441,6 +441,7 @@
     function palette() {
         var list = pages().map(function (p) { return { label: p.label, tip: p.tip, kind: p.group || 'Page', go: href(p.href) }; });
         list.push({ label: 'Beta', tip: 'Open the Beta version', kind: 'Version', go: href('../beta/index.html') },
+            { label: 'Theta – 3D fretboard', tip: 'Open Theta, the 3D fretboard', kind: 'Version', go: href('../theta/index.html') },
             { label: 'Guide (PDF)', tip: 'The how-to guide', kind: 'Site', go: href('../ManicRulesGuitar-Guide.pdf') },
             { label: 'All features', tip: 'One button for every Beta feature', kind: 'Site', go: href('../features.html') },
             { label: 'Downloads and install', tip: 'Use ManicRulesGuitar offline', kind: 'Site', go: href('../downloads.html') },

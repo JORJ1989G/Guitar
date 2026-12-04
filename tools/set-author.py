@@ -5,7 +5,7 @@ AUTHOR = 'Jack Orville Rose Jr.'
 files = subprocess.check_output(['git', 'ls-files', '*.html'], text=True).split('\n')
 n = 0
 for f in filter(None, files):
-    if f.startswith(('original/vendor/', 'original/tests/')): continue
+    if f.startswith(('original/vendor/', 'original/tests/', 'theta/')): continue
     s = open(f, encoding='utf-8').read()
     if 'name="author"' in s or '<head' not in s.lower(): continue
     if 'http-equiv="refresh"' in s[:1500]: continue

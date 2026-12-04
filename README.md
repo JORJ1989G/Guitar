@@ -6,10 +6,11 @@ An offline fretboard, theory, practice and jam app for guitar, bass and more tha
 
 Produced by **Jack Orville Rose Jr.**.
 
-Two versions live in this one repository:
+Three versions live in this one repository:
 
 * **Beta** (`beta/index.html`, one self-contained file) – the main app: one page of 71 collapsible sections around a fretboard.
 * **Original** (`original/`) – the 55-page multi-page version with its own menus, lessons, courses, quizzes, exams and eBooks.
+* **Theta** (`theta/index.html`) – a separate 3D fretboard explorer: 70 instruments, 1,012 scales, 528 chords, 40 intervals and 1,100 microtonal tunings on a realistic three.js instrument. Open it from ☰ Menu › Site › Theta. It runs fully offline (three.js is included in `theta/vendor/`). See `theta/README.md`.
 
 ## Complete reference (every feature, section, button and option)
 

@@ -30,7 +30,7 @@ def main():
     files = subprocess.check_output(['git', 'ls-files', '*.html'], cwd=ROOT, text=True).splitlines()
     done = 0
     for name in files:
-        if name.startswith(('downloads/', 'original/tests/')):
+        if name.startswith(('downloads/', 'original/tests/', 'theta/')):
             continue
         path = ROOT / name
         html = path.read_bytes().decode('utf-8', 'surrogateescape')
