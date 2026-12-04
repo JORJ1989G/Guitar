@@ -47,7 +47,7 @@
 (function(){
   var A=window.ManicRulesGuitarAndroid;if(!A||!A.saveFile)return;
   function save(a){
-    var href=a.href,name=a.getAttribute('download')||(href.split('/').pop().split('?')[0])||'fretlab-file';
+    var href=a.href,name=a.getAttribute('download')||(href.split('/').pop().split('?')[0])||'ManicRulesGuitar-file';
     fetch(href).then(function(r){return r.blob()}).then(function(b){
       var fr=new FileReader();fr.onload=function(){var s=String(fr.result);try{A.saveFile(name,b.type||'application/octet-stream',s.slice(s.indexOf(',')+1))}catch(e){}};fr.readAsDataURL(b);
     }).catch(function(){});
