@@ -1,4 +1,5 @@
-/* ManicRulesGuitar 2.39 – finishing layer (paired with finish.css).
+/* Produced by Jack Orville Rose Jr..
+ * ManicRulesGuitar 2.39 – finishing layer (paired with finish.css).
  * Loaded with defer on every page except the Beta. Each feature is a small function in FEATURES; one failing never stops the rest.
  * Storage: everything this file saves uses the prefix "mrg.o." (see KEYS for what the backup covers).
  */
@@ -310,6 +311,7 @@
         var c1 = col('About');
         var brand = el('p', 'mrg-brand'); brand.innerHTML = 'Manic<span>Rules</span>Guitar'; c1.appendChild(brand);
         c1.appendChild(el('p', 'mrg-ver', 'Version ' + VERSION + ' · Original site · ' + BUILD_DATE));
+        c1.appendChild(el('p', 'mrg-ver', 'Produced by Jack Orville Rose Jr.'));
         var st = el('p', 'mrg-status', 'Checking offline copy…'); st.id = 'mrg-offstate'; c1.appendChild(st);
         var c2 = col('This page');
         links(c2, [act('Search (Ctrl+K or /)', function () { palette(); }), act('Keyboard shortcuts (?)', help), act('Copy link to this page', function () { copy(location.href, 'Link'); }), act('Print this page', function () { w.print(); })]);

@@ -4,6 +4,8 @@ An offline fretboard, theory, practice and jam app for guitar, bass and more tha
 
 **Live site:** <https://jackrosejr.github.io/guitar/> (opens the Beta directly). Turn on GitHub Pages for this repository once: *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
 
+Produced by **Jack Orville Rose Jr.**.
+
 Two versions live in this one repository:
 
 * **Beta** (`beta/index.html`, one self-contained file) – the main app: one page of 71 collapsible sections around a fretboard.
@@ -193,7 +195,8 @@ Roboto is included under the SIL Open Font License (`Roboto-OFL.txt`).
 
 ## Licence
 
-ManicRulesGuitar is free software, released under the **GNU General Public License v3.0 or later** (see `LICENSE`).
+ManicRulesGuitar was produced by Jack Orville Rose Jr. (see `AUTHORS.md`; this is a credit, not a copyright registration).
+It is free software, released under the **GNU General Public License v3.0 or later** (see `LICENSE`).
 Copyright (C) 2026 the ManicRulesGuitar authors. You may use, study, share and change it, as long as copies and changes stay
 under the same licence. It comes with no warranty. Bundled third-party libraries and the Roboto font keep their own
 licences – see `THIRD-PARTY-NOTICES.txt`.

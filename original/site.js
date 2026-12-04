@@ -1,3 +1,4 @@
+/* ManicRulesGuitar – produced by Jack Orville Rose Jr. */
 /**
  * ManicRulesGuitar Original site - shared runtime (all pages)
  * - Unified, up-to-date navigation on every page (incl. mobile menu)
