@@ -55,6 +55,21 @@ body.mob .scanbar{order:-1}
 @media(min-width:761px){#bMob{display:inline-block}}
 body.mob #bMob{display:inline-block}
 </style>
+<style id="paneFs">
+.fsbtn{position:absolute;right:10px;bottom:10px;z-index:4;min-height:38px;padding:6px 10px;border:1px solid var(--line);background:color-mix(in srgb,var(--panel) 88%,transparent);color:var(--ink);cursor:pointer;font-weight:600;font-size:13px;backdrop-filter:blur(6px)}
+#fsBar{display:none;position:absolute;left:0;right:0;top:0;z-index:6;padding:8px 10px;gap:6px;flex-wrap:wrap;align-items:center;background:color-mix(in srgb,var(--panel) 90%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+#fsBar select,#fsBar button{min-height:40px;font-size:14px;border:1px solid var(--line);background:var(--btn);color:var(--ink);padding:4px 8px;cursor:pointer}
+#fsBar select{max-width:42vw;min-width:0}
+#fsBar .fsi{flex:1 1 150px}#fsBar .fsk{flex:0 0 76px}#fsBar .fsm{flex:0 0 110px}#fsBar .fsv{flex:2 1 190px}
+#fsBar .nv{width:40px;padding:0}
+#fsBar .go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600;min-width:76px}
+#fsBar.min{padding:4px;justify-content:flex-end}#fsBar.min>:not(.fsx):not(#fsHide){display:none}
+.stage.fs{position:fixed;inset:0;z-index:2147483000;width:100vw;height:100vh!important;max-height:none!important;min-height:0!important}
+.stage.fs #fsBar{display:flex}
+.stage.fs .hud,.stage.fs .views,.stage.fs .hint,.stage.fs .fsbtn{display:none}
+.stage.fs .legend{bottom:12px}
+.stage.fs canvas{height:100%}
+</style>
 </head>
 <body>
 <style>
@@ -274,6 +289,8 @@ details.inst{margin-top:4px}details.inst>summary{min-height:50px}details.inst>su
       <button class="b" id="bHelp" aria-label="Keyboard shortcuts">?</button>
     </div>
   </div>
+  <button class="fsbtn" id="fsOpen" aria-label="Full screen instrument">⛶ Full page</button>
+  <div id="fsBar" role="toolbar" aria-label="Full page controls"><select class="fsi" id="fsInst" aria-label="Instrument"></select><select class="fsk" id="fsKey" aria-label="Key"></select><select class="fsm" id="fsMode" aria-label="Scale, chord or interval"><option value="scale">Scale</option><option value="chord">Chord</option><option value="interval">Interval</option></select><button class="nv" id="fsPrev" aria-label="Previous">‹</button><select class="fsv" id="fsItem" aria-label="Scale, chord or interval"></select><button class="nv" id="fsNext" aria-label="Next">›</button><button class="go" id="fsPlay">Play</button><button id="fsStop">Stop</button><button id="fsHide" aria-label="Hide or show controls">▴</button><button class="fsx" id="fsExit">Exit</button></div>
   <div class="legend" id="legend"></div>
   <div class="views" id="views"></div>
   <div class="hint" id="hint">Drag to orbit · right-drag to pan · scroll or pinch to zoom · click any note to hear it · Space plays</div>
@@ -2533,6 +2550,32 @@ function loop(){requestAnimationFrame(loop);const T=now(),dt=Math.min(.05,T-last
  updateTools(T);runFX(T);
  renderer.render(scene,cam)}
 resize();applyHand();rebuildAll(true);applyGfx();if(CFG.kind==='harmonica')curView='graze';view(curView,true);
+
+/* ---- Pane full page: only the 3D instrument, with a compact control bar ---- */
+{const stage=$('#stage'),bar=$('#fsBar');let open=false;
+ const isFs=()=>stage.classList.contains('fs');
+ function fsSync(){if(!isFs())return;
+  const I=$('#fsInst');if(!I.dataset.b){I.innerHTML=FAMILIES.map(F=>`<optgroup label="${F}">${INST.map((x,i)=>x.family===F?`<option value="${i}">${x.name}</option>`:'').join('')}</optgroup>`).join('');I.dataset.b=1}
+  I.value=st.inst;
+  $('#fsKey').innerHTML=ROOTS.map((r,i)=>`<option value="${i}">${i===st.rootPc?rootName():r[0]}</option>`).join('');$('#fsKey').value=st.rootPc;
+  const m=['scale','chord','interval'].includes(st.mode)?st.mode:'scale';$('#fsMode').value=m;
+  const src=$(m==='chord'?'#chord':m==='interval'?'#iv':'#scale'),it=$('#fsItem');it.innerHTML=src.innerHTML;it.value=src.value;
+  $('#fsPlay').textContent=playing?'Playing…':playLabel()}
+ function enter(){stage.classList.add('fs');bar.classList.remove('min');$('#fsHide').textContent='▴';try{stage.requestFullscreen&&stage.requestFullscreen().catch(()=>{})}catch(e){}fsSync();resize();setTimeout(resize,150)}
+ function exit(){stage.classList.remove('fs');try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}resize();setTimeout(resize,150)}
+ on('#fsOpen','click',enter);on('#fsExit','click',exit);
+ document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&isFs()&&!open)exit()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isFs()&&!document.fullscreenElement)exit()});
+ on('#fsHide','click',()=>{bar.classList.toggle('min');$('#fsHide').textContent=bar.classList.contains('min')?'▾':'▴'});
+ on('#fsInst','change',e=>{setInst(+e.target.value);fsSync()});
+ on('#fsKey','change',e=>{const i=+e.target.value;if(i!==st.rootPc){st.rootPc=i;st.rootAlt=0}st.voice=0;update('tones')});
+ on('#fsMode','change',e=>{st.mode=e.target.value;if(st.label==='fin'&&st.mode!=='chord')st.label='note';st.en=Array(12).fill(true);stopAll();update('tones')});
+ on('#fsItem','change',e=>{const v=e.target.value;st.mode==='chord'?setChord(v):st.mode==='interval'?setIv(v):setScale(v)});
+ const step=d=>{const k=st.mode==='chord'?'ch':st.mode==='interval'?'iv':'sc';$('#'+k+(d<0?'Prev':'Next')).click()};
+ on('#fsPrev','click',()=>step(-1));on('#fsNext','click',()=>step(1));
+ on('#fsPlay','click',playMain);on('#fsStop','click',stopAll);
+ const _r=renderUI;renderUI=function(){const r=_r.apply(this,arguments);fsSync();return r};
+}
 $('#load').remove();loop();
 document.fonts?.ready.then(()=>{labelCache=new Map();[...matCache.keys()].forEach(k=>{if(k[0]==='f')matCache.delete(k)});buildMarkers(false)});
 }
@@ -2548,7 +2591,7 @@ document.fonts?.ready.then(()=>{labelCache=new Map();[...matCache.keys()].forEac
  const all=()=>document.querySelectorAll('input[type=range]').forEach(fillR);
  document.addEventListener('input',e=>{if(e.target.type==='range')fillR(e.target)});addEventListener('load',all);setInterval(all,700)})();
 </script>
-<div id="lastUpdateStamp" style="position:fixed;right:6px;bottom:4px;font-size:8pt;line-height:1.2;color:#777;background:transparent;border-radius:0;z-index:2147483647;pointer-events:none;user-select:none;margin:0;padding:0">Last updated: 2026-12-05 16:41 EST</div>
+<div id="lastUpdateStamp" style="position:fixed;right:6px;bottom:4px;font-size:8pt;line-height:1.2;color:#777;background:transparent;border-radius:0;z-index:2147483647;pointer-events:none;user-select:none;margin:0;padding:0">Last updated: 2026-12-05 16:54 EST</div>
 <script id="mobileModeJs">
 (function(){
  var mq=window.matchMedia('(max-width:760px)'),st=document.getElementById('stage'),dock=document.getElementById('mobDock'),btn=document.getElementById('bMob');
