@@ -8936,7 +8936,7 @@ window.__mrgKit({id:'pg_home',key:'pghome',file:'home.html',ready:'main#home-con
 ['Open or close every group at once',()=>F.fold('main details.home-section')],
 ['The page inside the card says ManicRulesGuitar instead of the old name',()=>F.brand()],
 ['Page cards and menu links that have a card in this app now open that card; before, every one opened the website in a new browser tab',()=>F.cardLinks()],
-['The download arrow in the page header did nothing inside the card; it now opens the offline copy from the full site',()=>repeat.push(()=>{const d=fd();if(!d||d.__mrgDl)return;if(!d.querySelector('a.home-local-download'))return;d.__mrgDl=1;K.fw().addEventListener('click',ev=>{if(!(ev.target.closest&&ev.target.closest('a.home-local-download')))return;ev.preventDefault();ev.stopImmediatePropagation();window.open(site()+'original/local-version/offllinecodebbase.zip','_blank','noopener');say('The offline copy is downloading from the full site')},true)})],
+
 ['“Continue where I stopped” returns to the remembered scroll position',()=>F.resume()],
 ['A line says how far down the page you are and which group you are in',()=>F.where()],
 ['A “Groups” area',()=>F.pick('Groups',true,'Group',p=>pname(p)+' ('+pitems(p).length+')')],

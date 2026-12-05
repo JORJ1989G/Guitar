@@ -164,8 +164,6 @@
     "fretboard-standalone-new-ui-lab.js",
     "fretboard-standalone-new-ui-studio.js",
     "fretboard-standalone-new-ui-more.js",
-    "local-version/README.txt",
-    "local-version/offllinecodebbase.zip",
     "pattern-studio-standalone.html",
     "theory-decks/daw-standalone.html",
     "andalusian-standalone.html",

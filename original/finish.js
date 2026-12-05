@@ -721,12 +721,6 @@
             $$('.st-offline-dot').forEach(function (dot) { dot.setAttribute('role', 'img'); dot.setAttribute('aria-label', dot.title || (navigator.onLine ? 'Online' : 'Offline')); });
             $$('.course-toggle').forEach(function (b) { var more = b.closest('.course-item'); more = more && more.querySelector('.course-more'); if (more) b.setAttribute('aria-expanded', String(!more.hidden)); });
             $$('.home-link-arrow,.home-link-symbol,.hamburger-line').forEach(function (s) { s.setAttribute('aria-hidden', 'true'); });
-            // the offline copy used to save as "offllinecodebbase.zip"
-            $$('a[href*="offllinecodebbase.zip"]').forEach(function (z) {
-                z.setAttribute('download', 'ManicRulesGuitar-Original-offline-copy.zip');
-                z.title = 'Download a zip of the Original site (its 1.0.1 release) to keep and open from your own disk';
-                if (!z.getAttribute('aria-label') || /offline version/i.test(z.getAttribute('aria-label'))) z.setAttribute('aria-label', 'Download the Original site as a zip file');
-            });
         }
         pass(); watch(pass);
         on(d, 'click', function (e) { if (e.target.closest && e.target.closest('.course-toggle')) setTimeout(pass, 0); });
