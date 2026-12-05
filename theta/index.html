@@ -32,6 +32,29 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 @media(max-width:760px){.scanbar{order:-1}}
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+<style id="mobileMode">
+/* Mobile mode: overlays leave the 3D view and stack under it, so nothing overlaps */
+#mobDock{display:none}
+body.mob .app{display:flex;flex-direction:column;height:auto;min-height:100vh}
+body.mob .stage{order:-2;flex:none;height:46vh;min-height:280px;max-height:60vh}
+body.mob #mobDock{display:block;order:-2;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--panel)}
+body.mob .lightbar{order:-1}
+body.mob #mobDock .hud{position:static;display:block;pointer-events:auto}
+body.mob #mobDock .ttl{background:none;border:0;padding:0 0 6px;backdrop-filter:none}
+body.mob #mobDock .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;justify-content:stretch}
+body.mob #mobDock .acts .b{min-width:0;min-height:42px;background:var(--btn)}
+body.mob #mobDock .acts .b.play{background:var(--acc);border-color:var(--acc);color:#fff}
+body.mob #mobDock .views .b.on,body.mob #mobDock .views select.on{background:var(--sel);color:var(--selink);border-color:var(--sel)}
+body.mob #mobDock .legend{position:static;transform:none;max-width:none;justify-content:flex-start;margin:8px 0 0;pointer-events:auto}
+body.mob #mobDock .views{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:4px;margin:8px 0 0}
+body.mob #mobDock .views .b,body.mob #mobDock .views select{width:100%;max-width:none;min-height:42px;background:var(--btn)}
+body.mob #mobDock .views select{grid-column:1/-1}
+body.mob .hint{display:none}
+body.mob .scanbar{order:-1}
+#bMob{display:none}
+@media(min-width:761px){#bMob{display:inline-block}}
+body.mob #bMob{display:inline-block}
+</style>
 </head>
 <body>
 <style>
@@ -247,6 +270,7 @@ details.inst{margin-top:4px}details.inst>summary{min-height:50px}details.inst>su
       <button class="b" id="bTune">Hear tuning</button>
       <button class="b" id="bStop">Stop</button>
       <button class="b" id="bFull">Full screen</button>
+      <button class="b" id="bMob" aria-pressed="false">Mobile mode</button>
       <button class="b" id="bHelp" aria-label="Keyboard shortcuts">?</button>
     </div>
   </div>
@@ -257,6 +281,7 @@ details.inst{margin-top:4px}details.inst>summary{min-height:50px}details.inst>su
   <div class="quiz" id="quiz" hidden></div>
   <div class="help" id="help" hidden><div class="hc"><b>Keyboard shortcuts</b><table class="kv"><tr><td>Space</td><td>Play or stop (scale, strum or interval)</td></tr><tr><td>← →</td><td>Previous or next scale, voicing or interval</td></tr><tr><td>↑ ↓</td><td>Key up or down a half step</td></tr><tr><td>1–5</td><td>Camera views</td></tr><tr><td>M</td><td>Metronome on or off</td></tr><tr><td>D</td><td>Drone on or off</td></tr><tr><td>T</td><td>Hear the tuning</td></tr><tr><td>L</td><td>Left-handed on or off</td></tr><tr><td>S</td><td>Study mode on or off</td></tr><tr><td>F</td><td>Full screen</td></tr><tr><td>P</td><td>Pick-notes chord finder on or off</td></tr><tr><td>R</td><td>Riff recorder on or off</td></tr><tr><td>?</td><td>This panel</td></tr><tr><td>Esc</td><td>Close panels, end a quiz, stop sound</td></tr></table><button class="b" id="helpClose">Close</button><p class="small" style="margin:10px 0 0;text-align:center">Fretboard Explorer 3D · © 2026 Jack Orville Rose Jr.</p></div></div>
 </main>
+<div id="mobDock" aria-label="Controls"></div>
 <div class="lightbar" id="lightBar" role="group" aria-label="Lighting">
   <b class="lbt">Light</b>
   <div class="rng"><span>Angle</span><input type="range" id="lAng" min="-180" max="180" step="5" value="0" aria-label="Lighting angle around the instrument"><b id="lAngV">0°</b></div>
@@ -2524,5 +2549,32 @@ document.fonts?.ready.then(()=>{labelCache=new Map();[...matCache.keys()].forEac
  document.addEventListener('input',e=>{if(e.target.type==='range')fillR(e.target)});addEventListener('load',all);setInterval(all,700)})();
 </script>
 <div id="lastUpdateStamp" style="position:fixed;right:6px;bottom:4px;font-size:8pt;line-height:1.2;color:#777;background:transparent;border-radius:0;z-index:2147483647;pointer-events:none;user-select:none;margin:0;padding:0">Last updated: 2026-12-04 20:38 EST</div>
+<script id="mobileModeJs">
+(function(){
+ var mq=window.matchMedia('(max-width:760px)'),st=document.getElementById('stage'),dock=document.getElementById('mobDock'),btn=document.getElementById('bMob');
+ if(!st||!dock)return;
+ var ids=['hud','legend','views'],orig={};
+ function pref(){try{return localStorage.getItem('theta-mobile')}catch(e){return null}}
+ function setPref(v){try{localStorage.setItem('theta-mobile',v)}catch(e){}}
+ function on(){
+  if(document.body.classList.contains('mob'))return;
+  var hud=st.querySelector('.hud'),lg=document.getElementById('legend'),vw=document.getElementById('views');
+  [hud,lg,vw].forEach(function(n){if(n){orig[n.id||'hud']=n.nextElementSibling;dock.appendChild(n)}});
+  document.body.classList.add('mob');btn&&btn.setAttribute('aria-pressed','true');if(btn)btn.textContent='Desktop mode';
+  window.dispatchEvent(new Event('resize'));
+ }
+ function off(){
+  if(!document.body.classList.contains('mob'))return;
+  var hud=dock.querySelector('.hud'),lg=document.getElementById('legend'),vw=document.getElementById('views'),hint=document.getElementById('hint');
+  [hud,lg,vw].forEach(function(n){if(n)st.insertBefore(n,hint)});
+  document.body.classList.remove('mob');btn&&btn.setAttribute('aria-pressed','false');if(btn)btn.textContent='Mobile mode';
+  window.dispatchEvent(new Event('resize'));
+ }
+ function auto(){var p=pref();(p==='1'||(p!=='0'&&mq.matches))?on():off()}
+ if(btn)btn.addEventListener('click',function(){var m=document.body.classList.contains('mob');setPref(m?'0':'1');m?off():on()});
+ (mq.addEventListener?mq.addEventListener('change',auto):mq.addListener(auto));
+ auto();
+})();
+</script>
 </body>
 </html>
