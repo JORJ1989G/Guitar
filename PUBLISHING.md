@@ -17,7 +17,7 @@ Upload the same files. HTTPS is required for offline install and the service wor
 ## Updating
 Increase the version in `sw.js` (the build does this) and upload all files. Open copies show "ManicRulesGuitar was updated – reload" once the new version has installed.
 
-## Publishing version 2.42 on GitHub Pages
+## Publishing version 1.0 on GitHub Pages
 1. Make a backup copy of your current repository (or a branch).
 2. Upload the contents of this folder (not the folder itself) to the repository root, replacing existing files. Keep `.nojekyll`.
 3. Settings → Pages → Deploy from branch → `main` / root.

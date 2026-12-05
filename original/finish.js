@@ -9,7 +9,7 @@
     window.__mrgFinish = 1;
 
     var d = document, w = window, me = d.currentScript;
-    var VERSION = '2.42', BUILD_DATE = '3 December 2026', BRAND = 'ManicRulesGuitar';
+    var VERSION = '1.0', BUILD_DATE = '4 December 2026', BRAND = 'ManicRulesGuitar';
     var NEWS_FOR = '2.39';   // the release the “What’s new” list describes; the list is shown once per NEWS_FOR, not once per version
     var ROOT = new URL('./', (me && me.src) || location.href);          // …/original/
     var SITE = new URL('../', ROOT);                                    // the app folder

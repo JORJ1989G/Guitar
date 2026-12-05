@@ -6998,10 +6998,12 @@ This card shows the Original-site page **Release Notes** inside the Beta (it wor
 
 *Card id `pg_home`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Scales Thesaurus** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Home** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Home lists every page of the Original site in groups. This strip filters the cards, opens a page as a card in this app when it has one, and keeps track of what you have visited and pinned. Pages without a card here open on the web in a new tab. Pins, visited marks and looks are saved on this device.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 71 controls in this section</summary>
 
 
 **Main controls**
@@ -7009,7 +7011,94 @@ This card shows the Original-site page **Scales Thesaurus** inside the Beta (it 
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Filter the pages** *(search box)*
+- **Clear filters** *(button)*
+- **Only pages with a card here** *(button)*
+- **Jump to a part of the page** *(list)*
+- **◀ Previous part** *(button)*
+- **Next part ▶** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+- **Open every folded part** *(button)*
+- **Close every folded part** *(button)*
+- **Continue where I stopped** *(button)*
+
+**Groups**
+
+- **Group** *(list)*
+- **Show me** *(button)*
+- **Only this group** *(button)*
+- **Copy this group** *(button)*
+- **☆ Star** *(button)*
+- **Clear stars** *(button)*
+- **Only my starred** *(button)*
+
+**Pages**
+
+- **Page** *(list)*
+- **Open** *(button)*
+- **Open on the web** *(button)*
+- **Copy the web address** *(button)*
+- **Show it on the page** *(button)*
+- **Mark as visited** *(button)*
+- **Next page I have not visited** *(button)*
+- **Forget visited marks** *(button)*
+- **☆ Pin** *(button)*
+- **Clear pins** *(button)*
+- **🎲 Surprise me** *(button)*
+
+**Copy and save**
+
+- **Copy every group** *(button)*
+- **Copy shown groups** *(button)*
+- **Copy starred groups** *(button)*
+- **Copy pinned pages** *(button)*
+- **Save as text** *(button)*
+- **Save as Markdown** *(button)*
+- **Save the page list as CSV** *(button)*
+
+> Text and Markdown keep one line per page under its group. The CSV adds each page’s web address and whether it has a card in this app.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Compact cards** *(button)*
+- **Hide the card numbers** *(button)*
+- **One card per row** *(button)*
+- **Hide the page’s search box** *(button)*
+- **Hide the header** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7019,10 +7108,12 @@ This card shows the Original-site page **Scales Thesaurus** inside the Beta (it 
 
 *Card id `pg_admin`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Admin** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Admin** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Admin lists every page and every file of the Original site. Custom setup lets you hide pages from the Original site’s menus; nothing is deleted. This strip filters the catalog by kind and state, opens a page as a card in this app, and shows or hides a page in the menus without scrolling to it.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 80 controls in this section</summary>
 
 
 **Main controls**
@@ -7030,7 +7121,106 @@ This card shows the Original-site page **Admin** inside the Beta (it works exact
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Filter pages and files** *(search box)*
+- **Clear filters** *(button)*
+- **Everything** *(button, in the “Kind” group)*
+- **Pages** *(button, same group)*
+- **Files** *(button, same group)*
+- **Any state** *(button, in the “State” group)*
+- **Shown in menus** *(button, same group)*
+- **Hidden from menus** *(button, same group)*
+- **Always available** *(button, same group)*
+- **Jump to a part of the page** *(list)*
+- **◀ Previous part** *(button)*
+- **Next part ▶** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+- **Open every folded part** *(button)*
+- **Close every folded part** *(button)*
+- **Open every capability list** *(button)*
+- **Close every capability list** *(button)*
+- **Default view** *(button)*
+- **Custom setup** *(button)*
+- **Continue where I stopped** *(button)*
+
+**Groups**
+
+- **Group** *(list)*
+- **Show me** *(button)*
+- **Only this group** *(button)*
+- **Copy this group** *(button)*
+- **☆ Star** *(button)*
+- **Clear stars** *(button)*
+- **Only my starred** *(button)*
+
+**Pages**
+
+- **Page** *(list)*
+- **Open in the app** *(button)*
+- **Open on the web** *(button)*
+- **Copy the web address** *(button)*
+- **Show it on the page** *(button)*
+- **Copy the capabilities** *(button)*
+- **Always available** *(button)*
+- **Next hidden page** *(button)*
+- **Copy the hidden pages** *(button)*
+- **Show every hidden page again** *(button)*
+- **🎲 A random page** *(button)*
+
+**Files**
+
+- **Copy the file list** *(button)*
+- **Save the file list as CSV** *(button)*
+
+**Copy and save**
+
+- **Copy every group** *(button)*
+- **Copy shown groups** *(button)*
+- **Copy starred groups** *(button)*
+- **Save as text** *(button)*
+- **Save as Markdown** *(button)*
+- **Save the page list as CSV** *(button)*
+
+> Text and Markdown keep one line per record under its group. The page CSV adds each page’s state in the menus and its capabilities.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Hide the files** *(button)*
+- **Hide file descriptions** *(button)*
+- **Tighter records** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7040,10 +7230,12 @@ This card shows the Original-site page **Admin** inside the Beta (it works exact
 
 *Card id `pg_tdrel`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Release Notes** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Release Notes** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> These notes describe the Theory Decks final release in 17 sections. Each section is folded until you open it; the filter and the topic buttons open the ones that match. Mark sections as read to keep your place; the card heading shows how many are done.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 84 controls in this section</summary>
 
 
 **Main controls**
@@ -7051,7 +7243,110 @@ This card shows the Original-site page **Release Notes** inside the Beta (it wor
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Filter the notes** *(search box)*
+- **Clear filters** *(button)*
+- **Everything** *(button, in the “Topic” group)*
+- **Capabilities** *(button, same group)*
+- **Design** *(button, same group)*
+- **How to** *(button, same group)*
+- **Application** *(button, same group)*
+- **FAQ** *(button, same group)*
+- **Troubleshooting** *(button, same group)*
+- **Cheat sheet** *(button, same group)*
+- **Jump to a part of the page** *(list)*
+- **◀ Previous part** *(button)*
+- **Next part ▶** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+- **Open every folded part** *(button)*
+- **Close every folded part** *(button)*
+- **Continue where I stopped** *(button)*
+
+**Read a section**
+
+- **Section** *(list)*
+- **Show me** *(button)*
+- **Only this section** *(button)*
+- **Copy this section** *(button)*
+- **Mark as read** *(button)*
+- **Next unread section** *(button)*
+- **Forget read marks** *(button)*
+- **☆ Star** *(button)*
+- **Clear stars** *(button)*
+- **Only my starred** *(button)*
+- **🎲 A random point** *(button)*
+- **🔊 Read this part aloud** *(button)*
+- **■ Stop reading** *(button)*
+
+**Questions and fixes**
+
+- **Question** *(list)*
+- **Show the answer** *(button)*
+- **Copy question and answer** *(button)*
+- **Copy every question and answer** *(button)*
+- **🎲 A random question** *(button)*
+- **Copy every troubleshooting tip** *(button)*
+
+**Progression game decks**
+
+- **Progression family** *(list)*
+- **Show it** *(button)*
+- **Copy this family** *(button)*
+- **Copy all 50 families** *(button)*
+- **🎲 A random family** *(button)*
+- **Open Practice Decks** *(button)*
+
+**Copy and save**
+
+- **Copy all the notes** *(button)*
+- **Copy shown sections** *(button)*
+- **Copy starred sections** *(button)*
+- **Save as text** *(button)*
+- **Save as Markdown** *(button)*
+- **Save as a web page** *(button)*
+- **Save the section list as CSV** *(button)*
+
+> Text and Markdown keep the section headings and one line per point. The web page opens in any browser without the app.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Narrow reading column** *(button)*
+- **More space between lines** *(button)*
+- **Number the sections** *(button)*
+- **Hide the headers** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7061,10 +7356,12 @@ This card shows the Original-site page **Release Notes** inside the Beta (it wor
 
 *Card id `pg_tdset`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Settings** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Settings** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Theory Decks Settings holds the look and sound of the card games, which cards the games may deal, the saved DAW song, offline use and backups. Everything is saved on this device. This strip changes the theme and card style without scrolling, finds decks that have cards switched off, and repeats the page’s backup buttons.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 81 controls in this section</summary>
 
 
 **Main controls**
@@ -7072,7 +7369,107 @@ This card shows the Original-site page **Settings** inside the Beta (it works ex
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Filter sections and decks** *(search box)*
+- **Clear filters** *(button)*
+- **Jump to a part of the page** *(list)*
+- **◀ Previous part** *(button)*
+- **Next part ▶** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+- **Open every folded part** *(button)*
+- **Close every folded part** *(button)*
+- **Continue where I stopped** *(button)*
+
+**Look and sound**
+
+- **Colour theme** *(list)*
+- **◀ Theme** *(button)*
+- **Theme ▶** *(button)*
+- **🎲 A random theme** *(button)*
+- **Card style** *(list)*
+- **◀ Card style** *(button)*
+- **Card style ▶** *(button)*
+- **🎲 A random card style** *(button)*
+- **Strings** *(list)*
+- **+ Octave** *(button)*
+- **▶ Test sound** *(button)*
+- **Name for this combination** *(text box)*
+- **Save combination** *(button)*
+- **Saved combinations** *(list)*
+- **Apply combination** *(button)*
+- **Delete combination** *(button)*
+
+**Sections and decks**
+
+- **Section or deck** *(list)*
+- **Show me** *(button)*
+- **Only this part** *(button)*
+- **Open this deck** *(button)*
+- **All cards on** *(button)*
+- **All cards off** *(button)*
+- **Next deck with cards switched off** *(button)*
+- **Turn every card back on** *(button)*
+- **☆ Star** *(button)*
+- **Clear stars** *(button)*
+- **Only my starred** *(button)*
+
+**Song, offline and backup**
+
+- **Open the DAW** *(button)*
+- **Download song (JSON)** *(button)*
+- **Clear the saved song** *(button)*
+- **Protect my data** *(button)*
+- **Export all settings** *(button)*
+- **Import settings…** *(button)*
+- **Reset everything** *(button)*
+
+**Copy and save**
+
+- **Copy a summary of my settings** *(button)*
+- **Save the summary as text** *(button)*
+- **Copy the deck list** *(button)*
+- **Save the deck list as CSV** *(button)*
+
+> The summary is for reading or sharing. To move your settings to another device use “Export all settings” – that file can be imported again.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Narrow column** *(button)*
+- **Hide the notes** *(button)*
+- **Hide the header** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7082,10 +7479,12 @@ This card shows the Original-site page **Settings** inside the Beta (it works ex
 
 *Card id `pg_tdauth`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **From the Author** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **From the Author** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> The Author page used to say only “UPDATE LATER”. It now shows the credit, and you can write your own note here: it appears on the page as you type and is saved on this device. Drafts keep earlier versions. Save a backup before clearing the browser’s data.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 95 controls in this section</summary>
 
 
 **Main controls**
@@ -7093,7 +7492,124 @@ This card shows the Original-site page **From the Author** inside the Beta (it w
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+
+**Author note**
+
+- **Author note** *(text area)*
+- **Start from the credit** *(button)*
+- **Outline: Welcome** *(button)*
+- **Outline: How it came about** *(button)*
+- **Outline: Thanks** *(button)*
+- **Insert today’s date** *(button)*
+- **Insert the app version** *(button)*
+- **↶ Undo** *(button)*
+- **Clear the note** *(button)*
+- **Tidy spacing** *(button)*
+- **Find in the note** *(text box)*
+- **Replace with** *(text box)*
+- **Replace all** *(button)*
+- **Show the note on the page** *(button)*
+- **🔊 Read the note aloud** *(button)*
+- **■ Stop reading** *(button)*
+
+**Signature and layout**
+
+- **Sign with “— Jack Orville Rose Jr.”** *(button)*
+- **Page heading (empty = From the author.)** *(text box)*
+- **Show a date** *(button)*
+- **Date to show (empty = today)** *(text box)*
+- **Left** *(button, in the “Alignment” group)*
+- **Centred** *(button, same group)*
+- **Right** *(button, same group)*
+- **Small** *(button, in the “Note text size” group)*
+- **Medium** *(button, same group)*
+- **Large** *(button, same group)*
+
+**Drafts**
+
+- **Name for this draft** *(text box)*
+- **Keep as draft** *(button)*
+- **Drafts** *(list)*
+- **Load draft** *(button)*
+- **Delete draft** *(button)*
+
+**Theory Decks pages**
+
+- **Page** *(list)*
+- **Open in the app** *(button)*
+- **Open on the web** *(button)*
+- **Copy the web address** *(button)*
+- **Theory Decks** *(button, in the “Theory Decks pages” group)*
+- **Home** *(button, same group)*
+- **Play** *(button, same group)*
+- **DAW** *(button, same group)*
+- **Reference** *(button, same group)*
+- **About** *(button, same group)*
+- **Release Notes** *(button, same group)*
+- **Settings** *(button, same group)*
+- **Fretboard** *(button, same group)*
+- **Scales Fretboard** *(button, same group)*
+- **From the Author** *(button, same group)*
+- **Open Theory Decks About** *(button)*
+- **Open the release notes** *(button)*
+
+**Copy and save**
+
+- **Copy the note** *(button)*
+- **Copy the credit** *(button)*
+- **Copy as HTML** *(button)*
+- **Save as text** *(button)*
+- **Save as Markdown** *(button)*
+- **Save as a web page** *(button)*
+- **Save a backup of note and drafts** *(button)*
+- **Backup file** *(file chooser)*
+- **Restore from a backup…** *(button)*
+
+> The note is saved in this browser only, so other visitors still see the credit. To publish it for everyone, save it as text and put the words into original/theory-decks/author.html in the repository.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Narrow reading column** *(button)*
+- **Serif note** *(button)*
+- **Larger first paragraph** *(button)*
+- **Frame the note** *(button)*
+- **Italic note** *(button)*
+- **Hide the header** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7103,10 +7619,12 @@ This card shows the Original-site page **From the Author** inside the Beta (it w
 
 *Card id `pg_tdabout`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **About** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **About** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Theory Decks About describes the whole card app in 14 sections, with five tables of figures that the page works out from the app’s own data. Use “Tables and figures” to pick a table and a row, copy it or save it as CSV. Mark sections as read to keep your place.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 77 controls in this section</summary>
 
 
 **Main controls**
@@ -7114,7 +7632,100 @@ This card shows the Original-site page **About** inside the Beta (it works exact
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **Filter the page** *(search box)*
+- **Clear filters** *(button)*
+- **Jump to a part of the page** *(list)*
+- **◀ Previous part** *(button)*
+- **Next part ▶** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+- **Open every folded part** *(button)*
+- **Close every folded part** *(button)*
+- **Copy the key figures** *(button)*
+- **Continue where I stopped** *(button)*
+
+**Read a section**
+
+- **Section** *(list)*
+- **Show me** *(button)*
+- **Only this section** *(button)*
+- **Copy this section** *(button)*
+- **Mark as read** *(button)*
+- **Next unread section** *(button)*
+- **Forget read marks** *(button)*
+- **☆ Star** *(button)*
+- **Clear stars** *(button)*
+- **Only my starred** *(button)*
+- **🎲 A random point** *(button)*
+- **🔊 Read this part aloud** *(button)*
+- **■ Stop reading** *(button)*
+
+**Tables and figures**
+
+- **Table** *(list)*
+- **Show the table** *(button)*
+- **Row** *(list)*
+- **◀ Row** *(button)*
+- **Row ▶** *(button)*
+- **Show the row** *(button)*
+- **Copy the row** *(button)*
+- **Copy the table** *(button)*
+- **Save the table as CSV** *(button)*
+- **Save every table as CSV** *(button)*
+- **🎲 A random fact** *(button)*
+
+**Copy and save**
+
+- **Copy the whole page** *(button)*
+- **Copy shown sections** *(button)*
+- **Copy starred sections** *(button)*
+- **Save as text** *(button)*
+- **Save as Markdown** *(button)*
+- **Save as a web page** *(button)*
+- **Save the section list as CSV** *(button)*
+
+> Text and Markdown keep the section headings with one line per point or table row. Tables saved as CSV open in any spreadsheet. Every figure is calculated by the page from the app’s own data.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Narrow reading column** *(button)*
+- **More space between lines** *(button)*
+- **Number the sections** *(button)*
+- **Striped table rows** *(button)*
+- **Hide headers and footer** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7124,10 +7735,12 @@ This card shows the Original-site page **About** inside the Beta (it works exact
 
 *Card id `pg_fretboard`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Fretboard** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Fretboard** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> The original Neck Diagram Explorer draws any scale, chord or interval on the neck, with 24 groups of settings behind its Controls button. This strip puts key, type, selection and playback above the page, bookmarks what you look at, walks through keys for practice, saves the diagram as a picture and takes you straight to any settings group.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 94 controls in this section</summary>
 
 
 **Main controls**
@@ -7135,7 +7748,129 @@ This card shows the Original-site page **Fretboard** inside the Beta (it works e
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **▶ Play** *(button)*
+- **■ Stop** *(button)*
+- **Key** *(list)*
+- **◀ Key** *(button)*
+- **Key ▶** *(button)*
+- **🎲 A random key** *(button)*
+- **Type** *(list)*
+- **Scale** *(button)*
+- **Chord** *(button)*
+- **Interval** *(button)*
+- **Selection** *(list)*
+- **◀ Selection** *(button)*
+- **Selection ▶** *(button)*
+- **🎲 A random selection** *(button)*
+- **🎲 Random key and selection** *(button)*
+- **☆ Favourite this diagram** *(button)*
+- **Sidebar** *(button)*
+- **Controls** *(button)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+
+**Theory**
+
+- **Copy the theory** *(button)*
+- **🔊 Read the description aloud** *(button)*
+- **■ Stop reading** *(button)*
+
+**Bookmarks**
+
+- **☆ Bookmark** *(button)*
+- **Clear bookmarks** *(button)*
+- **Back to the one before** *(button)*
+- **Copy the bookmarks** *(button)*
+- **Save the bookmarks as text** *(button)*
+
+**Practice walk**
+
+- **Off** *(button, in the “Walk” group)*
+- **Walk the keys** *(button, same group)*
+- **Walk in fifths** *(button, same group)*
+- **Walk the selections** *(button, same group)*
+- **4 s** *(button, in the “Seconds on each” group)*
+- **8 s** *(button, same group)*
+- **15 s** *(button, same group)*
+- **30 s** *(button, same group)*
+
+**Diagram**
+
+- **Save the diagram as SVG** *(button)*
+- **Save the diagram as PNG** *(button)*
+- **Copy the SVG code** *(button)*
+- **Show the diagram** *(button)*
+
+**Settings groups**
+
+- **Board & Playback** *(button, in the “Control tabs” group)*
+- **Instrument** *(button, same group)*
+- **Appearance** *(button, same group)*
+- **Export** *(button, same group)*
+- **New UI** *(button, same group)*
+- **Settings group** *(list)*
+- **Go to the group** *(button)*
+- **◀ Group** *(button)*
+- **Group ▶** *(button)*
+- **Hide the controls** *(button)*
+- **Reset the page’s settings…** *(button)*
+
+**Sidebar**
+
+- **Sidebar section** *(list)*
+- **Go to the section** *(button)*
+- **Melodic pattern (degrees)** *(search box)*
+- **🎲 Random melodic pattern** *(button)*
+- **+ Slideshow** *(button)*
+- **Run app checks** *(button)*
+
+**Copy and save**
+
+- **Copy the study note** *(button)*
+- **Save the study note as text** *(button)*
+- **Save the selection list as CSV** *(button)*
+
+> For images of many diagrams, MIDI and packages use the page’s own Export tab: open “Settings groups” and tap Export.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Hide the header** *(button)*
+- **Hide the sidebar** *(button)*
+- **Hide the selector row** *(button)*
+- **Taller neck** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7145,10 +7880,12 @@ This card shows the Original-site page **Fretboard** inside the Beta (it works e
 
 *Card id `pg_daw`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Pattern Studio** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Pattern Studio** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Pattern Studio builds a chord, scale and interval progression from 500 ready patterns or your own blocks, plays it and exports MIDI. This strip puts playback, tempo, key and the pattern library above the page, bookmarks patterns, and copies the arrangement as text.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 95 controls in this section</summary>
 
 
 **Main controls**
@@ -7156,7 +7893,119 @@ This card shows the Original-site page **Pattern Studio** inside the Beta (it wo
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **▶ Play** *(button)*
+- **■ Stop** *(button)*
+- **Loop** *(button)*
+- **Tempo (BPM)** *(number box)*
+- **− 5 BPM** *(button)*
+- **+ 5 BPM** *(button)*
+- **60 BPM** *(button)*
+- **80 BPM** *(button)*
+- **100 BPM** *(button)*
+- **120 BPM** *(button)*
+- **140 BPM** *(button)*
+- **👆 Tap tempo** *(button)*
+- **½ tempo** *(button)*
+- **2× tempo** *(button)*
+- **Key** *(list)*
+- **♭ Down a semitone** *(button)*
+- **♯ Up a semitone** *(button)*
+- **Up a fourth** *(button)*
+- **Up a fifth** *(button)*
+- **Jump to a part of the page** *(list)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+
+**Pattern library**
+
+- **Find a progression** *(search box)*
+- **Pattern** *(list)*
+- **Load** *(button)*
+- **◀ Previous pattern** *(button)*
+- **Next pattern ▶** *(button)*
+- **🎲 A random pattern** *(button)*
+- **☆ Bookmark** *(button)*
+- **Clear bookmarks** *(button)*
+- **Back to the pattern before** *(button)*
+
+**Arrangement**
+
+- **Diagram block** *(list)*
+- **◀ Block** *(button)*
+- **Block ▶** *(button)*
+- **▶ Hear the block** *(button)*
+- **Open the block in Fretboard** *(button)*
+- **Diagram instrument** *(list)*
+- **Diagram labels** *(list)*
+- **Move block earlier** *(button)*
+- **Move block later** *(button)*
+- **Copy the arrangement** *(button)*
+- **Save the arrangement as text** *(button)*
+- **Remove the last block** *(button)*
+
+**Add a block**
+
+- **Source** *(list)*
+- **Reference** *(list)*
+- **Root in key** *(list)*
+- **Length** *(list)*
+- **Add to arrangement** *(button)*
+- **🎲 Add a random block** *(button)*
+
+**Save and export**
+
+- **Pattern name** *(search box)*
+- **Save pattern** *(button)*
+- **☆ Favorite current** *(button)*
+- **Saved patterns** *(list)*
+- **Open saved** *(button)*
+- **Delete saved** *(button)*
+- **Export MIDI** *(button)*
+- **Export All MIDI (ZIP)** *(button)*
+- **Export status** *(button)*
+- **Import status…** *(button)*
+- **Save my bookmarks as text** *(button)*
+- **Save the pattern list as CSV** *(button)*
+
+**Look**
+
+- **Larger text** *(button)*
+- **Hide the library** *(button)*
+- **Hide the diagram** *(button)*
+- **Hide the side panels** *(button)*
+- **Hide the header** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7166,10 +8015,12 @@ This card shows the Original-site page **Pattern Studio** inside the Beta (it wo
 
 *Card id `pg_tdhome`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Theory Decks** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Theory Decks** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> Theory Decks Home is the landing page of the card app. This strip opens any Theory Decks page as a card in this app, remembers what you visited and pinned, and names the cards that are open. “Card of the moment” deals a random interval, key and triad onto the page’s three art cards – something to play right away.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 85 controls in this section</summary>
 
 
 **Main controls**
@@ -7177,7 +8028,111 @@ This card shows the Original-site page **Theory Decks** inside the Beta (it work
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **▶ Start practising** *(button)*
+- **🎛 DAW** *(button)*
+- **📖 Reference** *(button)*
+- **🎸 Fretboard** *(button)*
+- **Jump to a part of the page** *(list)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+
+**Theory Decks pages**
+
+- **Page** *(list)*
+- **Open** *(button)*
+- **Open on the web** *(button)*
+- **Copy the web address** *(button)*
+- **Show it on the page** *(button)*
+- **Release Notes** *(button, in the “Theory Decks pages” group)*
+- **Settings** *(button, same group)*
+- **Author** *(button, same group)*
+- **About** *(button, same group)*
+- **Home** *(button, same group)*
+- **Practice Decks** *(button, same group)*
+- **DAW** *(button, same group)*
+- **Theory Reference** *(button, same group)*
+- **Fretboard** *(button, same group)*
+- **Mark as visited** *(button)*
+- **Next page I have not visited** *(button)*
+- **Forget visited marks** *(button)*
+- **☆ Pin** *(button)*
+- **Clear pins** *(button)*
+- **Open the last page again** *(button)*
+- **Copy every link** *(button)*
+- **Save the links as CSV** *(button)*
+
+**Open cards**
+
+- **Close the other Theory Decks cards** *(button)*
+- **Start page** *(list)*
+- **Open my start page** *(button)*
+- **Open Play, DAW and Fretboard together** *(button)*
+- **Start the tour** *(button)*
+- **Next stop ▶** *(button)*
+- **End the tour** *(button)*
+- **⏱ Start the practice clock** *(button)*
+- **Clock to zero** *(button)*
+
+**Card of the moment**
+
+- **🎲 Deal three cards** *(button)*
+- **New interval** *(button)*
+- **New key** *(button)*
+- **New triad** *(button)*
+- **Deal when the card opens** *(button)*
+- **Copy the dealt cards** *(button)*
+- **Put the original art back** *(button)*
+- **Show the cards on the page** *(button)*
+
+**Copy and save**
+
+- **Copy the page text** *(button)*
+- **Copy pinned pages** *(button)*
+- **Save the page list as text** *(button)*
+- **Copy a practice summary** *(button)*
+
+> A page with a card opens inside this app and works offline. A page without one opens on the website in a new tab.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Hide the card art** *(button)*
+- **Larger art cards** *(button)*
+- **One path per row** *(button)*
+- **Hide the headers** *(button)*
+- **Hide the footer** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 
@@ -7187,10 +8142,12 @@ This card shows the Original-site page **Theory Decks** inside the Beta (it work
 
 *Card id `pg_andalusian`. Open it from the ☰ Menu › Sections, the ☰ Navigate list, the tools panel, or by searching.*
 
-This card shows the Original-site page **Andalusian Cadence** inside the Beta (it works exactly like the page described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)).
+This card shows the Original-site page **Andalusian Cadence** inside the Beta (the page itself is described in [ORIGINAL-SITE.md](ORIGINAL-SITE.md)), with a quick-controls strip above it.
+
+> The Andalusian cadence is the falling minor-key progression heard in flamenco (in A minor: Am – G – F – E). This page has 288 variations in 12 minor keys, with fretboard views and the scales that fit. This strip puts play, tempo, key and progression above the page, steps through the chords, bookmarks a key and progression, and copies a study sheet.
 
 <details>
-<summary>All 4 controls in this section</summary>
+<summary>All 84 controls in this section</summary>
 
 
 **Main controls**
@@ -7198,7 +8155,113 @@ This card shows the Original-site page **Andalusian Cadence** inside the Beta (i
 - **↻ Reload** *(button)*
 - **⛶ Full screen** *(button)*
 - **🧭 Library** *(button)*
-- **⚙ Page lab 2** *(button)* – Look, colours, reading aids, find, frame, bookmarks and tools for this page
+- **⚙ Page lab 2** *(button)*
+- **↻ Reload (repeated in the strip)** *(button)*
+- **⛶ Full screen (repeated in the strip)** *(button)*
+- **⚙ Page lab 2 (repeated in the strip)** *(button)*
+- **▶ Play progression** *(button)*
+- **Loop** *(button)*
+- **Tempo (BPM)** *(number box)*
+- **− 5 BPM** *(button)*
+- **+ 5 BPM** *(button)*
+- **60 BPM** *(button)*
+- **80 BPM** *(button)*
+- **100 BPM** *(button)*
+- **120 BPM** *(button)*
+- **140 BPM** *(button)*
+- **👆 Tap tempo** *(button)*
+- **Minor key** *(list)*
+- **♭ Key down** *(button)*
+- **♯ Key up** *(button)*
+- **Up a fourth** *(button)*
+- **Up a fifth** *(button)*
+- **🎲 A random key** *(button)*
+- **Jump to a part of the page** *(list)*
+- **Find in the page** *(search box)*
+- **Find next** *(button)*
+- **Find previous** *(button)*
+- **A−** *(button)*
+- **A+** *(button)*
+- **Zoom 100%** *(button)*
+- **Height: Short** *(button)*
+- **Height: Medium** *(button)*
+- **Height: Tall** *(button)*
+- **Height: Fit window** *(button)*
+- **⇈ Page top** *(button)*
+- **⇊ Page bottom** *(button)*
+- **🖨 Print the page** *(button)*
+
+**Progression**
+
+- **Progression** *(list)*
+- **◀ Previous progression** *(button)*
+- **Next progression ▶** *(button)*
+- **🎲 A random progression** *(button)*
+- **🎲 Random key and progression** *(button)*
+- **☆ Bookmark** *(button)*
+- **Clear bookmarks** *(button)*
+
+**Chords**
+
+- **Am (i)** *(button, in the “Chords of the progression” group)*
+- **C (♭III)** *(button, same group)*
+- **Dm (iv)** *(button, same group)*
+- **E (V)** *(button, same group)*
+- **F (♭VI)** *(button, same group)*
+- **◀ Chord** *(button)*
+- **Chord ▶** *(button)*
+- **Copy the chords** *(button)*
+- **Auto-step through the chords** *(button)*
+
+**Scale colours**
+
+- **A Natural minor** *(button, in the “Scales” group)*
+- **A Harmonic minor** *(button, same group)*
+- **E Phrygian dominant** *(button, same group)*
+- **Map the scale on the fretboard** *(button)*
+- **Copy the scale** *(button)*
+
+**Fretboard views**
+
+- **Diagram** *(list)*
+- **Show the diagram** *(button)*
+- **Save the diagram as SVG** *(button)*
+- **Save every diagram as SVG** *(button)*
+
+**Copy and save**
+
+- **Copy the study sheet** *(button)*
+- **Save the study sheet as text** *(button)*
+- **Save the progression list as CSV** *(button)*
+- **Save my bookmarks as text** *(button)*
+
+> The study sheet is plain text for a notebook or a message: the key, the progression, each chord with its notes, and the scale that is chosen.
+
+**Look**
+
+- **Larger text** *(button)*
+- **Hide the introduction** *(button)*
+- **Hide the fretboard views** *(button)*
+- **One diagram per row** *(button)*
+- **Hide the scales** *(button)*
+- **Hide the header** *(button)*
+- **High contrast page** *(button)*
+- **Large buttons** *(button)*
+- **Compact** *(button)*
+- **High contrast strip** *(button)*
+- **Reset the look** *(button)*
+
+**Saved views**
+
+- **Saved views** *(list)*
+- **Name for this view** *(text box)*
+- **Save view** *(button)*
+- **Apply view** *(button)*
+- **Delete view** *(button)*
+
+**Help**
+
+- **Reset strip settings** *(button)*
 
 </details>
 

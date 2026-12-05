@@ -1,6 +1,6 @@
 # Section-by-section cleanup (ManicRulesGuitar)
 
-The app has 71 main sections plus 4 panels inside Fretboard. Done: 1 Fretboard, 2 Controls, 3 Neck Diagram Explorer, 4 Theory Decks, 5 Piano and staff view, 6 Neck Designer, 7 Melodic patterns, 8 Practice, 9 Information, 10 Chord voicings, 11 Circle of fifths, 12 Favourites, 13 Tuner, 14 Settings, 15 Guitar tab, 16 Share, export & backup, 17 Standard notation, 18 Theory toolkit, 19 Sound engines, 20 Drills & flashcards, 21 Practice tools, 22 Jam Band, 23 Song player, 24 Jam Strip, 25 Progression library, 26 Tab export, 27 Song Strip, 28 Study packages, 29 Jam DAW, 30 Jam Band 5, 31 Export Hub, 32 Library, 33 Neck Diagram Explorer – Export Studio, 34 Site Map, 35 In-depth Testing. Next: 36 About.
+The app has 71 main sections plus 4 panels inside Fretboard. Done: 1 Fretboard, 2 Controls, 3 Neck Diagram Explorer, 4 Theory Decks, 5 Piano and staff view, 6 Neck Designer, 7 Melodic patterns, 8 Practice, 9 Information, 10 Chord voicings, 11 Circle of fifths, 12 Favourites, 13 Tuner, 14 Settings, 15 Guitar tab, 16 Share, export & backup, 17 Standard notation, 18 Theory toolkit, 19 Sound engines, 20 Drills & flashcards, 21 Practice tools, 22 Jam Band, 23 Song player, 24 Jam Strip, 25 Progression library, 26 Tab export, 27 Song Strip, 28 Study packages, 29 Jam DAW, 30 Jam Band 5, 31 Export Hub, 32 Library, 33 Neck Diagram Explorer – Export Studio, 34 Site Map, 35 In-depth Testing, 36 About, 37 Release Notes, 38 Home, 39 Admin, 40 Theory Decks Release Notes, 41 Theory Decks Settings, 42 Theory Decks Author, 43 Theory Decks About, 44 Neck Diagram Explorer (original), 45 Pattern Studio, 46 Theory Decks Home, 47 Andalusian Cadence. Next: 48 Cadence Map.
 
 # Section 1 – Fretboard
 
@@ -3825,6 +3825,1036 @@ The section was an empty header; these build and polish a working panel.
 89. Keyboard focus is clear
 90. Disabled buttons look disabled
 91. The read-count badge is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 38 – Home
+
+1. A “Quick controls” strip sits above the Home page
+2. Reload, full screen and page lab buttons are repeated
+3. A line counts the pages, the groups, how many have a card in this app and how many are shown
+4. A filter box narrows the page cards by name or description
+5. A button clears the filter and every other narrowing
+6. “Only pages with a card here” hides the pages that open on the web
+7. A list jumps to any group
+8. Previous and next group buttons
+9. Find in the page, forwards and backwards
+10. Zoom the page out, in and back to 100%
+11. Frame height: short, medium, tall or fitted to the window, with the choice marked
+12. The frame keeps its height and zoom after a reload
+13. Jump to the top or bottom of the page
+14. Print the page
+15. The card heading shows how many pages you have visited
+16. Open or close every group at once
+17. The page inside the card says ManicRulesGuitar instead of the old name
+18. Page cards and menu links that have a card in this app now open that card; before, every one opened the website in a new browser tab
+19. The download arrow in the page header did nothing inside the card; it now opens the offline copy from the full site
+20. “Continue where I stopped” returns to the remembered scroll position
+21. A line says how far down the page you are and which group you are in
+22. A “Groups” area
+23. “Show me” scrolls to the chosen group and outlines its heading
+24. “Only this group” hides the others
+25. A line gives the group’s pages, how many have a card here and how many you have visited
+26. Copy the chosen group with its pages
+27. Star a group to keep it handy
+28. Starred groups appear as buttons that jump to them
+29. Clear all stars, with a confirmation
+30. Show only starred groups
+31. Starred groups are marked in the page headings, and a line names the last group you were in
+32. A “Pages” area with a list of every page card
+33. “Open” opens the chosen page: as a card in this app when it has one, otherwise on the web
+34. Open the chosen page on the web
+35. Copy the chosen page’s web address
+36. “Show it on the page” scrolls to the chosen card and outlines it
+37. A line gives the file and whether the page has a card in this app
+38. A line repeats the chosen page’s group and description
+39. Mark the chosen page as visited, and undo it
+40. Pages opened from the page or the strip are marked as visited by themselves, and visited cards show a tick
+41. “Next page I have not visited” picks it and outlines its card
+42. Forget the visited marks, with a confirmation
+43. Pin a page to keep it one tap away
+44. Pinned pages appear as buttons that open them, and pinned cards are starred on the page
+45. Clear all pins, with a confirmation
+46. “Surprise me” picks a random page from the ones shown and outlines its card
+47. A line lists the pages you opened most recently
+48. A line counts the links that lead to a card in this app
+49. A line names how many pages open only on the web
+50. A “Copy and save” area
+51. Copy every group with its pages
+52. Copy only the groups that are shown
+53. Copy the starred groups
+54. Copy the pinned pages with their web addresses
+55. Save the page list as text
+56. Save the page list as Markdown
+57. Save the page list as CSV with group, description, address, card and visited columns
+58. A hint explains what the saved files contain
+59. A “Look” area with larger text in the page
+60. Compact cards: hide the descriptions
+61. Hide the card numbers
+62. One card per row
+63. Hide the page’s own search box when the strip filter is enough
+64. Hide the page’s header
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of filter, group and looks; recent actions listed
+68. Help text and five keys: / filter, [ and ] groups, o open the chosen page, v mark it visited
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text and number boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The visited-count badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 39 – Admin
+
+1. A “Quick controls” strip sits above the Admin page
+2. Reload, full screen and page lab buttons are repeated
+3. A line counts the pages, the files, the pages hidden from the menus and the records shown
+4. A filter box narrows pages and files by name, file path or capability
+5. A button clears the filter and every other narrowing
+6. Kind buttons: everything, pages only or files only
+7. State buttons: any, shown in the menus, hidden from the menus or always available
+8. A list jumps to any group of pages or files
+9. Previous and next group buttons
+10. Find in the page, forwards and backwards
+11. Zoom the page out, in and back to 100%
+12. Frame height: short, medium, tall or fitted to the window, with the choice marked
+13. The frame keeps its height and zoom after a reload
+14. Jump to the top or bottom of the page
+15. Print the page
+16. The card heading shows how many pages are hidden from the menus
+17. Open or close every group at once
+18. Open or close every “Capabilities” list at once
+19. Page links in the catalog that have a card in this app now open that card instead of the website in a new tab
+20. Default view and Custom setup can be switched from the strip, with the current one marked
+21. Two lines repeat the page’s note on the current view, its release tag and its offline status
+22. “Continue where I stopped” returns to the remembered scroll position
+23. A line says how far down the page you are and which group you are in
+24. A “Groups” area
+25. “Show me” scrolls to the chosen group and outlines its heading
+26. “Only this group” hides the others
+27. A line gives the group’s records and, for pages, how many are shown, hidden and always available
+28. Copy the chosen group
+29. Star a group to keep it handy
+30. Starred groups appear as buttons that jump to them
+31. Clear all stars, with a confirmation
+32. Show only starred groups
+33. Starred groups are marked in the page
+34. A “Pages” area with a list of all 55 pages
+35. Open the chosen page as a card in this app
+36. Open the chosen page on the web
+37. Copy the chosen page’s web address
+38. “Show it on the page” scrolls to the chosen record and outlines it
+39. A line gives the file and whether the page has a card in this app
+40. A line gives the chosen page’s group and whether it is shown, hidden or always available
+41. A line lists the chosen page’s capabilities
+42. Copy the chosen page’s capabilities
+43. Show or hide the chosen page in the menus from the strip
+44. “Next hidden page” picks it and outlines its record
+45. A line names the pages hidden from the menus
+46. Copy the list of hidden pages
+47. Show every hidden page in the menus again, with a confirmation
+48. “A random page” picks one and outlines its record
+49. A line counts the pages that have a card in this app
+50. A “Files” area with a line that counts the files in each group
+51. A line counts the files by type
+52. Copy the file list, group by group
+53. Save the file list as CSV with group, file, description and address
+54. A “Copy and save” area
+55. Copy every group with its records
+56. Copy only the groups that are shown
+57. Copy the starred groups
+58. Save the catalog as text
+59. Save the catalog as Markdown
+60. Save the page list as CSV with group, file, state, card and capabilities
+61. A hint explains what the saved files contain
+62. A “Look” area with larger text in the page
+63. Hide the whole files half of the page
+64. Hide the file descriptions, and tighter records
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of filter, kind, state, group and looks; recent actions listed
+68. Help text and five keys: / filter, [ and ] groups, h next hidden page, o open the chosen page
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text and number boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The hidden-pages badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 40 – Theory Decks Release Notes
+
+1. A “Quick controls” strip sits above the Theory Decks Release Notes page
+2. Reload, full screen and page lab buttons are repeated
+3. A line counts the sections, points and words, and how many sections are shown
+4. A filter box narrows the notes to the points that match and opens the sections that hold them
+5. A button clears the filter and every other narrowing
+6. Topic buttons show one kind of note: capabilities, design, how to, application, FAQ, troubleshooting or cheat sheet
+7. A list jumps to any of the 17 sections
+8. Previous and next section buttons
+9. Find in the page, forwards and backwards
+10. Zoom the page out, in and back to 100%
+11. Frame height: short, medium, tall or fitted to the window, with the choice marked
+12. The frame keeps its height and zoom after a reload
+13. Jump to the top or bottom of the page
+14. Print the page
+15. The card heading shows how many sections you have read
+16. Open or close every section at once
+17. The page inside the card says ManicRulesGuitar instead of the old name
+18. A line repeats the release name and the page’s own summary
+19. “Continue where I stopped” returns to the remembered reading position
+20. A line says how far down the page you are and which section you are in
+21. A “Read a section” area
+22. “Show me” opens the chosen section, scrolls to it and outlines its heading
+23. “Only this section” hides everything else
+24. A line gives the section’s points, words and reading time
+25. A line lists the topics the chosen section covers
+26. Copy the chosen section as text
+27. Mark a section as read, and undo it
+28. A line counts the sections read
+29. Jump to the next unread section
+30. Forget the read marks, with a confirmation
+31. Read and starred sections are marked in the page headings
+32. Star a section to keep it handy
+33. Starred sections appear as buttons that jump to them
+34. Clear all stars, with a confirmation
+35. Show only starred sections
+36. “A random point” picks one note from the ones shown and outlines it
+37. Read the chosen section aloud, and stop
+38. A line names the last section you were in
+39. A “Questions and fixes” area with a list of every question the notes answer
+40. “Show the answer” scrolls to the question
+41. The answer is shown in the strip
+42. Copy a question with its answer
+43. Copy every question and answer
+44. “A random question” picks one and shows its answer
+45. Copy every troubleshooting tip
+46. A line counts the questions and troubleshooting tips
+47. A “Progression game decks” area with a list of the 50 progression families
+48. “Show it” scrolls to the chosen family in the notes
+49. Copy the chosen family, or all 50
+50. “A random family” picks a progression to practise
+51. Open the Practice Decks card, where the games are played
+52. A “Copy and save” area
+53. Copy all the notes
+54. Copy only the sections that are shown
+55. Copy the starred sections
+56. Save the notes as a text file
+57. Save the notes as Markdown
+58. Save the notes as a web page that opens without the app
+59. Save the section list with points, words and read marks as CSV
+60. A hint explains what the saved files contain
+61. A “Look” area with larger text in the page
+62. Narrow reading column
+63. More space between lines
+64. Number the sections
+65. Hide both page headers
+66. A high-contrast page; looks are re-applied after a reload
+67. Large buttons, compact and high-contrast strip, with a reset for every look
+68. Saved views: name, apply and delete a combination of filter, topic, section and looks; recent actions listed
+69. Help text and five keys: / filter, [ and ] sections, m mark as read, n next unread
+70. Open areas of the strip are remembered, buttons wait for the page, the last app message is repeated, and every strip setting can be reset with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text and number boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The read-count badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 41 – Theory Decks Settings
+
+1. A “Quick controls” strip sits above the Theory Decks Settings page
+2. Reload, full screen and page lab buttons are repeated
+3. A line gives the colour theme, the card style, the strings and how many decks have cards switched off
+4. A filter box narrows the page to the sections and decks that match
+5. A button clears the filter and every other narrowing
+6. A list jumps to any section or deck
+7. Previous and next part buttons
+8. Find in the page, forwards and backwards
+9. Zoom the page out, in and back to 100%
+10. Frame height: short, medium, tall or fitted to the window, with the choice marked
+11. The frame keeps its height and zoom after a reload
+12. Jump to the top or bottom of the page
+13. Print the page
+14. The card heading shows the current colour theme
+15. Open or close every deck at once
+16. “Continue where I stopped” returns to the remembered scroll position
+17. A line says how far down the page you are and which part you are in
+18. A “Look and sound” area with the colour theme list
+19. Previous and next colour theme buttons
+20. “A random theme” picks one
+21. The card style list
+22. Previous, next and random card style buttons
+23. The strings list
+24. The “+ Octave” switch, with its state marked
+25. The page’s “Test sound” button
+26. A line names the current theme and card style and repeats the page’s “saved” message
+27. Save the current theme and card style as a named combination
+28. Apply or delete a saved combination
+29. A “Sections and decks” area
+30. “Show me” scrolls to the chosen section or deck and outlines its heading
+31. “Only this part” hides everything else
+32. A line gives a deck’s status and, once it is open, how many of its cards are ticked
+33. Open the chosen deck to see its cards
+34. Turn every card of the chosen deck on
+35. Turn every card of the chosen deck off, with a confirmation
+36. “Next deck with cards switched off” picks it and outlines it
+37. A line names the decks that have cards switched off
+38. The page’s “Turn every card back on” button, with its “click again to confirm” step shown in the strip
+39. Star a section or deck to keep it handy
+40. Starred parts appear as buttons that jump to them
+41. Clear all stars, with a confirmation
+42. Show only starred parts
+43. Starred parts are marked in the page headings
+44. A “Song, offline and backup” area with a line that repeats what the page says about the saved DAW song
+45. Open the Theory Decks DAW card
+46. The page’s “Download song” button
+47. The page’s “Clear the saved song” button
+48. A line repeats the page’s offline status
+49. A line repeats whether the browser may clear the saved data, and how much is stored
+50. The page’s “Protect my data from automatic clearing” button
+51. The page’s “Export all settings” button
+52. “Import settings” opens the page’s file chooser
+53. The page’s “Reset everything” button, with its confirmation step shown in the strip
+54. A line repeats the page’s last offline or backup message
+55. A “Copy and save” area
+56. Copy a summary of the settings: theme, card style, strings, octave and decks with cards switched off
+57. Save that summary as a text file
+58. Copy the deck list with each deck’s status
+59. Save the deck list as CSV
+60. A hint says the summary is for reading and the page’s own export is the real backup
+61. A “Look” area with larger text in the page
+62. Narrow column
+63. Hide the explanatory notes
+64. Hide the page header
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of filter, part and looks; recent actions listed
+68. Help text and five keys: / filter, [ and ] parts, t next theme, s test sound
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text and number boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The theme badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 42 – Theory Decks Author
+
+1. A “Quick controls” strip sits above the Theory Decks Author page
+2. Reload, full screen and page lab buttons are repeated
+3. The page showed the placeholder words “UPDATE LATER”; it now shows the author credit until a note is written
+4. A line says whether the page shows the credit or your own note, with its word count
+5. Find in the page, forwards and backwards
+6. Zoom the page out, in and back to 100%
+7. Frame height: short, medium, tall or fitted to the window, with the choice marked
+8. The frame keeps its height and zoom after a reload
+9. Jump to the top or bottom of the page
+10. Print the page
+11. The card heading shows whether a note is written
+12. An “Author note” area with a box to write the note; the page updates as you type
+13. The note is saved on this device as you type and is still there after a reload
+14. A line counts the note’s words, paragraphs and reading time
+15. A line says when the note was last changed
+16. “Start from the credit” puts the credit line in the box to build on
+17. Three starting outlines: a welcome, how the app came about, and thanks
+18. Insert today’s date at the end of the note
+19. Insert the app version at the end of the note
+20. Undo the last change to the note, up to 20 steps
+21. Clear the note, with a confirmation; the credit shows again
+22. Tidy the note: trim spaces and collapse extra blank lines
+23. Find and replace words in the note
+24. “Show the note on the page” scrolls to it and outlines it
+25. Read the note aloud, and stop
+26. A “Signature and layout” area: sign the note with the author’s name
+27. Change the page heading, or leave the box empty for “From the author.”
+28. Show a date under the note
+29. Choose the date shown, or leave it empty for today
+30. Align the note left, centred or right
+31. Note text size: small, medium or large
+32. A line shows the signature and date as they will appear
+33. A “Drafts” area: keep the current note as a named draft
+34. A list of the drafts with their word counts
+35. Load a draft into the note, with undo
+36. Delete a draft, with a confirmation
+37. A line shows the start of the chosen draft
+38. A line counts the drafts
+39. A “Theory Decks pages” area with a list of the pages in the page’s menu
+40. Open the chosen page as a card in this app
+41. Open the chosen page on the web
+42. Copy the chosen page’s web address
+43. A line gives the file and whether the page has a card in this app
+44. One button for each Theory Decks page that has a card: tap to open it
+45. A line counts the menu links that lead to a card in this app
+46. Open Theory Decks About, where the app is described in detail
+47. Open the Theory Decks release notes
+48. A “Copy and save” area
+49. Copy the note with its signature and date
+50. Copy the credit line
+51. Copy the note as HTML paragraphs for pasting into the page file
+52. Save the note as a text file
+53. Save the note as Markdown
+54. Save the note as a web page that opens without the app
+55. Save the note and every draft as one backup file
+56. Restore the note and drafts from a backup file
+57. A hint says the note stays on this device and how to publish it for everyone
+58. A “Look” area with larger text in the page
+59. Narrow reading column
+60. A serif typeface for the note
+61. A larger first paragraph
+62. A frame around the note
+63. An italic note
+64. Hide the page header
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of looks; recent actions listed
+68. Help text and two keys: e edit the note, c copy it
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset the strip’s looks and layout without touching the note or drafts, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The note badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 43 – Theory Decks About
+
+1. A “Quick controls” strip sits above the Theory Decks About page
+2. Reload, full screen and page lab buttons are repeated
+3. A line counts the sections, points, tables and words, and how many sections are shown
+4. A filter box narrows the page to the points and table rows that match and opens the sections that hold them
+5. A button clears the filter and every other narrowing
+6. A list jumps to any of the 14 sections
+7. Previous and next section buttons
+8. Find in the page, forwards and backwards
+9. Zoom the page out, in and back to 100%
+10. Frame height: short, medium, tall or fitted to the window, with the choice marked
+11. The frame keeps its height and zoom after a reload
+12. Jump to the top or bottom of the page
+13. Print the page
+14. The card heading shows how many sections you have read
+15. Open or close every section at once
+16. The page inside the card says ManicRulesGuitar instead of the old name
+17. A line repeats the page’s key figures: decks, cards, games and more
+18. Copy the key figures
+19. “Continue where I stopped” returns to the remembered reading position
+20. A line says how far down the page you are and which section you are in
+21. A “Read a section” area
+22. “Show me” opens the chosen section, scrolls to it and outlines its heading
+23. “Only this section” hides everything else
+24. A line gives the section’s points, tables, words and reading time
+25. Copy the chosen section as text
+26. Mark a section as read, and undo it
+27. A line counts the sections read
+28. Jump to the next unread section
+29. Forget the read marks, with a confirmation
+30. Read and starred sections are marked in the page headings
+31. Star a section to keep it handy
+32. Starred sections appear as buttons that jump to them
+33. Clear all stars, with a confirmation
+34. Show only starred sections
+35. “A random point” picks one line or table row from the ones shown and outlines it
+36. Read the chosen section aloud, and stop
+37. A line names the last section you were in
+38. A “Tables and figures” area with a list of the page’s five tables
+39. A line gives the chosen table’s columns and row count
+40. “Show the table” opens its section and outlines the table
+41. A list of the chosen table’s rows
+42. Previous and next row buttons step through the chosen table
+43. A line spells out the chosen row with its column names
+44. “Show the row” scrolls to it and outlines it
+45. Copy the chosen row
+46. Copy the chosen table, ready to paste into a spreadsheet
+47. Save the chosen table as CSV
+48. Save all five tables in one CSV file
+49. “A random fact” picks a row from any table and spells it out
+50. A “Copy and save” area
+51. Copy the whole page as text
+52. Copy only the sections that are shown
+53. Copy the starred sections
+54. Save the page as a text file
+55. Save the page as Markdown
+56. Save the page as a web page that opens without the app
+57. Save the section list with points, tables, words and read marks as CSV
+58. A hint explains what the saved files contain
+59. A “Look” area with larger text in the page
+60. Narrow reading column
+61. More space between lines
+62. Number the sections
+63. Striped table rows
+64. Hide both page headers and the footer
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of filter, section and looks; recent actions listed
+68. Help text and five keys: / filter, [ and ] sections, m mark as read, n next unread
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The read-count badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 44 – Neck Diagram Explorer (original)
+
+1. A “Quick controls” strip sits above the Neck Diagram Explorer page
+2. Reload, full screen and page lab buttons are repeated
+3. A line names what the neck shows: key, selection and type
+4. Play and Stop buttons for the selected pattern
+5. The key list
+6. Previous and next key buttons
+7. “A random key” picks one
+8. The type list: scale, chord, interval and the other 85 pattern types
+9. Scale, Chord and Interval buttons switch the type in one tap
+10. The selection list for the chosen type
+11. Previous and next selection buttons
+12. “A random selection” picks one from the list
+13. “Surprise me” picks a random key and a random selection together
+14. The page’s favourite star, with its state marked
+15. Sidebar and Controls switches from the strip, with the Controls state marked
+16. Find in the page, forwards and backwards
+17. Zoom the page out, in and back to 100%
+18. Frame height: short, medium, tall or fitted to the window, with the choice marked
+19. The frame keeps its height and zoom after a reload
+20. Jump to the top or bottom of the page
+21. Print the page
+22. The card heading shows what the neck shows
+23. A “Theory” area with a line of the facts the page gives: root, spelling, semitones, quality
+24. A line repeats the page’s description of the selection
+25. A line describes the diagram in words: strings, frets and marked notes
+26. Copy the theory facts and description
+27. Read the description aloud, and stop
+28. A “Bookmarks” area: bookmark what the neck shows, and remove the bookmark
+29. Bookmarks appear as buttons that bring the key, type and selection back
+30. Clear the bookmarks, with a confirmation
+31. A line lists what you looked at most recently
+32. “Back to the one before” returns to the previous key and selection
+33. Copy the bookmarks as a list, or save them as a text file
+34. A “Practice walk” area: the neck moves to the next key by itself every few seconds
+35. Choose how long the walk stays on each one: 4, 8, 15 or 30 seconds
+36. The walk stops by itself when the card is closed, and a line says what it is doing
+37. A “Diagram” area: save the neck diagram as an SVG picture
+38. Save the neck diagram as a PNG picture
+39. Copy the diagram’s SVG code
+40. “Show the diagram” scrolls to the neck and outlines it
+41. A line gives the diagram’s name and size
+42. A “Settings groups” area with one button for each of the page’s five control tabs; a tap opens the controls on that tab
+43. A list of all 24 settings groups, each with the tab it is on
+44. “Go to the group” opens the controls on the right tab, scrolls to the group and outlines it
+45. Previous and next group buttons
+46. A line repeats the page’s own help text for the chosen group
+47. A line counts the controls in the chosen group
+48. “Hide the controls” closes the page’s control dock
+49. The page’s “Reset settings” button, behind a confirmation
+50. A “Sidebar” area with a list of the sidebar’s sections
+51. “Go to the section” opens the sidebar if it is closed, scrolls to the section and outlines it
+52. The melodic-pattern box and its random button from the sidebar
+53. “+ Slideshow” adds what the neck shows to the slideshow
+54. “Run app checks” starts the page’s own diagnostics
+55. A “Copy and save” area
+56. Copy a study note: what the neck shows, the theory facts, the description and the diagram in words
+57. Save the study note as a text file
+58. Save the selection list of the current type as CSV
+59. A hint says where the page’s own exports are
+60. A “Look” area with larger text in the page
+61. Hide the page’s header bar
+62. Hide the sidebar
+63. Hide the page’s own key, type and selection row when the strip’s lists are enough
+64. A taller neck
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of looks; recent actions listed
+68. Help text and seven keys: p play, s stop, k and j next and previous key, n and b next and previous selection, r random
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The key-and-selection badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 45 – Pattern Studio
+
+1. A “Quick controls” strip sits above the Pattern Studio page
+2. Reload, full screen and page lab buttons are repeated
+3. A line names the loaded pattern with its number of blocks, its key and its tempo
+4. Play and Stop buttons, so playback does not need a scroll
+5. The Loop switch, with its state marked
+6. A line repeats the page’s playback status
+7. A tempo box that sets the page’s tempo
+8. Slower and faster buttons change the tempo by 5 BPM
+9. Tempo presets: 60, 80, 100, 120 and 140 BPM
+10. Tap tempo: tap the button in time and the tempo follows
+11. Half and double tempo buttons
+12. The key list, so the whole pattern can be moved to another key from the strip
+13. Down and up a semitone buttons
+14. Up a fourth and up a fifth buttons, for moving round the circle of fifths
+15. A list jumps to any panel of the page
+16. Find in the page, forwards and backwards
+17. Zoom the page out, in and back to 100%
+18. Frame height: short, medium, tall or fitted to the window, with the choice marked
+19. The frame keeps its height and zoom after a reload
+20. Jump to the top or bottom of the page
+21. Print the page
+22. The card heading shows the loaded pattern
+23. Menu links on the page that have a card in this app now open that card instead of the website in a new tab
+24. A “Pattern library” area with the page’s search box for the 500 patterns
+25. The list of patterns that match the search
+26. “Load” puts the chosen pattern into the arrangement
+27. Previous and next pattern buttons load the neighbouring pattern at once
+28. “A random pattern” loads one from the list
+29. A line counts the patterns that match the search
+30. Bookmark the loaded pattern, and remove the bookmark
+31. Bookmarked patterns appear as buttons that load them
+32. Clear the bookmarks, with a confirmation
+33. A line lists the patterns loaded most recently
+34. “Load the last pattern again” goes back to the one before
+35. An “Arrangement” area with a line that spells out the blocks in order
+36. The diagram-block list chooses which block the fretboard diagram shows
+37. Previous and next block buttons step the diagram through the arrangement
+38. A line repeats the diagram caption and the notes of the block
+39. “Hear the block” plays the block shown in the diagram
+40. “Open in Fretboard” opens the block in the Neck Diagram Explorer card
+41. The diagram’s instrument and label lists
+42. A line gives the total bars and how long one pass lasts at the current tempo
+43. Move the block shown in the diagram earlier or later in the arrangement
+44. Copy the arrangement as text: name, key, tempo and every block
+45. Save the arrangement as a text file
+46. Remove the last block
+47. An “Add a block” area with the page’s source, reference, root and length lists
+48. “Add to arrangement” adds the block from the strip
+49. “A random block” picks a reference and root and adds it
+50. A line says what would be added
+51. A “Save and export” area with the pattern name box and Save
+52. The page’s favourite button, with its wording kept in step
+53. The saved-patterns list with Open and Delete
+54. A line repeats the page’s save message
+55. Export MIDI and Export All MIDI buttons
+56. A line repeats the page’s MIDI export message
+57. Export status and Import status buttons, for moving saved work to another device
+58. Save the list of bookmarked patterns as text
+59. Save the pattern list that matches the search as CSV
+60. A “Look” area with larger text in the page
+61. Hide the pattern library when the strip’s library is enough
+62. Hide the fretboard diagram
+63. Hide the add and save panels
+64. Hide the page’s header
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of looks; recent actions listed
+68. Help text and six keys: p play, s stop, n next pattern, b previous pattern, r random pattern, t tap tempo
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The pattern-name badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 46 – Theory Decks Home
+
+1. A “Quick controls” strip sits above the Theory Decks Home page
+2. Reload, full screen and page lab buttons are repeated
+3. A line counts the pages the landing page leads to, how many have a card in this app and how many you have visited
+4. “▶ Start practising” opens the Practice Decks card in one tap
+5. Buttons open the DAW, the reference and the fretboard diagrams cards
+6. A list jumps to the introduction, the card art or the paths
+7. Find in the page, forwards and backwards
+8. Zoom the page out, in and back to 100%
+9. Frame height: short, medium, tall or fitted to the window, with the choice marked
+10. The frame keeps its height and zoom after a reload
+11. Jump to the top or bottom of the page
+12. Print the page
+13. The card heading shows how many Theory Decks pages you have visited
+14. The page inside the card says ManicRulesGuitar instead of the old name
+15. A line repeats the page’s release line and introduction
+16. A “Theory Decks pages” area with a list of every page the landing page links to
+17. “Open” opens the chosen page: as a card in this app when it has one, otherwise on the web
+18. Open the chosen page on the web
+19. Copy the chosen page’s web address
+20. “Show it on the page” scrolls to the chosen link and outlines it
+21. A line gives the file and whether the page has a card in this app
+22. A line repeats what the landing page says about the chosen page
+23. One button for each Theory Decks page that has a card: tap to open it
+24. Mark the chosen page as visited, and undo it
+25. Pages opened from the page or the strip are marked as visited by themselves, and visited paths show a tick
+26. “Next page I have not visited” picks it
+27. Forget the visited marks, with a confirmation
+28. Pin a page to keep it one tap away
+29. Pinned pages appear as buttons that open them
+30. Clear all pins, with a confirmation
+31. A line lists the pages you opened most recently
+32. “Open the last page again” reopens the most recent one
+33. A line counts the links that lead to a card in this app
+34. Copy every link with its web address
+35. Save the links as CSV
+36. An “Open cards” area with a line that names the Theory Decks cards open right now
+37. Close every other Theory Decks card at once
+38. Choose a start page, and open it with one button
+39. A line names the start page
+40. Open Practice Decks, the DAW and the fretboard diagrams together
+41. A tour visits every Theory Decks page in turn: start it, and “Next stop” opens the next card
+42. A line says which tour stop you are on, and the tour can be ended
+43. A practice clock: start it when you begin, stop it when you finish
+44. A line shows the time practised today, and the clock can be set back to zero
+45. A “Card of the moment” area: deal a random interval, key and triad onto the page’s three art cards
+46. A line spells out the dealt cards as something to play
+47. Deal only a new interval, key or triad
+48. A line lists the last hands dealt
+49. “Deal when the card opens” puts fresh cards on the page every time the page loads
+50. Copy the dealt cards
+51. Put the page’s own art cards back
+52. “Show the cards on the page” scrolls to the art and outlines it
+53. A “Copy and save” area
+54. Copy the landing page’s text
+55. Copy the pinned pages with their web addresses
+56. Save the page list as text with a tick on the visited ones
+57. Copy a practice summary: time practised today, the dealt cards and the pages visited
+58. A hint explains the difference between a card in this app and a page on the web
+59. A “Look” area with larger text in the page
+60. Hide the card art
+61. Larger art cards
+62. One path per row
+63. Hide both page headers
+64. Hide the footer
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of looks; recent actions listed
+68. Help text and four keys: p start practising, o open the chosen page, v mark it visited, d deal three cards
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The visited-count badge in the card heading is quiet
+92. Phones let button groups share the row
+93. Large buttons for touch
+94. Compact mode tightens spacing
+95. High contrast uses black and white
+96. High contrast chosen buttons are yellow
+97. The page bar buttons are easier to tap
+98. The page bar wraps on phones
+99. The page frame has a clear edge
+100. The strip does not print
+
+# Section 47 – Andalusian Cadence
+
+1. A “Quick controls” strip sits above the Andalusian Cadence page
+2. Reload, full screen and page lab buttons are repeated
+3. A line names the key, the progression, the tempo and the chosen scale
+4. The page’s Play button, with its wording kept in step so it shows Stop while playing
+5. The Loop switch, with its state marked
+6. A tempo box that sets the page’s tempo
+7. Slower and faster buttons change the tempo by 5 BPM
+8. Tempo presets: 60, 80, 100, 120 and 140 BPM
+9. Tap tempo: tap the button in time and the tempo follows
+10. The minor-key list
+11. Down and up a semitone buttons
+12. Up a fourth and up a fifth buttons, for moving round the circle of fifths
+13. “A random key” picks one of the 12 minor keys
+14. A list jumps to the introduction, the progression, the fretboard views or the scales
+15. Find in the page, forwards and backwards
+16. Zoom the page out, in and back to 100%
+17. Frame height: short, medium, tall or fitted to the window, with the choice marked
+18. The frame keeps its height and zoom after a reload
+19. Jump to the top or bottom of the page
+20. Print the page
+21. The card heading shows the key and the progression
+22. The page heading inside the card says ManicRulesGuitar instead of the old name
+23. Menu links on the page that have a card in this app now open that card instead of the website in a new tab
+24. A “Progression” area with the list of all 288 progression cards
+25. Previous and next progression buttons
+26. “A random progression” picks one of the 288
+27. “Surprise me” picks a random key and a random progression together
+28. A line repeats the page’s note on the progression
+29. A line counts the progression cards and keys
+30. Bookmark the current key and progression, and remove the bookmark
+31. Bookmarks appear as buttons that bring the key and progression back
+32. Clear the bookmarks, with a confirmation
+33. A line lists the progressions chosen most recently
+34. A “Chords” area with one button for each chord of the progression; tap to select and hear it
+35. Previous and next chord buttons step through the progression
+36. A line spells out the selected chord: its degree, name, notes and whether it fits the scale
+37. A line lists every chord of the progression with its notes
+38. A line names the dominant chord, the one that pulls back to the start
+39. Copy the chords of the progression
+40. “Auto-step” walks through the chords one by one, a bar apart at the current tempo
+41. A “Scale colours” area with one button for each scale that fits the cadence, the chosen one marked
+42. A line gives the chosen scale’s notes and how many chords fit it
+43. A line repeats the page’s explanation of the chosen scale
+44. A line compares the scales: how many of the chords each one fits
+45. “Map the scale on the fretboard” opens it in the Neck Diagram Explorer card
+46. Copy the chosen scale with its notes and explanation
+47. A “Fretboard views” area with a list of the page’s diagrams
+48. “Show the diagram” scrolls to it and outlines it
+49. Save the chosen diagram as an SVG picture
+50. Save every diagram as SVG pictures
+51. A line repeats the captions of all the diagrams
+52. A line repeats the tuning the diagrams use
+53. A “Copy and save” area
+54. Copy a study sheet: key, progression, tempo, every chord with its notes, the scale and the page’s note
+55. Save the study sheet as a text file
+56. Save the list of all 288 progressions as CSV
+57. Save the bookmarks as text
+58. A hint explains the study sheet
+59. A “Look” area with larger text in the page
+60. Hide the introduction
+61. Hide the fretboard views
+62. One fretboard view per row, for a larger picture
+63. Hide the scale section
+64. Hide the page’s header
+65. A high-contrast page; looks are re-applied after a reload
+66. Large buttons, compact and high-contrast strip, with a reset for every look
+67. Saved views: name, apply and delete a combination of looks; recent actions listed
+68. Help text and six keys: p play or stop, n and b next and previous progression, . and , next and previous chord, t tap tempo
+69. Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated
+70. Reset every strip setting, with a confirmation
+71. The forced-open strip is visible when the card is open
+72. The strip hides when the card is closed
+73. The strip has comfortable spacing
+74. Areas are framed
+75. Area headings are bold and easy to tap
+76. The quick controls have their own frame
+77. Content wraps
+78. Buttons are easy to tap
+79. Chosen buttons are filled
+80. Info lines span the row
+81. Empty info lines take no space
+82. Hints are small and quiet
+83. Messages are bold and stay visible
+84. Text, number and note boxes are easy to type in
+85. Lists are easy to tap
+86. Button groups wrap
+87. Hidden parts take no room
+88. Help text keeps a readable width
+89. Keyboard focus is clear
+90. Disabled buttons, lists and boxes look disabled
+91. The key-and-progression badge in the card heading is quiet
 92. Phones let button groups share the row
 93. Large buttons for touch
 94. Compact mode tightens spacing

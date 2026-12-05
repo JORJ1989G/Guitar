@@ -1,10 +1,10 @@
-# ManicRulesGuitar 2.42
+# ManicRulesGuitar 1.0
 
 An offline fretboard, theory, practice and jam app for guitar, bass and more than fifty other string instruments. It runs in any modern browser with no account and no internet connection once it has loaded, and can be installed as an app on Windows, Android and other systems.
 
-**Live site:** <https://jackrosejr.github.io/guitar/> (opens the Beta directly). Turn on GitHub Pages for this repository once: *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
+**Live site:** <https://jackrosejr.github.io/guitar/> (opens the Beta directly). Every push to `main` is published by the workflow in `.github/workflows/pages.yml` (*Settings → Pages → Source: GitHub Actions*); the run appears under the repository's **Actions** tab and can also be started there by hand.
 
-Produced by **Jack Orville Rose Jr.**.
+Official Release 1. Produced by **Jack Orville Rose Jr.**.
 
 Three versions live in this one repository:
 
@@ -24,7 +24,7 @@ This README is the overview. The full lists – every button, list, tick box, sl
 | [docs/ORIGINAL-SITE.md](docs/ORIGINAL-SITE.md) | The Original site page by page: capabilities, every control, and the 157-feature master list with where to find each |
 | [FEATURES.md](FEATURES.md) | The 200 built-in features, each with What / How / When (also shown by the Beta’s ▶ Demo and in `feature-reference.html`) |
 
-The lists were produced by opening every section, window and page of version 2.42 in a real browser and recording each control, so they describe what the app actually shows. Counts: **71 Beta sections, 5878 controls** in them, plus the controls of 53 settings windows, 55 Original pages and the Jam Studio.
+The lists were produced by opening every section, window and page of version 2.42 in a real browser (sections 38–47 again at 2.44) and recording each control, so they describe what the app actually shows. Counts: **71 Beta sections, 6684 controls** in them, plus the controls of 53 settings windows, 55 Original pages and the Jam Studio.
 
 ## What the app does
 
@@ -98,16 +98,16 @@ The lists were produced by opening every section, window and page of version 2.4
 | 35 | [In-depth Testing](docs/BETA-SECTIONS.md#section-35) | `pg_testing` | 73 |
 | 36 | [About](docs/BETA-SECTIONS.md#section-36) | `pg_about` | 77 |
 | 37 | [Release Notes](docs/BETA-SECTIONS.md#section-37) | `pg_relnotes` | 79 |
-| 38 | [Home](docs/BETA-SECTIONS.md#section-38) | `pg_home` | 4 |
-| 39 | [Admin](docs/BETA-SECTIONS.md#section-39) | `pg_admin` | 4 |
-| 40 | [Theory Decks Release Notes](docs/BETA-SECTIONS.md#section-40) | `pg_tdrel` | 4 |
-| 41 | [Theory Decks Settings](docs/BETA-SECTIONS.md#section-41) | `pg_tdset` | 4 |
-| 42 | [Theory Decks Author](docs/BETA-SECTIONS.md#section-42) | `pg_tdauth` | 4 |
-| 43 | [Theory Decks About](docs/BETA-SECTIONS.md#section-43) | `pg_tdabout` | 4 |
-| 44 | [Neck Diagram Explorer (original)](docs/BETA-SECTIONS.md#section-44) | `pg_fretboard` | 4 |
-| 45 | [Pattern Studio](docs/BETA-SECTIONS.md#section-45) | `pg_daw` | 4 |
-| 46 | [Theory Decks Home](docs/BETA-SECTIONS.md#section-46) | `pg_tdhome` | 4 |
-| 47 | [Andalusian Cadence](docs/BETA-SECTIONS.md#section-47) | `pg_andalusian` | 4 |
+| 38 | [Home](docs/BETA-SECTIONS.md#section-38) | `pg_home` | 71 |
+| 39 | [Admin](docs/BETA-SECTIONS.md#section-39) | `pg_admin` | 80 |
+| 40 | [Theory Decks Release Notes](docs/BETA-SECTIONS.md#section-40) | `pg_tdrel` | 84 |
+| 41 | [Theory Decks Settings](docs/BETA-SECTIONS.md#section-41) | `pg_tdset` | 81 |
+| 42 | [Theory Decks Author](docs/BETA-SECTIONS.md#section-42) | `pg_tdauth` | 95 |
+| 43 | [Theory Decks About](docs/BETA-SECTIONS.md#section-43) | `pg_tdabout` | 77 |
+| 44 | [Neck Diagram Explorer (original)](docs/BETA-SECTIONS.md#section-44) | `pg_fretboard` | 94 |
+| 45 | [Pattern Studio](docs/BETA-SECTIONS.md#section-45) | `pg_daw` | 95 |
+| 46 | [Theory Decks Home](docs/BETA-SECTIONS.md#section-46) | `pg_tdhome` | 85 |
+| 47 | [Andalusian Cadence](docs/BETA-SECTIONS.md#section-47) | `pg_andalusian` | 84 |
 | 48 | [Cadence Map](docs/BETA-SECTIONS.md#section-48) | `pg_cadmap` | 4 |
 | 49 | [Practice Decks](docs/BETA-SECTIONS.md#section-49) | `pg_tdplay` | 4 |
 | 50 | [Theory Decks DAW](docs/BETA-SECTIONS.md#section-50) | `pg_tddaw` | 4 |

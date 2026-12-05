@@ -9,7 +9,7 @@
 (function () {
     'use strict';
     var VERSION = '1.0.1';          // data/runtime version of the Original site (used in cache names and backups)
-    var APP_VERSION = '2.42';       // ManicRulesGuitar release this copy belongs to (see ../version.json)
+    var APP_VERSION = '1.0';       // ManicRulesGuitar release this copy belongs to (see ../version.json)
     var BRAND = 'ManicRulesGuitar';
     var runtimeScript = document.currentScript;
     var runtimeScriptUrl = runtimeScript && runtimeScript.src || location.href;

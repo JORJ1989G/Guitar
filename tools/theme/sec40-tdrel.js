@@ -1,0 +1,93 @@
+/* Section 40: Theory Decks Release Notes. Each step is one numbered improvement; the quick strip drives the page inside the card's frame. */
+window.__mrgKit({id:'pg_tdrel',key:'pgtdrel',file:'theory-decks/release-notes.html',ready:'main.reference-shell details.reference-section',
+ def:{topic:'',fq:'',fam:'',pbig:false,narrow:false,airy:false,nums:false,nohead:false,phc:false},
+ parts:d=>[...d.querySelectorAll('main details.reference-section')],
+ pname:p=>(p.querySelector(':scope > summary h2')||p.querySelector('summary')).textContent,
+ phead:p=>p.querySelector(':scope > summary h2')||p.querySelector('summary'),
+ items:d=>[...d.querySelectorAll('main details.reference-section li, main details.reference-section > p')],
+ clear:o=>{o.topic=''},
+ steps:(K,F)=>{
+  const {o,G,btn,line,list,cat,say,copy,download,save,flash,parts,pname,pitems,csv,all,tidy,words,pq}=K;
+  const TOPICS=[['','Everything'],['capabilities','Capabilities'],['design','Design'],['how to','How to'],['application','Application'],['faq','FAQ'],['troubleshooting','Troubleshooting'],['cheat sheet','Cheat sheet']];
+  /* The topic of a line is the sub-heading above the list or paragraph it sits in. */
+  const topicOf=i=>{let n=i.tagName==='LI'?i.parentElement:i;while(n&&n.tagName!=='H3')n=n.previousElementSibling;return n?tidy(n.textContent).toLowerCase():''};
+  K.cfg.ifilter=(i,o)=>!o.topic||topicOf(i)===o.topic;
+  K.cfg.afterFilter=d=>{const on=n=>n.style.display!=='none';d.querySelectorAll('main details.reference-section :is(ul,ol)').forEach(u=>K.show(u,[...u.children].some(on)));
+   d.querySelectorAll('main details.reference-section h3').forEach(h=>{let any=false,x=h.nextElementSibling;while(x&&x.tagName!=='H3'){if(on(x))any=true;x=x.nextElementSibling}K.show(h,any)})};
+  const under=re=>all('main details.reference-section h3').filter(h=>re.test(h.textContent)).flatMap(h=>{const out=[];let x=h.nextElementSibling;while(x&&x.tagName!=='H3'){if(x.tagName==='UL'||x.tagName==='OL')out.push(...x.children);x=x.nextElementSibling}return out});
+  const faqs=()=>under(/^FAQ$/i),fams=()=>under(/50 Families/i),fixes=()=>under(/^Troubleshooting$/i);
+  const qOf=li=>{const b=li.querySelector('b,strong');return tidy(b?b.textContent:li.textContent.split('?')[0]+'?')};
+  const aOf=li=>tidy(li.textContent).slice(qOf(li).length).trim();
+  const fq=()=>faqs()[+o.fq||0]||null,fam=()=>fams()[+o.fam||0]||null;
+  return [
+['A “Quick controls” strip sits above the Theory Decks Release Notes page',()=>F.quick()],
+['Reload, full screen and page lab buttons are repeated',()=>F.bar()],
+['A line counts the sections, points and words, and how many sections are shown',()=>F.count(()=>{const P=parts(),v=P.filter(K.vis).length;return P.length+' sections · '+K.items().length+' points · '+words(pq('main')).toLocaleString()+' words'+(v===P.length?'':' · '+v+' of them shown')})],
+['A filter box narrows the notes to the points that match and opens the sections that hold them',()=>F.filter('Filter the notes')],
+['A button clears the filter and every other narrowing',()=>F.clear()],
+['Topic buttons show one kind of note: capabilities, design, how to, application, FAQ, troubleshooting or cheat sheet',()=>cat('main','Topic',TOPICS,'topic')],
+['A list jumps to any of the 17 sections',()=>F.jump()],
+['Previous and next section buttons',()=>F.stepper()],
+['Find in the page, forwards and backwards',()=>F.find()],
+['Zoom the page out, in and back to 100%',()=>F.zoom()],
+['Frame height: short, medium, tall or fitted to the window, with the choice marked',()=>F.height()],
+['The frame keeps its height and zoom after a reload',()=>F.frameKeep()],
+['Jump to the top or bottom of the page',()=>F.ends()],
+['Print the page',()=>F.print()],
+['The card heading shows how many sections you have read',()=>F.badge(()=>{const P=parts();return P.filter(p=>o.read.includes(K.pid(p))).length+' of '+P.length+' read'})],
+['Open or close every section at once',()=>F.fold('main details.reference-section')],
+['The page inside the card says ManicRulesGuitar instead of the old name',()=>F.brand()],
+['A line repeats the release name and the page’s own summary',()=>line('main',()=>{const a=pq('.reference-intro .eyebrow'),b=pq('.reference-intro h1');return [a&&tidy(a.textContent),b&&tidy(b.textContent)].filter(Boolean).join(' · ')})],
+['“Continue where I stopped” returns to the remembered reading position',()=>F.resume()],
+['A line says how far down the page you are and which section you are in',()=>F.where()],
+['A “Read a section” area',()=>F.pick('Read a section',true,'Section',p=>pname(p)+' ('+pitems(p).length+')')],
+['“Show me” opens the chosen section, scrolls to it and outlines its heading',()=>btn('pick','Show me','show',()=>{const p=K.chosen();if(!p)return say('Choose a section first');p.open=true;flash(K.phead(p))},1)],
+['“Only this section” hides everything else',()=>F.only('Only this section')],
+['A line gives the section’s points, words and reading time',()=>F.partInfo(p=>{const w=words(p);return pitems(p).length+' points · '+w.toLocaleString()+' words · about '+Math.max(1,Math.round(w/200))+' min to read'})],
+['A line lists the topics the chosen section covers',()=>F.partInfo(p=>{const T=[...p.querySelectorAll('h3')].map(h=>tidy(h.textContent));return T.length?'Covers: '+T.join(' · '):''})],
+['Copy the chosen section as text',()=>F.copyPart('Copy this section')],
+['Mark a section as read, and undo it',()=>F.read('✓ Read – undo','Mark as read')],
+['A line counts the sections read',()=>F.readLine('Read')],
+['Jump to the next unread section',()=>F.nextUnread('Next unread section','You have read every section')],
+['Forget the read marks, with a confirmation',()=>F.forgetRead('Forget read marks')],
+['Read and starred sections are marked in the page headings',()=>F.marks()],
+['Star a section to keep it handy',()=>F.star()],
+['Starred sections appear as buttons that jump to them',()=>F.starBtns()],
+['Clear all stars, with a confirmation',()=>F.clearStars()],
+['Show only starred sections',()=>F.starOnly()],
+['“A random point” picks one note from the ones shown and outlines it',()=>F.random('🎲 A random point')],
+['Read the chosen section aloud, and stop',()=>F.speak()],
+['A line names the last section you were in',()=>F.last()],
+['A “Questions and fixes” area with a list of every question the notes answer',()=>{K.group('qa','Questions and fixes',false);list('qa','Question',()=>faqs().map((li,i)=>[String(i),qOf(li).slice(0,90)]),'fq','The page has no questions')}],
+['“Show the answer” scrolls to the question',()=>btn('qa','Show the answer','qs',()=>{const li=fq();li?flash(li):say('The page has no questions')},1)],
+['The answer is shown in the strip',()=>line('qa',()=>{const li=fq();return li?aOf(li):''})],
+['Copy a question with its answer',()=>btn('qa','Copy question and answer','qc',()=>{const li=fq();li?copy(qOf(li)+'\n'+aOf(li)):say('Choose a question first')},1)],
+['Copy every question and answer',()=>btn('qa','Copy every question and answer','qca',()=>{const Q=faqs();Q.length?copy(Q.map(li=>qOf(li)+'\n'+aOf(li)).join('\n\n')):say('The page has no questions')},1)],
+['“A random question” picks one and shows its answer',()=>btn('qa','🎲 A random question','qr',()=>{const Q=faqs();if(!Q.length)return say('The page has no questions');o.fq=String(Math.floor(Math.random()*Q.length));const s=K.pn.querySelector('select[aria-label=Question]');if(s)s.value=o.fq;save()},1)],
+['Copy every troubleshooting tip',()=>btn('qa','Copy every troubleshooting tip','tca',()=>{const T=fixes();T.length?copy(T.map(li=>'- '+tidy(li.textContent)).join('\n')):say('The page has no troubleshooting tips')},1)],
+['A line counts the questions and troubleshooting tips',()=>line('qa',()=>K.fd()?faqs().length+' questions answered · '+fixes().length+' troubleshooting tips':'')],
+['A “Progression game decks” area with a list of the 50 progression families',()=>{K.group('fam','Progression game decks',false);list('fam','Progression family',()=>fams().map((li,i)=>[String(i),(i+1)+'. '+tidy(li.textContent)]),'fam','The list is not on the page')}],
+['“Show it” scrolls to the chosen family in the notes',()=>btn('fam','Show it','fs2',()=>{const li=fam();li?flash(li):say('The list is not on the page')},1)],
+['Copy the chosen family, or all 50',()=>{btn('fam','Copy this family','fc',()=>{const li=fam();li?copy(tidy(li.textContent)):say('The list is not on the page')},1);btn('fam','Copy all 50 families','fca',()=>{const L=fams();L.length?copy(L.map((li,i)=>(i+1)+'. '+tidy(li.textContent)).join('\n')):say('The list is not on the page')},1)}],
+['“A random family” picks a progression to practise',()=>btn('fam','🎲 A random family','fr2',()=>{const L=fams();if(!L.length)return say('The list is not on the page');o.fam=String(Math.floor(Math.random()*L.length));const s=K.pn.querySelector('select[aria-label="Progression family"]');if(s)s.value=o.fam;say(tidy(L[+o.fam].textContent));save()},1)],
+['Open the Practice Decks card, where the games are played',()=>btn('fam','Open Practice Decks','fp',()=>{K.openCard('tdplay')?say('Practice Decks opened – choose a game from the Common chord progressions group'):say('That card is not available')})],
+['A “Copy and save” area',()=>F.out()],
+['Copy all the notes',()=>F.copyAll('Copy all the notes')],
+['Copy only the sections that are shown',()=>F.copyShown('Copy shown sections')],
+['Copy the starred sections',()=>F.copyStarred('Copy starred sections')],
+['Save the notes as a text file',()=>F.saveText('theory-decks-release-notes.txt')],
+['Save the notes as Markdown',()=>F.saveMd('theory-decks-release-notes.md','Theory Decks – release notes')],
+['Save the notes as a web page that opens without the app',()=>F.saveHtml('theory-decks-release-notes.html','Theory Decks – release notes','main.reference-shell')],
+['Save the section list with points, words and read marks as CSV',()=>F.saveCsv('Save the section list as CSV','theory-decks-release-notes-sections.csv',()=>'Section,Points,Words,Read\n'+parts().map(p=>[pname(p),pitems(p).length,words(p),o.read.includes(K.pid(p))?'yes':'no'].map(csv).join(',')).join('\n'))],
+['A hint explains what the saved files contain',()=>F.hint('out','Text and Markdown keep the section headings and one line per point. The web page opens in any browser without the app.')],
+['A “Look” area with larger text in the page',()=>{F.looks();F.look('Larger text','pbig','body{font-size:125%}')}],
+['Narrow reading column',()=>F.look('Narrow reading column','narrow','main.reference-shell{max-width:70ch!important;margin-left:auto!important;margin-right:auto!important}')],
+['More space between lines',()=>F.look('More space between lines','airy','main li,main p{line-height:1.9!important;margin-bottom:.7em!important}')],
+['Number the sections',()=>F.look('Number the sections','nums','main{counter-reset:mrgsec}main details.reference-section>summary h2::before{counter-increment:mrgsec;content:counter(mrgsec) ". "}main details.reference-section>summary>span{display:none!important}')],
+['Hide both page headers',()=>F.look('Hide the headers','nohead','.site-header,.main-app-header{display:none!important}')],
+['A high-contrast page; looks are re-applied after a reload',()=>{F.look('High contrast page','phc','body,main,main details,main summary{background:#000!important;color:#fff!important}main :is(li,p,h1,h2,h3){color:#fff!important}a,b,code{color:#ff0!important}');F.styles()}],
+['Large buttons, compact and high-contrast strip, with a reset for every look',()=>F.stripLooks()],
+['Saved views: name, apply and delete a combination of filter, topic, section and looks; recent actions listed',()=>F.views(['topic'])],
+['Help text and five keys: / filter, [ and ] sections, m mark as read, n next unread',()=>F.help(['These notes describe the Theory Decks final release in 17 sections. Each section is folded until you open it; the filter and the topic buttons open the ones that match.','Mark sections as read to keep your place; the card heading shows how many are done.'],[['/','Filter the notes'],['[ and ]','Previous or next section'],['m','Mark the chosen section as read'],['n','Next unread section']],(ev,K)=>{if(ev.key==='m')K.pn.querySelector('[data-m=read]').click();else if(ev.key==='n')K.pn.querySelector('[data-m=nu]').click()})],
+['Open areas of the strip are remembered, buttons wait for the page, the last app message is repeated, and every strip setting can be reset with a confirmation',()=>{F.remember();F.reset('the filter, topic, stars, read marks, reading position and looks')}]
+  ]}});

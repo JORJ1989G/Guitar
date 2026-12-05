@@ -1,7 +1,8 @@
 {
-  "version": "2.42",
-  "build": 2420,
-  "date": "2026-12-03",
+  "version": "1.0",
+  "build": 1000,
+  "date": "2026-12-04",
   "site": "https://jackrosejr.github.io/guitar/",
-  "author": "Jack Orville Rose Jr."
+  "author": "Jack Orville Rose Jr.",
+  "release": "Official Release 1"
 }

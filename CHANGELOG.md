@@ -1,5 +1,30 @@
 # ManicRulesGuitar changelog
 
+## 1.0 – Official Release 1
+
+ManicRulesGuitar, produced by Jack Orville Rose Jr. This is the first official release; it carries all the work of the 2.x betas.
+
+- The old tab bar can no longer show beside the new header bar while the page is loading; the header stays hidden until it is complete.
+
+## 2.45 – Clean start
+
+- The page is now shown only once the header (mode tabs, Play, theme and Menu buttons) has finished building, so it no longer opens as a bare ManicRulesGuitar bar that then changes.
+- The Play panel that opens by itself at the start no longer scrolls the page, so the tip bar under the header stays in view.
+
+## 2.44 – Sections 42–47: Theory Decks Author, About and Home, the original Neck Diagram Explorer, Pattern Studio and Andalusian Cadence
+
+- A quick-controls strip above six more page cards, 100 improvements each (600 in all; with 2.43 that is 1,000). **Theory Decks Author**: the page said only “UPDATE LATER”; it now shows the credit, and a note written in the strip appears on the page as you type, with drafts, signature, date, layout, backup and export. **Theory Decks About**: the five tables as lists (pick a table and a row, copy, save as CSV), key figures, read marks, copy and save. **Neck Diagram Explorer (original)**: key, type, selection and playback above the page, bookmarks, a practice walk through the keys, the diagram as SVG or PNG, and a jump to any of the 24 settings groups on the right tab. **Pattern Studio**: play, tempo (presets, tap, half and double), key moves, the 500-pattern library with bookmarks and recent patterns, the arrangement as text, add-a-block, save and export. **Theory Decks Home**: every Theory Decks page one tap away, visited marks and pins, open-card list, a tour, a practice clock and “card of the moment”. **Andalusian Cadence**: play, tempo, key and the 288 progressions above the page, chord and scale buttons, auto-step, bookmarks, diagrams as SVG and a study sheet.
+- Fixed: menu links in Pattern Studio and Andalusian Cadence to pages that have a card in this app opened the website in a new tab; the Andalusian page heading still showed the old product name.
+- See SECTION-IMPROVEMENTS.md.
+
+## 2.43 – Sections 38–41: Home, Admin, Theory Decks Release Notes and Settings
+
+- A quick-controls strip above four more page cards, 100 improvements each (400 in all). **Home**: filter the page cards, open a page as a card in this app, pins, visited marks, groups, copy and save the page list. **Admin**: filter by kind and state, show or hide a page in the menus from the strip, hidden-page list, file counts, CSV of pages and files. **Theory Decks Release Notes**: topic buttons, read marks, the questions and the 50 progression families as lists, copy and save. **Theory Decks Settings**: theme, card style, strings and sound from the strip, saved theme combinations, decks with cards switched off, song, offline and backup buttons.
+- Fixed: on Home, Admin and the page menus, links to pages that have a card in this app opened the website in a new browser tab; they now open the card.
+- Fixed: the download arrow in the Home page header did nothing inside the card; it opens the offline copy from the full site.
+- New shared file `tools/theme/sec0-pagekit.js` holds the strip machinery for sections 38 onwards; `tools/list-improvements.mjs` prints each section's numbered list. `tools/bump-version.py` now also updates the README heading and the build date.
+- See SECTION-IMPROVEMENTS.md.
+
 ## 2.42 – The start page is gone
 
 - The page that asked “Which version would you like to use?” is removed. The site address now opens the app (the Beta) directly; old links such as `index.html?choose` and `index.html#lessons` still work.

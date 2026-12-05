@@ -42,11 +42,18 @@ def main():
     edit('downloads.html', lambda s: only_version.sub(new, s))
     edit('original/site.js', lambda s: s.replace("var APP_VERSION = '%s';" % old, "var APP_VERSION = '%s';" % new))
     edit('original/finish.js', lambda s: s.replace("var VERSION = '%s'," % old, "var VERSION = '%s'," % new))
-    edit('README.md', lambda s: s.replace('ManicRulesGuitar %s – Original + Beta' % old, 'ManicRulesGuitar %s – Original + Beta' % new)
+    # The README heading carries the version (older READMEs had two other headings; all three are handled).
+    edit('README.md', lambda s: s.replace('# ManicRulesGuitar %s\n' % old, '# ManicRulesGuitar %s\n' % new, 1)
+         .replace('ManicRulesGuitar %s – Original + Beta' % old, 'ManicRulesGuitar %s – Original + Beta' % new)
          .replace('**New Beta – ManicRulesGuitar %s**' % old, '**New Beta – ManicRulesGuitar %s**' % new))
     edit('PUBLISHING.md', lambda s: s.replace('## Publishing version %s on GitHub Pages' % old, '## Publishing version %s on GitHub Pages' % new))
     major, minor = new.split('.')
-    v.update(version=new, build=int(major) * 1000 + int(minor) * 10)
+    import datetime
+    today = datetime.date.today()
+    v.update(version=new, build=int(major) * 1000 + int(minor) * 10, date=today.isoformat())
+    # the Original site's footer shows the build date
+    f = ROOT / 'original/finish.js'            # written directly: two releases on one day leave the date unchanged
+    f.write_text(re.sub(r"BUILD_DATE = '[^']*'", "BUILD_DATE = '%d %s'" % (today.day, today.strftime('%B %Y')), f.read_text(encoding='utf-8'), count=1), encoding='utf-8')
     vfile.write_text(json.dumps(v, indent=2) + '\n')
     print('version.json: %s -> %s (build %d). Add a CHANGELOG entry, then rebuild.' % (old, new, v['build']))
 

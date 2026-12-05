@@ -1,0 +1,96 @@
+/* Section 39: Admin. Each step is one numbered improvement; the quick strip drives the page inside the card's frame. */
+window.__mrgKit({id:'pg_admin',key:'pgadmin',file:'admin.html',ready:'main.catalog-shell article.catalog-record',
+ def:{kind:'',state:'',pbig:false,nodesc:false,noassets:false,tight:false,nonav:false,phc:false},
+ parts:d=>[...d.querySelectorAll('main details.catalog-group')],
+ pname:p=>p.querySelector('summary').textContent.replace(/\s*\(\d+\)\s*$/,''),
+ pid:p=>(p.closest('[data-catalog]')||{dataset:{}}).dataset.catalog+'-'+p.querySelector('summary').textContent.replace(/\s*\(\d+\)\s*$/,'').toLowerCase().replace(/[^a-z0-9]+/g,'-'),
+ phead:p=>p.querySelector('summary'),
+ items:d=>[...d.querySelectorAll('main article.catalog-record')],
+ links:d=>[...d.querySelectorAll('main [data-catalog=pages] .catalog-identity a')],
+ clear:o=>{o.kind='';o.state=''},
+ steps:(K,F)=>{
+  const {o,G,el,btn,tog,line,cat,say,copy,download,save,links,lname,lpath,lkey,lweb,flash,parts,pname,pitems,csv,repeat,fd,all,pq,tidy,R}=K;
+  const isPage=r=>!!r.closest('[data-catalog=pages]');
+  const state=r=>{if(!isPage(r))return 'asset';if(r.querySelector('.catalog-state'))return 'always';const b=r.querySelector('.catalog-record-head button');return b&&b.getAttribute('aria-pressed')==='false'?'hidden':'shown'};
+  K.cfg.ifilter=(r,o)=>(!o.kind||(o.kind==='pages')===isPage(r))&&(!o.state||state(r)===o.state);
+  const rec=a=>a&&a.closest('article.catalog-record');
+  const pick=()=>{const L=links();return (K.ll&&K.ll.value!==''&&L[+K.ll.value])||null};
+  const caps=r=>r?[...r.querySelectorAll('.catalog-capabilities li')].map(x=>tidy(x.textContent)):[];
+  const file=r=>{const c=r.querySelector('.catalog-identity code,.catalog-identity a');return c?tidy(c.textContent):''};
+  const pages=()=>all('main [data-catalog=pages] article.catalog-record'),assets=()=>all('main [data-catalog=assets] article.catalog-record');
+  const hidden=()=>pages().filter(r=>state(r)==='hidden');
+  const name=r=>tidy((r.querySelector('.catalog-identity a')||r).textContent);
+  const grp=r=>{const g=r.closest('details.catalog-group');return g?pname(g):''};
+  const STATE={always:'always available',shown:'shown in the menus',hidden:'hidden from the menus',asset:'file'};
+  return [
+['A “Quick controls” strip sits above the Admin page',()=>F.quick()],
+['Reload, full screen and page lab buttons are repeated',()=>F.bar()],
+['A line counts the pages, the files, the pages hidden from the menus and the records shown',()=>F.count(()=>{const P=pages(),A=assets(),v=K.items().filter(r=>r.style.display!=='none').length;return P.length+' pages · '+A.length+' files · '+hidden().length+' pages hidden from the menus'+(v===P.length+A.length?'':' · '+v+' records shown')})],
+['A filter box narrows pages and files by name, file path or capability',()=>F.filter('Filter pages and files')],
+['A button clears the filter and every other narrowing',()=>F.clear()],
+['Kind buttons: everything, pages only or files only',()=>cat('main','Kind',[['','Everything'],['pages','Pages'],['assets','Files']],'kind')],
+['State buttons: any, shown in the menus, hidden from the menus or always available',()=>cat('main','State',[['','Any state'],['shown','Shown in menus'],['hidden','Hidden from menus'],['always','Always available']],'state')],
+['A list jumps to any group of pages or files',()=>F.jump()],
+['Previous and next group buttons',()=>F.stepper()],
+['Find in the page, forwards and backwards',()=>F.find()],
+['Zoom the page out, in and back to 100%',()=>F.zoom()],
+['Frame height: short, medium, tall or fitted to the window, with the choice marked',()=>F.height()],
+['The frame keeps its height and zoom after a reload',()=>F.frameKeep()],
+['Jump to the top or bottom of the page',()=>F.ends()],
+['Print the page',()=>F.print()],
+['The card heading shows how many pages are hidden from the menus',()=>F.badge(()=>{const n=hidden().length;return n?n+' pages hidden':'every page shown'})],
+['Open or close every group at once',()=>F.fold('main details.catalog-group')],
+['Open or close every “Capabilities” list at once',()=>{btn('main','Open every capability list','co',()=>{all('main details.catalog-capabilities').forEach(x=>x.open=true);say('Every capability list is open')},1);btn('main','Close every capability list','cc',()=>all('main details.catalog-capabilities').forEach(x=>x.open=false),1)}],
+['Page links in the catalog that have a card in this app now open that card instead of the website in a new tab',()=>F.cardLinks()],
+['Default view and Custom setup can be switched from the strip, with the current one marked',()=>{[['default','Default view'],['custom','Custom setup']].forEach(([v,t])=>{const b=btn('main',t,'v'+v,()=>{const n=pq('input[name="app-view"][value="'+v+'"]');n?n.click():say('That switch is not on the page')},1);repeat.push(()=>{const n=pq('input[name="app-view"][value="'+v+'"]');b.setAttribute('aria-pressed',String(!!(n&&n.checked)))})})}],
+['Two lines repeat the page’s note on the current view, its release tag and its offline status',()=>{R.line('main','','#catalog-view-note');line('main',()=>{const a=pq('#catalog-summary'),b=pq('#rn-status');return [a&&tidy(a.textContent),b&&tidy(b.textContent)].filter(Boolean).join(' · ')})}],
+['“Continue where I stopped” returns to the remembered scroll position',()=>F.resume()],
+['A line says how far down the page you are and which group you are in',()=>F.where()],
+['A “Groups” area',()=>F.pick('Groups',true,'Group',p=>(p.closest('[data-catalog=pages]')?'Pages: ':'Files: ')+pname(p)+' ('+pitems(p).length+')')],
+['“Show me” scrolls to the chosen group and outlines its heading',()=>F.showMe()],
+['“Only this group” hides the others',()=>F.only('Only this group')],
+['A line gives the group’s records and, for pages, how many are shown, hidden and always available',()=>F.partInfo(p=>{const I=pitems(p);if(!I.length||!isPage(I[0]))return I.length+' files';const n=s=>I.filter(r=>state(r)===s).length;return I.length+' pages · '+n('shown')+' shown · '+n('hidden')+' hidden · '+n('always')+' always available'})],
+['Copy the chosen group',()=>F.copyPart('Copy this group')],
+['Star a group to keep it handy',()=>F.star()],
+['Starred groups appear as buttons that jump to them',()=>F.starBtns()],
+['Clear all stars, with a confirmation',()=>F.clearStars()],
+['Show only starred groups',()=>F.starOnly()],
+['Starred groups are marked in the page',()=>F.marks()],
+['A “Pages” area with a list of all 55 pages',()=>F.linkPick('Pages','Page')],
+['Open the chosen page as a card in this app',()=>F.linkApp()],
+['Open the chosen page on the web',()=>F.linkWeb()],
+['Copy the chosen page’s web address',()=>F.linkCopy()],
+['“Show it on the page” scrolls to the chosen record and outlines it',()=>F.linkShow()],
+['A line gives the file and whether the page has a card in this app',()=>F.linkInfo()],
+['A line gives the chosen page’s group and whether it is shown, hidden or always available',()=>line('links',()=>{const r=rec(pick());return r?grp(r)+' · '+STATE[state(r)]:''})],
+['A line lists the chosen page’s capabilities',()=>line('links',()=>caps(rec(pick())).join(' · '))],
+['Copy the chosen page’s capabilities',()=>btn('links','Copy the capabilities','ccap',()=>{const a=pick(),c=caps(rec(a));c.length?copy(lname(a)+'\n'+c.map(x=>'- '+x).join('\n')):say(a?'That page lists no capabilities':'Choose a page first')},1)],
+['Show or hide the chosen page in the menus from the strip',()=>{const b=btn('links','Hide in menus','sh',()=>{const r=rec(pick());if(!r)return say('Choose a page first');const x=r.querySelector('.catalog-record-head button');if(!x)return say('That page is always available');x.click();say(name(r)+': '+(state(r)==='hidden'?'hidden from the menus':'shown in the menus'))},1);repeat.push(()=>{const r=rec(pick());const s=r?state(r):'';const t=s==='hidden'?'Show in menus':s==='always'?'Always available':'Hide in menus';if(b.textContent!==t)b.textContent=t})}],
+['“Next hidden page” picks it and outlines its record',()=>btn('links','Next hidden page','nh',()=>{const L=links();const cur=K.ll.value===''?-1:+K.ll.value;let i=L.findIndex((a,j)=>j>cur&&state(rec(a))==='hidden');if(i<0)i=L.findIndex(a=>state(rec(a))==='hidden');if(i<0)return say('No page is hidden from the menus');K.ll.value=String(i);flash(rec(L[i]))},1)],
+['A line names the pages hidden from the menus',()=>line('links',()=>{const H=hidden();return H.length?'Hidden: '+H.map(name).join(' · '):''})],
+['Copy the list of hidden pages',()=>btn('links','Copy the hidden pages','ch',()=>{const H=hidden();H.length?copy(H.map(r=>name(r)+' – '+file(r)).join('\n')):say('No page is hidden from the menus')},1)],
+['Show every hidden page in the menus again, with a confirmation',()=>btn('links','Show every hidden page again','sa',()=>{const H=hidden();if(!H.length)return say('No page is hidden from the menus');if(confirm('Show all '+H.length+' hidden pages in the menus again?')){H.forEach(r=>{const x=r.querySelector('.catalog-record-head button');x&&x.click()});say('Every page is shown in the menus')}},1)],
+['“A random page” picks one and outlines its record',()=>btn('links','🎲 A random page','rnd',()=>{const L=links();if(!L.length)return say('The page is not loaded yet');const i=Math.floor(Math.random()*L.length);K.ll.value=String(i);flash(rec(L[i]))},1)],
+['A line counts the pages that have a card in this app',()=>F.linkCount()],
+['A “Files” area with a line that counts the files in each group',()=>{K.group('files','Files',false);line('files',()=>parts().filter(p=>p.closest('[data-catalog=assets]')).map(p=>pname(p)+': '+pitems(p).length).join(' · '))}],
+['A line counts the files by type',()=>line('files',()=>{const n={};assets().forEach(r=>{const m=/\.([a-z0-9]+)$/i.exec(file(r));const e=m?m[1].toLowerCase():'other';n[e]=(n[e]||0)+1});return Object.entries(n).sort((a,b)=>b[1]-a[1]).map(([e,c])=>'.'+e+' '+c).join(' · ')})],
+['Copy the file list, group by group',()=>btn('files','Copy the file list','cfl',()=>copy(parts().filter(p=>p.closest('[data-catalog=assets]')).map(p=>pname(p)+'\n'+pitems(p).map(r=>'  '+file(r)).join('\n')).join('\n\n')||'No files'),1)],
+['Save the file list as CSV with group, file, description and address',()=>btn('files','Save the file list as CSV','fcsv',()=>download('Group,File,Description,Address\n'+assets().map(r=>{const a=r.querySelector('.catalog-identity a'),p=r.querySelector('.catalog-asset-description');return [grp(r),file(r),p?tidy(p.textContent):'',a?lweb(a):''].map(csv).join(',')}).join('\n'),'manicrulesguitar-admin-files.csv','text/csv'),1)],
+['A “Copy and save” area',()=>F.out()],
+['Copy every group with its records',()=>F.copyAll('Copy every group')],
+['Copy only the groups that are shown',()=>F.copyShown('Copy shown groups')],
+['Copy the starred groups',()=>F.copyStarred('Copy starred groups')],
+['Save the catalog as text',()=>F.saveText('manicrulesguitar-admin-catalog.txt')],
+['Save the catalog as Markdown',()=>F.saveMd('manicrulesguitar-admin-catalog.md','ManicRulesGuitar – Admin catalog')],
+['Save the page list as CSV with group, file, state, card and capabilities',()=>F.saveCsv('Save the page list as CSV','manicrulesguitar-admin-pages.csv',()=>'Group,Page,File,State,Card in this app,Capabilities\n'+links().map(a=>{const r=rec(a);return [grp(r),lname(a),file(r),STATE[state(r)],lkey(a)?'yes':'no',caps(r).join(' | ')].map(csv).join(',')}).join('\n'))],
+['A hint explains what the saved files contain',()=>F.hint('out','Text and Markdown keep one line per record under its group. The page CSV adds each page’s state in the menus and its capabilities.')],
+['A “Look” area with larger text in the page',()=>{F.looks();F.look('Larger text','pbig','body{font-size:125%}')}],
+['Hide the whole files half of the page',()=>F.look('Hide the files','noassets','main [data-catalog=assets],main [data-catalog=assets]+*,main h2:nth-of-type(2),main h2:nth-of-type(2)+p{display:none!important}')],
+['Hide the file descriptions, and tighter records',()=>{F.look('Hide file descriptions','nodesc','.catalog-asset-description{display:none!important}');F.look('Tighter records','tight','article.catalog-record{padding-top:4px!important;padding-bottom:4px!important;margin:2px 0!important}')}],
+['A high-contrast page; looks are re-applied after a reload',()=>{F.look('High contrast page','phc','body,main,.catalog-group,article.catalog-record,fieldset{background:#000!important;color:#fff!important}a,summary,code{color:#ff0!important}article.catalog-record{border:1px solid #fff!important}');F.styles()}],
+['Large buttons, compact and high-contrast strip, with a reset for every look',()=>F.stripLooks()],
+['Saved views: name, apply and delete a combination of filter, kind, state, group and looks; recent actions listed',()=>F.views(['kind','state'])],
+['Help text and five keys: / filter, [ and ] groups, h next hidden page, o open the chosen page',()=>F.help(['Admin lists every page and every file of the Original site. Custom setup lets you hide pages from the Original site’s menus; nothing is deleted.','This strip filters the catalog by kind and state, opens a page as a card in this app, and shows or hides a page in the menus without scrolling to it.'],[['/','Filter pages and files'],['[ and ]','Previous or next group'],['h','Next hidden page'],['o','Open the chosen page in the app']],(ev,K)=>{if(ev.key==='h')K.pn.querySelector('[data-m=nh]').click();else if(ev.key==='o')K.pn.querySelector('[data-m=lo]').click()})],
+['Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated',()=>F.remember()],
+['Reset every strip setting, with a confirmation',()=>F.reset('the filter, kind, state, stars and looks')]
+  ]}});

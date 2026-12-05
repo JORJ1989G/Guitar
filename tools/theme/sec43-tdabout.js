@@ -1,0 +1,93 @@
+/* Section 43: Theory Decks About. Each step is one numbered improvement; the quick strip drives the page inside the card's frame. */
+window.__mrgKit({id:'pg_tdabout',key:'pgtdabout',file:'theory-decks/about.html',ready:'main.reference-shell details.reference-section',
+ def:{tbl:'0',row:'0',pbig:false,narrow:false,airy:false,nums:false,zebra:false,nohead:false,phc:false},
+ parts:d=>[...d.querySelectorAll('main details.reference-section')],
+ pname:p=>(p.querySelector(':scope > summary h2')||p.querySelector('summary')).textContent,
+ phead:p=>p.querySelector(':scope > summary h2')||p.querySelector('summary'),
+ items:d=>[...d.querySelectorAll('main details.reference-section li, main details.reference-section > p, main details.reference-section tbody tr')],
+ itext:i=>i.tagName==='TR'?[...i.cells].map(c=>c.textContent.replace(/\s+/g,' ').trim()).join(' – '):i.textContent,
+ steps:(K,F)=>{
+  const {o,btn,line,list,say,copy,download,save,flash,parts,pname,pitems,csv,all,tidy,words,pq}=K;
+  const tables=()=>all('main details.reference-section table');
+  const heads=t=>[...t.querySelectorAll('thead th')].map(h=>tidy(h.textContent));
+  const rows=t=>t?[...t.querySelectorAll('tbody tr')]:[];
+  const cells=r=>[...r.cells].map(c=>tidy(c.textContent));
+  const tname=t=>{const s=t.closest('details.reference-section');return (s?pname(s):'Table')+' – '+heads(t).join(' / ')};
+  const tbl=()=>tables()[+o.tbl||0]||null,row=()=>rows(tbl())[+o.row||0]||null;
+  const tsv=t=>[heads(t)].concat(rows(t).map(cells)).map(r=>r.join('\t')).join('\n');
+  const tcsv=t=>[heads(t)].concat(rows(t).map(cells)).map(r=>r.map(csv).join(',')).join('\n');
+  const figures=()=>{const t=tables()[0];return t?rows(t).map(cells):[]};
+  const key=()=>figures().slice(0,4).map(r=>r[0].replace(/\s*\(.*\)$/,'')+': '+r[1]).join(' · ');
+  const slugOf=t=>K.slug(heads(t).join(' '))||'table';
+  return [
+['A “Quick controls” strip sits above the Theory Decks About page',()=>F.quick()],
+['Reload, full screen and page lab buttons are repeated',()=>F.bar()],
+['A line counts the sections, points, tables and words, and how many sections are shown',()=>F.count(()=>{const P=parts(),v=P.filter(K.vis).length;return P.length+' sections · '+K.items().length+' points · '+tables().length+' tables · '+words(pq('main')).toLocaleString()+' words'+(v===P.length?'':' · '+v+' of them shown')})],
+['A filter box narrows the page to the points and table rows that match and opens the sections that hold them',()=>F.filter('Filter the page')],
+['A button clears the filter and every other narrowing',()=>F.clear()],
+['A list jumps to any of the 14 sections',()=>F.jump()],
+['Previous and next section buttons',()=>F.stepper()],
+['Find in the page, forwards and backwards',()=>F.find()],
+['Zoom the page out, in and back to 100%',()=>F.zoom()],
+['Frame height: short, medium, tall or fitted to the window, with the choice marked',()=>F.height()],
+['The frame keeps its height and zoom after a reload',()=>F.frameKeep()],
+['Jump to the top or bottom of the page',()=>F.ends()],
+['Print the page',()=>F.print()],
+['The card heading shows how many sections you have read',()=>F.badge(()=>{const P=parts();return P.filter(p=>o.read.includes(K.pid(p))).length+' of '+P.length+' read'})],
+['Open or close every section at once',()=>F.fold('main details.reference-section')],
+['The page inside the card says ManicRulesGuitar instead of the old name',()=>F.brand()],
+['A line repeats the page’s key figures: decks, cards, games and more',()=>line('main',()=>key())],
+['Copy the key figures',()=>btn('main','Copy the key figures','kf',()=>{const Fg=figures();Fg.length?copy(Fg.map(r=>r.join(': ')).join('\n')):say('The figures are not on the page yet')},1)],
+['“Continue where I stopped” returns to the remembered reading position',()=>F.resume()],
+['A line says how far down the page you are and which section you are in',()=>F.where()],
+['A “Read a section” area',()=>F.pick('Read a section',true,'Section',p=>pname(p)+' ('+pitems(p).length+')')],
+['“Show me” opens the chosen section, scrolls to it and outlines its heading',()=>btn('pick','Show me','show',()=>{const p=K.chosen();if(!p)return say('Choose a section first');p.open=true;flash(K.phead(p))},1)],
+['“Only this section” hides everything else',()=>F.only('Only this section')],
+['A line gives the section’s points, tables, words and reading time',()=>F.partInfo(p=>{const w=words(p),t=p.querySelectorAll('table').length;return pitems(p).length+' points · '+t+(t===1?' table':' tables')+' · '+w.toLocaleString()+' words · about '+Math.max(1,Math.round(w/200))+' min to read'})],
+['Copy the chosen section as text',()=>F.copyPart('Copy this section')],
+['Mark a section as read, and undo it',()=>F.read('✓ Read – undo','Mark as read')],
+['A line counts the sections read',()=>F.readLine('Read')],
+['Jump to the next unread section',()=>F.nextUnread('Next unread section','You have read every section')],
+['Forget the read marks, with a confirmation',()=>F.forgetRead('Forget read marks')],
+['Read and starred sections are marked in the page headings',()=>F.marks()],
+['Star a section to keep it handy',()=>F.star()],
+['Starred sections appear as buttons that jump to them',()=>F.starBtns()],
+['Clear all stars, with a confirmation',()=>F.clearStars()],
+['Show only starred sections',()=>F.starOnly()],
+['“A random point” picks one line or table row from the ones shown and outlines it',()=>F.random('🎲 A random point')],
+['Read the chosen section aloud, and stop',()=>F.speak()],
+['A line names the last section you were in',()=>F.last()],
+['A “Tables and figures” area with a list of the page’s five tables',()=>{K.group('tb','Tables and figures',false);list('tb','Table',()=>tables().map((t,i)=>[String(i),tname(t)+' ('+rows(t).length+' rows)']),'tbl','The tables are not on the page yet')}],
+['A line gives the chosen table’s columns and row count',()=>line('tb',()=>{const t=tbl();return t?heads(t).length+' columns: '+heads(t).join(', ')+' · '+rows(t).length+' rows':''})],
+['“Show the table” opens its section and outlines the table',()=>btn('tb','Show the table','ts',()=>{const t=tbl();if(!t)return say('Choose a table first');const s=t.closest('details');if(s)s.open=true;flash(t)},1)],
+['A list of the chosen table’s rows',()=>{const rl=list('tb','Row',()=>rows(tbl()).map((r,i)=>[String(i),cells(r)[0].slice(0,80)]),'row','No rows');K.repeat.push(()=>{if(rl.dataset.t!==String(o.tbl)){if(rl.dataset.seen&&rl.dataset.r===String(o.row)){o.row='0';K.keep()}rl.dataset.t=String(o.tbl)}rl.dataset.r=String(o.row);rl.dataset.seen='1'})}],
+['Previous and next row buttons step through the chosen table',()=>{const go=dir=>{const R=rows(tbl());if(!R.length)return say('Choose a table first');o.row=String((+o.row+dir+R.length)%R.length);const s2=K.pn.querySelector('select[aria-label=Row]');if(s2)s2.value=o.row;save()};btn('tb','◀ Row','rp',()=>go(-1),1);btn('tb','Row ▶','rn',()=>go(1),1)}],
+['A line spells out the chosen row with its column names',()=>line('tb',()=>{const t=tbl(),r=row();if(!t||!r)return '';const H=heads(t);return cells(r).map((c,i)=>(H[i]||'')+': '+c).join(' · ')})],
+['“Show the row” scrolls to it and outlines it',()=>btn('tb','Show the row','rs',()=>{const r=row();if(!r)return say('Choose a row first');const s=r.closest('details');if(s)s.open=true;flash(r)},1)],
+['Copy the chosen row',()=>btn('tb','Copy the row','rc',()=>{const t=tbl(),r=row();if(!t||!r)return say('Choose a row first');const H=heads(t);copy(cells(r).map((c,i)=>(H[i]||'')+': '+c).join('\n'))},1)],
+['Copy the chosen table, ready to paste into a spreadsheet',()=>btn('tb','Copy the table','tc',()=>{const t=tbl();t?copy(tsv(t)):say('Choose a table first')},1)],
+['Save the chosen table as CSV',()=>btn('tb','Save the table as CSV','tcsv',()=>{const t=tbl();t?download(tcsv(t),'theory-decks-about-'+slugOf(t)+'.csv','text/csv'):say('Choose a table first')},1)],
+['Save all five tables in one CSV file',()=>btn('tb','Save every table as CSV','tall',()=>{const T=tables();if(!T.length)return say('The tables are not on the page yet');download(T.map(t=>csv(tname(t))+'\n'+tcsv(t)).join('\n\n'),'theory-decks-about-tables.csv','text/csv')},1)],
+['“A random fact” picks a row from any table and spells it out',()=>btn('tb','🎲 A random fact','rf',()=>{const T=tables();if(!T.length)return say('The tables are not on the page yet');const ti=Math.floor(Math.random()*T.length),R=rows(T[ti]);if(!R.length)return;o.tbl=String(ti);o.row=String(Math.floor(Math.random()*R.length));const H=heads(T[ti]);say(cells(R[+o.row]).map((c,i)=>(H[i]||'')+': '+c).join(' · '));save()},1)],
+['A “Copy and save” area',()=>F.out()],
+['Copy the whole page as text',()=>F.copyAll('Copy the whole page')],
+['Copy only the sections that are shown',()=>F.copyShown('Copy shown sections')],
+['Copy the starred sections',()=>F.copyStarred('Copy starred sections')],
+['Save the page as a text file',()=>F.saveText('theory-decks-about.txt')],
+['Save the page as Markdown',()=>F.saveMd('theory-decks-about.md','Theory Decks – about')],
+['Save the page as a web page that opens without the app',()=>F.saveHtml('theory-decks-about.html','Theory Decks – about','main.reference-shell')],
+['Save the section list with points, tables, words and read marks as CSV',()=>F.saveCsv('Save the section list as CSV','theory-decks-about-sections.csv',()=>'Section,Points,Tables,Words,Read\n'+parts().map(p=>[pname(p),pitems(p).length,p.querySelectorAll('table').length,words(p),o.read.includes(K.pid(p))?'yes':'no'].map(csv).join(',')).join('\n'))],
+['A hint explains what the saved files contain',()=>F.hint('out','Text and Markdown keep the section headings with one line per point or table row. Tables saved as CSV open in any spreadsheet. Every figure is calculated by the page from the app’s own data.')],
+['A “Look” area with larger text in the page',()=>{F.looks();F.look('Larger text','pbig','body{font-size:125%}')}],
+['Narrow reading column',()=>F.look('Narrow reading column','narrow','main.reference-shell{max-width:76ch!important;margin-left:auto!important;margin-right:auto!important}')],
+['More space between lines',()=>F.look('More space between lines','airy','main li,main p{line-height:1.9!important;margin-bottom:.7em!important}')],
+['Number the sections',()=>F.look('Number the sections','nums','main{counter-reset:mrgsec}main details.reference-section>summary h2::before{counter-increment:mrgsec;content:counter(mrgsec) ". "}main details.reference-section>summary>span{display:none!important}')],
+['Striped table rows',()=>F.look('Striped table rows','zebra','main table tbody tr:nth-child(even) td{background:rgba(127,127,127,.18)!important}')],
+['Hide both page headers and the footer',()=>F.look('Hide headers and footer','nohead','.site-header,.main-app-header,.site-footer{display:none!important}')],
+['A high-contrast page; looks are re-applied after a reload',()=>{F.look('High contrast page','phc','body,main,main details,main summary,main table,main td,main th{background:#000!important;color:#fff!important}main :is(li,p,h1,h2,h3,td,th){color:#fff!important}main :is(td,th){border:1px solid #fff!important}a,b,code{color:#ff0!important}');F.styles()}],
+['Large buttons, compact and high-contrast strip, with a reset for every look',()=>F.stripLooks()],
+['Saved views: name, apply and delete a combination of filter, section and looks; recent actions listed',()=>F.views()],
+['Help text and five keys: / filter, [ and ] sections, m mark as read, n next unread',()=>F.help(['Theory Decks About describes the whole card app in 14 sections, with five tables of figures that the page works out from the app’s own data.','Use “Tables and figures” to pick a table and a row, copy it or save it as CSV. Mark sections as read to keep your place.'],[['/','Filter the page'],['[ and ]','Previous or next section'],['m','Mark the chosen section as read'],['n','Next unread section']],(ev,K)=>{if(ev.key==='m')K.pn.querySelector('[data-m=read]').click();else if(ev.key==='n')K.pn.querySelector('[data-m=nu]').click()})],
+['Open areas of the strip are remembered; buttons that need the page are disabled until it loads; the last app message is repeated',()=>F.remember()],
+['Reset every strip setting, with a confirmation',()=>F.reset('the filter, stars, read marks, reading position and looks')]
+  ]}});
